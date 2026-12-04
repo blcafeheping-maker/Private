@@ -1,0 +1,6378 @@
+[
+ {
+  "word": "assignment",
+  "ipa": "/əˈsaɪnmənt/",
+  "pos": "n.",
+  "zh": "任務；指派的工作",
+  "example": "Her first assignment was to update the client database.",
+  "example_zh": "她的第一項任務是更新客戶資料庫。"
+ },
+ {
+  "word": "install",
+  "ipa": "/ɪnˈstɔːl/",
+  "pos": "v.",
+  "zh": "安裝",
+  "example": "New security cameras were installed last week.",
+  "example_zh": "上週安裝了新的監視器。"
+ },
+ {
+  "word": "overlook",
+  "ipa": "/ˌoʊvərˈlʊk/",
+  "pos": "v.",
+  "zh": "俯瞰；忽略",
+  "example": "Our rooms overlook the harbor.",
+  "example_zh": "我們的房間可以俯瞰港口。"
+ },
+ {
+  "word": "component",
+  "ipa": "/kəmˈpoʊnənt/",
+  "pos": "n.",
+  "zh": "零件；成分",
+  "example": "We import electronic components from Japan.",
+  "example_zh": "我們從日本進口電子零件。"
+ },
+ {
+  "word": "relevant",
+  "ipa": "/ˈreləvənt/",
+  "pos": "adj.",
+  "zh": "相關的",
+  "example": "Only relevant experience should be listed.",
+  "example_zh": "只需列出相關經驗。"
+ },
+ {
+  "word": "tariff",
+  "ipa": "/ˈtærɪf/",
+  "pos": "n.",
+  "zh": "關稅",
+  "example": "New tariffs on imported steel took effect today.",
+  "example_zh": "進口鋼鐵的新關稅今天生效。"
+ },
+ {
+  "word": "manufacturer",
+  "ipa": "/ˌmænjuˈfæktʃərər/",
+  "pos": "n.",
+  "zh": "製造商",
+  "example": "Contact the manufacturer for warranty repairs.",
+  "example_zh": "保固維修請聯絡製造商。"
+ },
+ {
+  "word": "leverage",
+  "ipa": "/ˈlevərɪdʒ/",
+  "pos": "v.",
+  "zh": "充分利用",
+  "example": "We can leverage our experience to win new clients.",
+  "example_zh": "我們可以運用經驗贏得新客戶。"
+ },
+ {
+  "word": "unveil",
+  "ipa": "/ʌnˈveɪl/",
+  "pos": "v.",
+  "zh": "揭幕；公開",
+  "example": "The automaker unveiled its new model at the show.",
+  "example_zh": "這家車廠在車展上發表了新車款。"
+ },
+ {
+  "word": "lawsuit",
+  "ipa": "/ˈlɔːsuːt/",
+  "pos": "n.",
+  "zh": "訴訟",
+  "example": "The company is facing a lawsuit from a former employee.",
+  "example_zh": "公司正面臨前員工提起的訴訟。"
+ },
+ {
+  "word": "installation",
+  "ipa": "/ˌɪnstəˈleɪʃən/",
+  "pos": "n.",
+  "zh": "安裝",
+  "example": "Installation is free with every purchase.",
+  "example_zh": "每筆購買均享免費安裝。"
+ },
+ {
+  "word": "newsletter",
+  "ipa": "/ˈnuːzletər/",
+  "pos": "n.",
+  "zh": "電子報；通訊",
+  "example": "The monthly newsletter is sent to all members.",
+  "example_zh": "每月通訊會寄給所有會員。"
+ },
+ {
+  "word": "flexible",
+  "ipa": "/ˈfleksəbəl/",
+  "pos": "adj.",
+  "zh": "有彈性的",
+  "example": "The company offers flexible working hours.",
+  "example_zh": "公司提供彈性工時。"
+ },
+ {
+  "word": "eligibility",
+  "ipa": "/ˌelɪdʒəˈbɪləti/",
+  "pos": "n.",
+  "zh": "資格",
+  "example": "Check your eligibility before applying.",
+  "example_zh": "申請前請確認您的資格。"
+ },
+ {
+  "word": "gallery",
+  "ipa": "/ˈɡæləri/",
+  "pos": "n.",
+  "zh": "美術館；畫廊",
+  "example": "The gallery is open until 8 P.M. on Fridays.",
+  "example_zh": "美術館週五開放到晚上八點。"
+ },
+ {
+  "word": "acquisition",
+  "ipa": "/ˌækwɪˈzɪʃən/",
+  "pos": "n.",
+  "zh": "收購；取得",
+  "example": "The acquisition of the smaller firm was completed in May.",
+  "example_zh": "對那家小公司的收購於五月完成。"
+ },
+ {
+  "word": "personnel",
+  "ipa": "/ˌpɜːrsəˈnel/",
+  "pos": "n.",
+  "zh": "全體員工；人事部門",
+  "example": "All personnel must wear safety helmets in this area.",
+  "example_zh": "所有人員在此區域都必須戴安全帽。"
+ },
+ {
+  "word": "anonymous",
+  "ipa": "/əˈnɑːnɪməs/",
+  "pos": "adj.",
+  "zh": "匿名的",
+  "example": "The survey is completely anonymous.",
+  "example_zh": "這份調查完全匿名。"
+ },
+ {
+  "word": "utility",
+  "ipa": "/juːˈtɪləti/",
+  "pos": "n.",
+  "zh": "公用事業（水電瓦斯）",
+  "example": "Utilities are included in the rent.",
+  "example_zh": "租金已包含水電費。"
+ },
+ {
+  "word": "attentive",
+  "ipa": "/əˈtentɪv/",
+  "pos": "adj.",
+  "zh": "專心的；殷勤的",
+  "example": "The waiters were very attentive.",
+  "example_zh": "服務生非常殷勤周到。"
+ },
+ {
+  "word": "remarkable",
+  "ipa": "/rɪˈmɑːrkəbəl/",
+  "pos": "adj.",
+  "zh": "非凡的；值得注意的",
+  "example": "The company has made remarkable progress.",
+  "example_zh": "公司已有顯著的進展。"
+ },
+ {
+  "word": "tally",
+  "ipa": "/ˈtæli/",
+  "pos": "v.",
+  "zh": "計算；吻合",
+  "example": "Please tally the votes after the meeting.",
+  "example_zh": "會後請統計票數。"
+ },
+ {
+  "word": "incorporate",
+  "ipa": "/ɪnˈkɔːrpəreɪt/",
+  "pos": "v.",
+  "zh": "納入；合併",
+  "example": "We incorporated your suggestions into the design.",
+  "example_zh": "我們把您的建議納入設計中。"
+ },
+ {
+  "word": "renovate",
+  "ipa": "/ˈrenəveɪt/",
+  "pos": "v.",
+  "zh": "整修；翻新",
+  "example": "The lobby is being renovated this month.",
+  "example_zh": "大廳這個月正在整修。"
+ },
+ {
+  "word": "significant",
+  "ipa": "/sɪɡˈnɪfɪkənt/",
+  "pos": "adj.",
+  "zh": "顯著的；重大的",
+  "example": "There has been a significant increase in costs.",
+  "example_zh": "成本顯著增加。"
+ },
+ {
+  "word": "notify",
+  "ipa": "/ˈnoʊtɪfaɪ/",
+  "pos": "v.",
+  "zh": "通知",
+  "example": "Please notify us of any change of address.",
+  "example_zh": "地址如有變更請通知我們。"
+ },
+ {
+  "word": "abundant",
+  "ipa": "/əˈbʌndənt/",
+  "pos": "adj.",
+  "zh": "豐富的；充足的",
+  "example": "The region has abundant natural resources.",
+  "example_zh": "這個地區有豐富的天然資源。"
+ },
+ {
+  "word": "reasonable",
+  "ipa": "/ˈriːzənəbəl/",
+  "pos": "adj.",
+  "zh": "合理的",
+  "example": "The restaurant offers good food at reasonable prices.",
+  "example_zh": "這家餐廳以合理價格提供美食。"
+ },
+ {
+  "word": "procure",
+  "ipa": "/prəˈkjʊr/",
+  "pos": "v.",
+  "zh": "採購；取得",
+  "example": "The hospital procures medical supplies in bulk.",
+  "example_zh": "醫院大量採購醫療用品。"
+ },
+ {
+  "word": "promotional",
+  "ipa": "/prəˈmoʊʃənəl/",
+  "pos": "adj.",
+  "zh": "促銷的；宣傳的",
+  "example": "We handed out promotional materials at the fair.",
+  "example_zh": "我們在展覽上發送宣傳資料。"
+ },
+ {
+  "word": "implement",
+  "ipa": "/ˈɪmplɪment/",
+  "pos": "v.",
+  "zh": "實施；執行",
+  "example": "The new software will be implemented next quarter.",
+  "example_zh": "新軟體將在下一季導入。"
+ },
+ {
+  "word": "resolve",
+  "ipa": "/rɪˈzɑːlv/",
+  "pos": "v.",
+  "zh": "解決",
+  "example": "Our team will resolve the issue as soon as possible.",
+  "example_zh": "我們的團隊會盡快解決這個問題。"
+ },
+ {
+  "word": "assemble",
+  "ipa": "/əˈsembəl/",
+  "pos": "v.",
+  "zh": "組裝；集合",
+  "example": "The desk is easy to assemble.",
+  "example_zh": "這張書桌很容易組裝。"
+ },
+ {
+  "word": "insurance",
+  "ipa": "/ɪnˈʃʊrəns/",
+  "pos": "n.",
+  "zh": "保險",
+  "example": "Does your policy include travel insurance?",
+  "example_zh": "您的保單包含旅遊保險嗎？"
+ },
+ {
+  "word": "commute",
+  "ipa": "/kəˈmjuːt/",
+  "pos": "v.",
+  "zh": "通勤",
+  "example": "She commutes to work by train.",
+  "example_zh": "她搭火車通勤上班。"
+ },
+ {
+  "word": "nominate",
+  "ipa": "/ˈnɑːmɪneɪt/",
+  "pos": "v.",
+  "zh": "提名",
+  "example": "She was nominated for Employee of the Year.",
+  "example_zh": "她獲提名年度最佳員工。"
+ },
+ {
+  "word": "aspect",
+  "ipa": "/ˈæspekt/",
+  "pos": "n.",
+  "zh": "方面",
+  "example": "We discussed every aspect of the project.",
+  "example_zh": "我們討論了專案的每一個面向。"
+ },
+ {
+  "word": "rent",
+  "ipa": "/rent/",
+  "pos": "n.",
+  "zh": "租金",
+  "example": "The rent is due on the first of each month.",
+  "example_zh": "租金應於每月一日繳交。"
+ },
+ {
+  "word": "proposal",
+  "ipa": "/prəˈpoʊzəl/",
+  "pos": "n.",
+  "zh": "提案；企劃書",
+  "example": "Please submit your proposal by the end of the week.",
+  "example_zh": "請在本週結束前提交您的提案。"
+ },
+ {
+  "word": "layover",
+  "ipa": "/ˈleɪoʊvər/",
+  "pos": "n.",
+  "zh": "中途停留；轉機",
+  "example": "We have a three-hour layover in Seoul.",
+  "example_zh": "我們在首爾有三小時的轉機停留。"
+ },
+ {
+  "word": "instruction",
+  "ipa": "/ɪnˈstrʌkʃən/",
+  "pos": "n.",
+  "zh": "指示；說明",
+  "example": "Follow the instructions on the screen.",
+  "example_zh": "請依照螢幕上的指示操作。"
+ },
+ {
+  "word": "thorough",
+  "ipa": "/ˈθɜːroʊ/",
+  "pos": "adj.",
+  "zh": "徹底的；仔細的",
+  "example": "The inspector made a thorough check of the building.",
+  "example_zh": "稽查員徹底檢查了這棟建築。"
+ },
+ {
+  "word": "publicize",
+  "ipa": "/ˈpʌblɪsaɪz/",
+  "pos": "v.",
+  "zh": "宣傳；公布",
+  "example": "The concert was widely publicized online.",
+  "example_zh": "這場音樂會在網路上廣為宣傳。"
+ },
+ {
+  "word": "binding",
+  "ipa": "/ˈbaɪndɪŋ/",
+  "pos": "adj.",
+  "zh": "有約束力的",
+  "example": "This is a legally binding agreement.",
+  "example_zh": "這是一份具法律約束力的協議。"
+ },
+ {
+  "word": "intermittent",
+  "ipa": "/ˌɪntərˈmɪtənt/",
+  "pos": "adj.",
+  "zh": "間歇的",
+  "example": "Expect intermittent rain throughout the day.",
+  "example_zh": "預計全天會有間歇性降雨。"
+ },
+ {
+  "word": "survey",
+  "ipa": "/ˈsɜːrveɪ/",
+  "pos": "n.",
+  "zh": "問卷調查",
+  "example": "Please take a few minutes to complete our survey.",
+  "example_zh": "請花幾分鐘填寫我們的問卷。"
+ },
+ {
+  "word": "procedure",
+  "ipa": "/prəˈsiːdʒər/",
+  "pos": "n.",
+  "zh": "程序；步驟",
+  "example": "Follow the standard procedure for reporting accidents.",
+  "example_zh": "請遵循通報事故的標準程序。"
+ },
+ {
+  "word": "contribute",
+  "ipa": "/kənˈtrɪbjuːt/",
+  "pos": "v.",
+  "zh": "貢獻；捐助",
+  "example": "Everyone contributed ideas to the project.",
+  "example_zh": "每個人都為這個專案貢獻了想法。"
+ },
+ {
+  "word": "carry-on",
+  "ipa": "/ˈkæri ɑːn/",
+  "pos": "adj.",
+  "zh": "可隨身攜帶上機的",
+  "example": "Liquids in carry-on bags are limited to 100 ml.",
+  "example_zh": "隨身行李中的液體限一百毫升。"
+ },
+ {
+  "word": "arrival",
+  "ipa": "/əˈraɪvəl/",
+  "pos": "n.",
+  "zh": "抵達",
+  "example": "The arrival time has been changed to 6:30.",
+  "example_zh": "抵達時間已改為六點半。"
+ },
+ {
+  "word": "digital",
+  "ipa": "/ˈdɪdʒɪtəl/",
+  "pos": "adj.",
+  "zh": "數位的",
+  "example": "We are moving all records to a digital format.",
+  "example_zh": "我們正在把所有紀錄轉為數位格式。"
+ },
+ {
+  "word": "commitment",
+  "ipa": "/kəˈmɪtmənt/",
+  "pos": "n.",
+  "zh": "承諾；投入",
+  "example": "We thank you for your commitment to the company.",
+  "example_zh": "感謝您對公司的投入。"
+ },
+ {
+  "word": "defective",
+  "ipa": "/dɪˈfektɪv/",
+  "pos": "adj.",
+  "zh": "有瑕疵的",
+  "example": "Defective items will be replaced free of charge.",
+  "example_zh": "有瑕疵的商品將免費更換。"
+ },
+ {
+  "word": "commission",
+  "ipa": "/kəˈmɪʃən/",
+  "pos": "n.",
+  "zh": "佣金；委託",
+  "example": "Sales staff earn a 5 percent commission.",
+  "example_zh": "業務人員可賺取百分之五的佣金。"
+ },
+ {
+  "word": "accredited",
+  "ipa": "/əˈkredɪtɪd/",
+  "pos": "adj.",
+  "zh": "經認可的",
+  "example": "The program is accredited by the Ministry of Education.",
+  "example_zh": "此課程經教育部認可。"
+ },
+ {
+  "word": "supplement",
+  "ipa": "/ˈsʌplɪment/",
+  "pos": "v.",
+  "zh": "補充",
+  "example": "He supplements his income by teaching at night.",
+  "example_zh": "他晚上教書來補貼收入。"
+ },
+ {
+  "word": "replace",
+  "ipa": "/rɪˈpleɪs/",
+  "pos": "v.",
+  "zh": "替換；取代",
+  "example": "We need to replace the old printer.",
+  "example_zh": "我們需要更換那台舊印表機。"
+ },
+ {
+  "word": "overwhelming",
+  "ipa": "/ˌoʊvərˈwelmɪŋ/",
+  "pos": "adj.",
+  "zh": "壓倒性的",
+  "example": "The response to the ad was overwhelming.",
+  "example_zh": "廣告的回響熱烈。"
+ },
+ {
+  "word": "incentive",
+  "ipa": "/ɪnˈsentɪv/",
+  "pos": "n.",
+  "zh": "獎勵；誘因",
+  "example": "The sales team was offered a cash incentive for reaching its target.",
+  "example_zh": "業務團隊達標可獲得現金獎勵。"
+ },
+ {
+  "word": "interface",
+  "ipa": "/ˈɪntərfeɪs/",
+  "pos": "n.",
+  "zh": "介面",
+  "example": "The new interface is easier to use.",
+  "example_zh": "新介面更容易使用。"
+ },
+ {
+  "word": "ensure",
+  "ipa": "/ɪnˈʃʊr/",
+  "pos": "v.",
+  "zh": "確保",
+  "example": "Please ensure that all doors are locked.",
+  "example_zh": "請確保所有門都已上鎖。"
+ },
+ {
+  "word": "initiative",
+  "ipa": "/ɪˈnɪʃətɪv/",
+  "pos": "n.",
+  "zh": "新措施；主動性",
+  "example": "The city launched an initiative to reduce waste.",
+  "example_zh": "市政府推出了減少垃圾的新措施。"
+ },
+ {
+  "word": "convert",
+  "ipa": "/kənˈvɜːrt/",
+  "pos": "v.",
+  "zh": "轉換；改變",
+  "example": "The warehouse was converted into offices.",
+  "example_zh": "那間倉庫被改建成辦公室。"
+ },
+ {
+  "word": "property",
+  "ipa": "/ˈprɑːpərti/",
+  "pos": "n.",
+  "zh": "房地產；財產",
+  "example": "Property prices in the city center keep rising.",
+  "example_zh": "市中心的房價持續上漲。"
+ },
+ {
+  "word": "forecast",
+  "ipa": "/ˈfɔːrkæst/",
+  "pos": "n.",
+  "zh": "預測",
+  "example": "Sales forecasts for next year look promising.",
+  "example_zh": "明年的銷售預測看起來很樂觀。"
+ },
+ {
+  "word": "expense",
+  "ipa": "/ɪkˈspens/",
+  "pos": "n.",
+  "zh": "費用；開銷",
+  "example": "Travel expenses will be reimbursed by the company.",
+  "example_zh": "差旅費用將由公司報銷。"
+ },
+ {
+  "word": "fabricate",
+  "ipa": "/ˈfæbrɪkeɪt/",
+  "pos": "v.",
+  "zh": "製造；捏造",
+  "example": "The parts are fabricated in our own factory.",
+  "example_zh": "這些零件在我們自己的工廠製造。"
+ },
+ {
+  "word": "account",
+  "ipa": "/əˈkaʊnt/",
+  "pos": "n.",
+  "zh": "帳戶；客戶",
+  "example": "He opened a savings account at a local bank.",
+  "example_zh": "他在當地銀行開了一個儲蓄帳戶。"
+ },
+ {
+  "word": "bankrupt",
+  "ipa": "/ˈbæŋkrʌpt/",
+  "pos": "adj.",
+  "zh": "破產的",
+  "example": "The retailer went bankrupt after years of losses.",
+  "example_zh": "這家零售商連年虧損後破產了。"
+ },
+ {
+  "word": "impose",
+  "ipa": "/ɪmˈpoʊz/",
+  "pos": "v.",
+  "zh": "強加；徵收",
+  "example": "The city imposed a fee on plastic bags.",
+  "example_zh": "市政府對塑膠袋收取費用。"
+ },
+ {
+  "word": "customs",
+  "ipa": "/ˈkʌstəmz/",
+  "pos": "n.",
+  "zh": "海關",
+  "example": "We went through customs quickly.",
+  "example_zh": "我們很快就通過了海關。"
+ },
+ {
+  "word": "amend",
+  "ipa": "/əˈmend/",
+  "pos": "v.",
+  "zh": "修正（法律、文件）",
+  "example": "The contract was amended to include a new deadline.",
+  "example_zh": "合約經修正加入新的期限。"
+ },
+ {
+  "word": "supervise",
+  "ipa": "/ˈsuːpərvaɪz/",
+  "pos": "v.",
+  "zh": "監督；管理",
+  "example": "She supervises a team of twelve technicians.",
+  "example_zh": "她管理一個十二人的技術人員團隊。"
+ },
+ {
+  "word": "commodity",
+  "ipa": "/kəˈmɑːdəti/",
+  "pos": "n.",
+  "zh": "商品；日用品",
+  "example": "Coffee is one of the most traded commodities.",
+  "example_zh": "咖啡是交易量最大的商品之一。"
+ },
+ {
+  "word": "proceeds",
+  "ipa": "/ˈproʊsiːdz/",
+  "pos": "n.",
+  "zh": "收益；所得",
+  "example": "All proceeds from the sale will go to charity.",
+  "example_zh": "義賣所得將全數捐給慈善機構。"
+ },
+ {
+  "word": "supplier",
+  "ipa": "/səˈplaɪər/",
+  "pos": "n.",
+  "zh": "供應商",
+  "example": "We changed suppliers to reduce costs.",
+  "example_zh": "我們更換供應商以降低成本。"
+ },
+ {
+  "word": "concise",
+  "ipa": "/kənˈsaɪs/",
+  "pos": "adj.",
+  "zh": "簡潔的",
+  "example": "Keep your presentation clear and concise.",
+  "example_zh": "簡報請保持清楚簡潔。"
+ },
+ {
+  "word": "persuade",
+  "ipa": "/pərˈsweɪd/",
+  "pos": "v.",
+  "zh": "說服",
+  "example": "She persuaded the client to sign the deal.",
+  "example_zh": "她說服客戶簽下這筆交易。"
+ },
+ {
+  "word": "inflation",
+  "ipa": "/ɪnˈfleɪʃən/",
+  "pos": "n.",
+  "zh": "通貨膨脹",
+  "example": "Rising inflation has increased the cost of living.",
+  "example_zh": "通膨上升使生活成本增加。"
+ },
+ {
+  "word": "deteriorate",
+  "ipa": "/dɪˈtɪriəreɪt/",
+  "pos": "v.",
+  "zh": "惡化",
+  "example": "The road conditions deteriorated after the storm.",
+  "example_zh": "暴風雨後路況惡化了。"
+ },
+ {
+  "word": "generate",
+  "ipa": "/ˈdʒenəreɪt/",
+  "pos": "v.",
+  "zh": "產生",
+  "example": "The campaign generated a lot of interest.",
+  "example_zh": "這次活動引起很大的關注。"
+ },
+ {
+  "word": "log in",
+  "ipa": "/ˌlɔːɡ ˈɪn/",
+  "pos": "v.",
+  "zh": "登入",
+  "example": "Log in to your account to view your orders.",
+  "example_zh": "登入帳戶即可查看訂單。"
+ },
+ {
+  "word": "debt",
+  "ipa": "/det/",
+  "pos": "n.",
+  "zh": "債務",
+  "example": "The company paid off its debt ahead of schedule.",
+  "example_zh": "公司提前還清了債務。"
+ },
+ {
+  "word": "baggage claim",
+  "ipa": "/ˈbæɡɪdʒ kleɪm/",
+  "pos": "n.",
+  "zh": "行李提領處",
+  "example": "Your bags will be at baggage claim 4.",
+  "example_zh": "您的行李會在四號行李提領處。"
+ },
+ {
+  "word": "revision",
+  "ipa": "/rɪˈvɪʒən/",
+  "pos": "n.",
+  "zh": "修訂",
+  "example": "The manual is undergoing revision.",
+  "example_zh": "這本手冊正在修訂中。"
+ },
+ {
+  "word": "remind",
+  "ipa": "/rɪˈmaɪnd/",
+  "pos": "v.",
+  "zh": "提醒",
+  "example": "This is to remind you of tomorrow's meeting.",
+  "example_zh": "特此提醒您明天的會議。"
+ },
+ {
+  "word": "courier",
+  "ipa": "/ˈkʊriər/",
+  "pos": "n.",
+  "zh": "快遞員；快遞公司",
+  "example": "The documents were sent by courier.",
+  "example_zh": "文件已經以快遞寄出。"
+ },
+ {
+  "word": "equity",
+  "ipa": "/ˈekwəti/",
+  "pos": "n.",
+  "zh": "股權；權益",
+  "example": "The investors now hold 30 percent equity in the startup.",
+  "example_zh": "投資人現在持有這家新創公司三成股權。"
+ },
+ {
+  "word": "catalog",
+  "ipa": "/ˈkætəlɔːɡ/",
+  "pos": "n.",
+  "zh": "目錄",
+  "example": "Our new catalog features over 2,000 items.",
+  "example_zh": "我們的新目錄收錄了超過兩千項商品。"
+ },
+ {
+  "word": "claim",
+  "ipa": "/kleɪm/",
+  "pos": "n.",
+  "zh": "索賠；主張",
+  "example": "He filed an insurance claim after the accident.",
+  "example_zh": "事故後他提出了保險理賠。"
+ },
+ {
+  "word": "protective",
+  "ipa": "/prəˈtektɪv/",
+  "pos": "adj.",
+  "zh": "保護的",
+  "example": "Wear protective gloves at all times.",
+  "example_zh": "請隨時戴上防護手套。"
+ },
+ {
+  "word": "demonstration",
+  "ipa": "/ˌdemənˈstreɪʃən/",
+  "pos": "n.",
+  "zh": "示範",
+  "example": "A cooking demonstration will be held at noon.",
+  "example_zh": "中午將舉行烹飪示範。"
+ },
+ {
+  "word": "apprehensive",
+  "ipa": "/ˌæprɪˈhensɪv/",
+  "pos": "adj.",
+  "zh": "憂慮的",
+  "example": "Some staff are apprehensive about the changes.",
+  "example_zh": "有些員工對這些改變感到不安。"
+ },
+ {
+  "word": "depict",
+  "ipa": "/dɪˈpɪkt/",
+  "pos": "v.",
+  "zh": "描繪",
+  "example": "The painting depicts a busy harbor.",
+  "example_zh": "這幅畫描繪一個繁忙的港口。"
+ },
+ {
+  "word": "cuisine",
+  "ipa": "/kwɪˈziːn/",
+  "pos": "n.",
+  "zh": "菜餚；烹飪風格",
+  "example": "The restaurant serves authentic Thai cuisine.",
+  "example_zh": "這家餐廳供應道地泰式料理。"
+ },
+ {
+  "word": "exhibit",
+  "ipa": "/ɪɡˈzɪbɪt/",
+  "pos": "v.",
+  "zh": "展示；展出",
+  "example": "Over 300 companies will exhibit at the trade show.",
+  "example_zh": "將有超過三百家公司在商展中參展。"
+ },
+ {
+  "word": "appliance",
+  "ipa": "/əˈplaɪəns/",
+  "pos": "n.",
+  "zh": "家電；器具",
+  "example": "The store sells kitchen appliances.",
+  "example_zh": "這家店販售廚房家電。"
+ },
+ {
+  "word": "deficit",
+  "ipa": "/ˈdefɪsɪt/",
+  "pos": "n.",
+  "zh": "赤字；虧損",
+  "example": "The city is facing a budget deficit.",
+  "example_zh": "該市正面臨預算赤字。"
+ },
+ {
+  "word": "collaborate",
+  "ipa": "/kəˈlæbəreɪt/",
+  "pos": "v.",
+  "zh": "合作",
+  "example": "The two teams collaborated on the design.",
+  "example_zh": "兩個團隊合作完成這項設計。"
+ },
+ {
+  "word": "consult",
+  "ipa": "/kənˈsʌlt/",
+  "pos": "v.",
+  "zh": "諮詢；查閱",
+  "example": "Consult the manual before using the device.",
+  "example_zh": "使用裝置前請先查閱手冊。"
+ },
+ {
+  "word": "respond",
+  "ipa": "/rɪˈspɑːnd/",
+  "pos": "v.",
+  "zh": "回應；回覆",
+  "example": "We will respond to your request within 48 hours.",
+  "example_zh": "我們會在四十八小時內回覆您的請求。"
+ },
+ {
+  "word": "warranty",
+  "ipa": "/ˈwɔːrənti/",
+  "pos": "n.",
+  "zh": "保固；保證書",
+  "example": "The printer comes with a two-year warranty.",
+  "example_zh": "這台印表機附兩年保固。"
+ },
+ {
+  "word": "lobby",
+  "ipa": "/ˈlɑːbi/",
+  "pos": "n.",
+  "zh": "大廳",
+  "example": "I'll meet you in the hotel lobby.",
+  "example_zh": "我在飯店大廳和你碰面。"
+ },
+ {
+  "word": "dismiss",
+  "ipa": "/dɪsˈmɪs/",
+  "pos": "v.",
+  "zh": "解僱；駁回",
+  "example": "He was dismissed for repeated lateness.",
+  "example_zh": "他因屢次遲到而被解僱。"
+ },
+ {
+  "word": "spreadsheet",
+  "ipa": "/ˈspredʃiːt/",
+  "pos": "n.",
+  "zh": "試算表",
+  "example": "I entered all the figures into a spreadsheet.",
+  "example_zh": "我把所有數字都輸入試算表了。"
+ },
+ {
+  "word": "emission",
+  "ipa": "/iˈmɪʃən/",
+  "pos": "n.",
+  "zh": "排放（物）",
+  "example": "The new engine cuts carbon emissions by half.",
+  "example_zh": "新引擎讓碳排放減半。"
+ },
+ {
+  "word": "conform",
+  "ipa": "/kənˈfɔːrm/",
+  "pos": "v.",
+  "zh": "符合；遵從",
+  "example": "All products conform to EU standards.",
+  "example_zh": "所有產品都符合歐盟標準。"
+ },
+ {
+  "word": "expiration",
+  "ipa": "/ˌekspəˈreɪʃən/",
+  "pos": "n.",
+  "zh": "到期",
+  "example": "Check the expiration date before use.",
+  "example_zh": "使用前請檢查有效期限。"
+ },
+ {
+  "word": "recycle",
+  "ipa": "/riːˈsaɪkəl/",
+  "pos": "v.",
+  "zh": "回收",
+  "example": "We recycle paper, glass, and plastic.",
+  "example_zh": "我們回收紙張、玻璃和塑膠。"
+ },
+ {
+  "word": "constraint",
+  "ipa": "/kənˈstreɪnt/",
+  "pos": "n.",
+  "zh": "限制；約束",
+  "example": "Budget constraints forced us to cancel the event.",
+  "example_zh": "預算限制迫使我們取消活動。"
+ },
+ {
+  "word": "eager",
+  "ipa": "/ˈiːɡər/",
+  "pos": "adj.",
+  "zh": "渴望的",
+  "example": "We are eager to hear your feedback.",
+  "example_zh": "我們很期待聽到您的意見。"
+ },
+ {
+  "word": "monitor",
+  "ipa": "/ˈmɑːnɪtər/",
+  "pos": "v.",
+  "zh": "監控",
+  "example": "Engineers monitor the system around the clock.",
+  "example_zh": "工程師全天候監控系統。"
+ },
+ {
+  "word": "analyze",
+  "ipa": "/ˈænəlaɪz/",
+  "pos": "v.",
+  "zh": "分析",
+  "example": "The team analyzed last year's sales data.",
+  "example_zh": "團隊分析了去年的銷售資料。"
+ },
+ {
+  "word": "warehouse",
+  "ipa": "/ˈwerhaʊs/",
+  "pos": "n.",
+  "zh": "倉庫",
+  "example": "The goods are stored in a warehouse near the port.",
+  "example_zh": "貨物存放在港口附近的倉庫。"
+ },
+ {
+  "word": "embark",
+  "ipa": "/ɪmˈbɑːrk/",
+  "pos": "v.",
+  "zh": "著手；登船",
+  "example": "The company is embarking on a new project.",
+  "example_zh": "公司正著手一個新專案。"
+ },
+ {
+  "word": "renovation",
+  "ipa": "/ˌrenəˈveɪʃən/",
+  "pos": "n.",
+  "zh": "整修",
+  "example": "The museum reopened after a year of renovation.",
+  "example_zh": "博物館整修一年後重新開放。"
+ },
+ {
+  "word": "compile",
+  "ipa": "/kəmˈpaɪl/",
+  "pos": "v.",
+  "zh": "彙編；整理",
+  "example": "She compiled a list of potential clients.",
+  "example_zh": "她整理了一份潛在客戶名單。"
+ },
+ {
+  "word": "clause",
+  "ipa": "/klɔːz/",
+  "pos": "n.",
+  "zh": "條款",
+  "example": "The contract includes a confidentiality clause.",
+  "example_zh": "合約包含保密條款。"
+ },
+ {
+  "word": "shift",
+  "ipa": "/ʃɪft/",
+  "pos": "n.",
+  "zh": "輪班；班次",
+  "example": "The night shift starts at 10 P.M.",
+  "example_zh": "夜班晚上十點開始。"
+ },
+ {
+  "word": "attract",
+  "ipa": "/əˈtrækt/",
+  "pos": "v.",
+  "zh": "吸引",
+  "example": "The festival attracts thousands of visitors each year.",
+  "example_zh": "這個節慶每年吸引數千名遊客。"
+ },
+ {
+  "word": "correspond",
+  "ipa": "/ˌkɔːrəˈspɑːnd/",
+  "pos": "v.",
+  "zh": "通信；符合",
+  "example": "The numbers don't correspond to our records.",
+  "example_zh": "這些數字和我們的紀錄不符。"
+ },
+ {
+  "word": "inspect",
+  "ipa": "/ɪnˈspekt/",
+  "pos": "v.",
+  "zh": "檢查；視察",
+  "example": "Officials will inspect the plant next week.",
+  "example_zh": "官員下週將視察工廠。"
+ },
+ {
+  "word": "widespread",
+  "ipa": "/ˈwaɪdspred/",
+  "pos": "adj.",
+  "zh": "普遍的；廣泛的",
+  "example": "The new policy has received widespread support.",
+  "example_zh": "新政策獲得廣泛支持。"
+ },
+ {
+  "word": "replacement",
+  "ipa": "/rɪˈpleɪsmənt/",
+  "pos": "n.",
+  "zh": "替換品；接替者",
+  "example": "We are looking for a replacement for Ms. Wu.",
+  "example_zh": "我們正在尋找接替吳小姐的人選。"
+ },
+ {
+  "word": "portable",
+  "ipa": "/ˈpɔːrtəbəl/",
+  "pos": "adj.",
+  "zh": "可攜式的",
+  "example": "This portable speaker is waterproof.",
+  "example_zh": "這款可攜式喇叭具防水功能。"
+ },
+ {
+  "word": "compliance",
+  "ipa": "/kəmˈplaɪəns/",
+  "pos": "n.",
+  "zh": "遵守；合規",
+  "example": "The audit checks our compliance with tax laws.",
+  "example_zh": "稽核檢查我們是否遵守稅法。"
+ },
+ {
+  "word": "accumulate",
+  "ipa": "/əˈkjuːmjəleɪt/",
+  "pos": "v.",
+  "zh": "累積",
+  "example": "Members accumulate points with every purchase.",
+  "example_zh": "會員每次消費都可累積點數。"
+ },
+ {
+  "word": "subordinate",
+  "ipa": "/səˈbɔːrdɪnət/",
+  "pos": "n.",
+  "zh": "部屬；下屬",
+  "example": "A good manager listens to the ideas of subordinates.",
+  "example_zh": "好的主管會傾聽部屬的想法。"
+ },
+ {
+  "word": "blueprint",
+  "ipa": "/ˈbluːprɪnt/",
+  "pos": "n.",
+  "zh": "藍圖；設計圖",
+  "example": "The architect showed us the blueprints.",
+  "example_zh": "建築師給我們看了設計藍圖。"
+ },
+ {
+  "word": "contractor",
+  "ipa": "/ˈkɑːntræktər/",
+  "pos": "n.",
+  "zh": "承包商",
+  "example": "We hired a contractor to renovate the kitchen.",
+  "example_zh": "我們請了承包商整修廚房。"
+ },
+ {
+  "word": "delegate",
+  "ipa": "/ˈdelɪɡeɪt/",
+  "pos": "v.",
+  "zh": "委派；授權",
+  "example": "Managers should delegate routine tasks to their staff.",
+  "example_zh": "主管應將例行工作委派給員工。"
+ },
+ {
+  "word": "receipt",
+  "ipa": "/rɪˈsiːt/",
+  "pos": "n.",
+  "zh": "收據",
+  "example": "Please keep your receipt as proof of purchase.",
+  "example_zh": "請保留收據作為購買證明。"
+ },
+ {
+  "word": "appraise",
+  "ipa": "/əˈpreɪz/",
+  "pos": "v.",
+  "zh": "估價；評價",
+  "example": "The house was appraised at two million dollars.",
+  "example_zh": "那棟房子估價兩百萬美元。"
+ },
+ {
+  "word": "retailer",
+  "ipa": "/ˈriːteɪlər/",
+  "pos": "n.",
+  "zh": "零售商",
+  "example": "The product is available from major retailers.",
+  "example_zh": "這項產品在各大零售商均有販售。"
+ },
+ {
+  "word": "vacate",
+  "ipa": "/ˈveɪkeɪt/",
+  "pos": "v.",
+  "zh": "騰出；空出",
+  "example": "Guests must vacate their rooms by noon.",
+  "example_zh": "房客須於中午前退房。"
+ },
+ {
+  "word": "enhance",
+  "ipa": "/ɪnˈhæns/",
+  "pos": "v.",
+  "zh": "增強；提升",
+  "example": "The update enhances the security of the app.",
+  "example_zh": "這次更新提升了應用程式的安全性。"
+ },
+ {
+  "word": "outweigh",
+  "ipa": "/ˌaʊtˈweɪ/",
+  "pos": "v.",
+  "zh": "勝過；比⋯重要",
+  "example": "The benefits outweigh the costs.",
+  "example_zh": "好處大於成本。"
+ },
+ {
+  "word": "curator",
+  "ipa": "/kjʊˈreɪtər/",
+  "pos": "n.",
+  "zh": "（博物館）館長；策展人",
+  "example": "The curator gave a talk about the collection.",
+  "example_zh": "策展人針對館藏進行了演講。"
+ },
+ {
+  "word": "unprecedented",
+  "ipa": "/ʌnˈpresɪdentɪd/",
+  "pos": "adj.",
+  "zh": "前所未有的",
+  "example": "The company enjoyed unprecedented growth last year.",
+  "example_zh": "公司去年經歷了前所未有的成長。"
+ },
+ {
+  "word": "invoice",
+  "ipa": "/ˈɪnvɔɪs/",
+  "pos": "n.",
+  "zh": "發票；請款單",
+  "example": "Payment is due within 30 days of the invoice date.",
+  "example_zh": "款項應於發票日期起三十天內支付。"
+ },
+ {
+  "word": "transition",
+  "ipa": "/trænˈzɪʃən/",
+  "pos": "n.",
+  "zh": "過渡；轉變",
+  "example": "The transition to the new system went smoothly.",
+  "example_zh": "轉換到新系統的過程很順利。"
+ },
+ {
+  "word": "equivalent",
+  "ipa": "/ɪˈkwɪvələnt/",
+  "pos": "adj.",
+  "zh": "相等的；相當的",
+  "example": "A bachelor's degree or equivalent experience is required.",
+  "example_zh": "需具備學士學位或同等經驗。"
+ },
+ {
+  "word": "testimonial",
+  "ipa": "/ˌtestɪˈmoʊniəl/",
+  "pos": "n.",
+  "zh": "推薦文；使用心得",
+  "example": "Read testimonials from our satisfied clients.",
+  "example_zh": "看看滿意客戶的推薦心得。"
+ },
+ {
+  "word": "outsource",
+  "ipa": "/ˈaʊtsɔːrs/",
+  "pos": "v.",
+  "zh": "外包",
+  "example": "We outsource our customer service to another company.",
+  "example_zh": "我們把客服外包給另一家公司。"
+ },
+ {
+  "word": "currency",
+  "ipa": "/ˈkɜːrənsi/",
+  "pos": "n.",
+  "zh": "貨幣",
+  "example": "Prices are listed in local currency.",
+  "example_zh": "價格以當地貨幣標示。"
+ },
+ {
+  "word": "checkup",
+  "ipa": "/ˈtʃekʌp/",
+  "pos": "n.",
+  "zh": "健康檢查",
+  "example": "Employees receive a free annual checkup.",
+  "example_zh": "員工每年可享免費健康檢查。"
+ },
+ {
+  "word": "concentrate",
+  "ipa": "/ˈkɑːnsəntreɪt/",
+  "pos": "v.",
+  "zh": "集中；專心",
+  "example": "We will concentrate on the domestic market.",
+  "example_zh": "我們將專注於國內市場。"
+ },
+ {
+  "word": "offset",
+  "ipa": "/ˌɔːfˈset/",
+  "pos": "v.",
+  "zh": "抵銷；彌補",
+  "example": "Higher sales offset the rise in costs.",
+  "example_zh": "銷售成長抵銷了成本上升。"
+ },
+ {
+  "word": "summarize",
+  "ipa": "/ˈsʌməraɪz/",
+  "pos": "v.",
+  "zh": "總結；概括",
+  "example": "Could you summarize the main points?",
+  "example_zh": "你可以總結一下重點嗎？"
+ },
+ {
+  "word": "merger",
+  "ipa": "/ˈmɜːrdʒər/",
+  "pos": "n.",
+  "zh": "合併",
+  "example": "The merger created the largest airline in Asia.",
+  "example_zh": "這次合併造就了亞洲最大的航空公司。"
+ },
+ {
+  "word": "recognize",
+  "ipa": "/ˈrekəɡnaɪz/",
+  "pos": "v.",
+  "zh": "表揚；認出",
+  "example": "She was recognized for her outstanding service.",
+  "example_zh": "她因傑出服務而獲得表揚。"
+ },
+ {
+  "word": "renowned",
+  "ipa": "/rɪˈnaʊnd/",
+  "pos": "adj.",
+  "zh": "著名的",
+  "example": "The dish was created by a renowned chef.",
+  "example_zh": "這道菜由一位知名主廚所創。"
+ },
+ {
+  "word": "urgent",
+  "ipa": "/ˈɜːrdʒənt/",
+  "pos": "adj.",
+  "zh": "緊急的",
+  "example": "I have an urgent message for Mr. Kim.",
+  "example_zh": "我有一則急件要給金先生。"
+ },
+ {
+  "word": "finance",
+  "ipa": "/ˈfaɪnæns/",
+  "pos": "v.",
+  "zh": "提供資金；融資",
+  "example": "The project was financed by a bank loan.",
+  "example_zh": "這項專案以銀行貸款籌措資金。"
+ },
+ {
+  "word": "fiscal",
+  "ipa": "/ˈfɪskəl/",
+  "pos": "adj.",
+  "zh": "財政的；會計年度的",
+  "example": "The fiscal year ends on June 30.",
+  "example_zh": "會計年度於六月三十日結束。"
+ },
+ {
+  "word": "dividend",
+  "ipa": "/ˈdɪvɪdend/",
+  "pos": "n.",
+  "zh": "股息；紅利",
+  "example": "Shareholders will receive a dividend in December.",
+  "example_zh": "股東將於十二月收到股息。"
+ },
+ {
+  "word": "market research",
+  "ipa": "/ˈmɑːrkɪt rɪˈsɜːrtʃ/",
+  "pos": "n.",
+  "zh": "市場調查",
+  "example": "Market research shows strong demand in Asia.",
+  "example_zh": "市場調查顯示亞洲需求強勁。"
+ },
+ {
+  "word": "machinery",
+  "ipa": "/məˈʃiːnəri/",
+  "pos": "n.",
+  "zh": "機器；機械",
+  "example": "The factory replaced its old machinery.",
+  "example_zh": "工廠更換了老舊機器。"
+ },
+ {
+  "word": "fluctuate",
+  "ipa": "/ˈflʌktʃueɪt/",
+  "pos": "v.",
+  "zh": "波動；起伏",
+  "example": "Fuel prices fluctuate from week to week.",
+  "example_zh": "燃油價格每週都在波動。"
+ },
+ {
+  "word": "spacious",
+  "ipa": "/ˈspeɪʃəs/",
+  "pos": "adj.",
+  "zh": "寬敞的",
+  "example": "The new office is bright and spacious.",
+  "example_zh": "新辦公室明亮又寬敞。"
+ },
+ {
+  "word": "streamline",
+  "ipa": "/ˈstriːmlaɪn/",
+  "pos": "v.",
+  "zh": "簡化；使有效率",
+  "example": "We streamlined the ordering process.",
+  "example_zh": "我們簡化了訂購流程。"
+ },
+ {
+  "word": "sustainable",
+  "ipa": "/səˈsteɪnəbəl/",
+  "pos": "adj.",
+  "zh": "永續的；可持續的",
+  "example": "The company is committed to sustainable practices.",
+  "example_zh": "公司致力於永續經營。"
+ },
+ {
+  "word": "duplicate",
+  "ipa": "/ˈduːplɪkət/",
+  "pos": "n.",
+  "zh": "副本；複製品",
+  "example": "Please keep a duplicate of the form.",
+  "example_zh": "請保留這份表格的副本。"
+ },
+ {
+  "word": "incur",
+  "ipa": "/ɪnˈkɜːr/",
+  "pos": "v.",
+  "zh": "招致；承擔（費用）",
+  "example": "Late payments will incur a penalty.",
+  "example_zh": "逾期付款將被收取罰款。"
+ },
+ {
+  "word": "jeopardize",
+  "ipa": "/ˈdʒepərdaɪz/",
+  "pos": "v.",
+  "zh": "危及",
+  "example": "Missing the deadline could jeopardize the contract.",
+  "example_zh": "錯過截止日期可能危及這份合約。"
+ },
+ {
+  "word": "competent",
+  "ipa": "/ˈkɑːmpɪtənt/",
+  "pos": "adj.",
+  "zh": "能幹的；稱職的",
+  "example": "She is a highly competent project manager.",
+  "example_zh": "她是一位非常稱職的專案經理。"
+ },
+ {
+  "word": "negotiate",
+  "ipa": "/nɪˈɡoʊʃieɪt/",
+  "pos": "v.",
+  "zh": "談判；協商",
+  "example": "We negotiated a better price with the supplier.",
+  "example_zh": "我們和供應商談到更好的價格。"
+ },
+ {
+  "word": "critic",
+  "ipa": "/ˈkrɪtɪk/",
+  "pos": "n.",
+  "zh": "評論家",
+  "example": "The film was praised by critics.",
+  "example_zh": "這部電影獲得影評人讚賞。"
+ },
+ {
+  "word": "tenant",
+  "ipa": "/ˈtenənt/",
+  "pos": "n.",
+  "zh": "房客；承租人",
+  "example": "Tenants must give one month's notice before moving out.",
+  "example_zh": "房客搬走前必須提前一個月通知。"
+ },
+ {
+  "word": "successor",
+  "ipa": "/səkˈsesər/",
+  "pos": "n.",
+  "zh": "繼任者",
+  "example": "The board has not yet named his successor.",
+  "example_zh": "董事會尚未指定他的繼任者。"
+ },
+ {
+  "word": "certificate",
+  "ipa": "/sərˈtɪfɪkət/",
+  "pos": "n.",
+  "zh": "證書",
+  "example": "Participants will receive a certificate of completion.",
+  "example_zh": "參加者將獲頒結業證書。"
+ },
+ {
+  "word": "coordinator",
+  "ipa": "/koʊˈɔːrdɪneɪtər/",
+  "pos": "n.",
+  "zh": "協調人；統籌",
+  "example": "Contact the event coordinator for details.",
+  "example_zh": "詳情請洽活動統籌人員。"
+ },
+ {
+  "word": "inspector",
+  "ipa": "/ɪnˈspektər/",
+  "pos": "n.",
+  "zh": "檢查員",
+  "example": "A health inspector visited the restaurant.",
+  "example_zh": "一位衛生稽查員來到這家餐廳。"
+ },
+ {
+  "word": "banquet",
+  "ipa": "/ˈbæŋkwɪt/",
+  "pos": "n.",
+  "zh": "宴會",
+  "example": "The awards banquet will be held at the Grand Hotel.",
+  "example_zh": "頒獎晚宴將在圓山飯店舉行。"
+ },
+ {
+  "word": "guarantee",
+  "ipa": "/ˌɡærənˈtiː/",
+  "pos": "v.",
+  "zh": "保證",
+  "example": "We guarantee delivery within 24 hours.",
+  "example_zh": "我們保證二十四小時內送達。"
+ },
+ {
+  "word": "inclement",
+  "ipa": "/ɪnˈklemənt/",
+  "pos": "adj.",
+  "zh": "（天氣）惡劣的",
+  "example": "The game was canceled due to inclement weather.",
+  "example_zh": "比賽因天候惡劣而取消。"
+ },
+ {
+  "word": "bid",
+  "ipa": "/bɪd/",
+  "pos": "n.",
+  "zh": "投標；出價",
+  "example": "Three companies submitted bids for the project.",
+  "example_zh": "三家公司為這個專案投標。"
+ },
+ {
+  "word": "itinerary",
+  "ipa": "/aɪˈtɪnəreri/",
+  "pos": "n.",
+  "zh": "行程表",
+  "example": "I've e-mailed you the itinerary for the business trip.",
+  "example_zh": "我已把出差行程表寄給你了。"
+ },
+ {
+  "word": "mentor",
+  "ipa": "/ˈmentɔːr/",
+  "pos": "n.",
+  "zh": "導師；指導者",
+  "example": "My mentor helped me adjust to the new role.",
+  "example_zh": "我的導師幫助我適應新職務。"
+ },
+ {
+  "word": "evacuate",
+  "ipa": "/ɪˈvækjueɪt/",
+  "pos": "v.",
+  "zh": "疏散；撤離",
+  "example": "The building was evacuated during the fire drill.",
+  "example_zh": "消防演練時大樓人員全數疏散。"
+ },
+ {
+  "word": "briefly",
+  "ipa": "/ˈbriːfli/",
+  "pos": "adv.",
+  "zh": "簡短地",
+  "example": "Let me briefly explain the new procedure.",
+  "example_zh": "讓我簡單說明新程序。"
+ },
+ {
+  "word": "insight",
+  "ipa": "/ˈɪnsaɪt/",
+  "pos": "n.",
+  "zh": "洞見；深入了解",
+  "example": "The report offers valuable insights into the market.",
+  "example_zh": "這份報告提供了對市場的寶貴洞見。"
+ },
+ {
+  "word": "resource",
+  "ipa": "/ˈriːsɔːrs/",
+  "pos": "n.",
+  "zh": "資源",
+  "example": "We don't have enough resources to complete the project.",
+  "example_zh": "我們沒有足夠的資源完成這個專案。"
+ },
+ {
+  "word": "loyal",
+  "ipa": "/ˈlɔɪəl/",
+  "pos": "adj.",
+  "zh": "忠實的",
+  "example": "We reward loyal customers with special discounts.",
+  "example_zh": "我們以特別折扣回饋忠實顧客。"
+ },
+ {
+  "word": "reluctant",
+  "ipa": "/rɪˈlʌktənt/",
+  "pos": "adj.",
+  "zh": "不情願的",
+  "example": "Many customers are reluctant to pay extra fees.",
+  "example_zh": "許多顧客不願意支付額外費用。"
+ },
+ {
+  "word": "branch",
+  "ipa": "/bræntʃ/",
+  "pos": "n.",
+  "zh": "分公司；分行",
+  "example": "The bank is opening a new branch downtown.",
+  "example_zh": "這家銀行將在市中心開設新分行。"
+ },
+ {
+  "word": "efficiency",
+  "ipa": "/ɪˈfɪʃənsi/",
+  "pos": "n.",
+  "zh": "效率",
+  "example": "We need to improve the efficiency of our operations.",
+  "example_zh": "我們需要提高營運效率。"
+ },
+ {
+  "word": "customize",
+  "ipa": "/ˈkʌstəmaɪz/",
+  "pos": "v.",
+  "zh": "客製化",
+  "example": "Customers can customize the color and size.",
+  "example_zh": "顧客可以客製顏色和尺寸。"
+ },
+ {
+  "word": "intend",
+  "ipa": "/ɪnˈtend/",
+  "pos": "v.",
+  "zh": "打算",
+  "example": "We intend to open two more stores next year.",
+  "example_zh": "我們打算明年再開兩家店。"
+ },
+ {
+  "word": "deposit",
+  "ipa": "/dɪˈpɑːzɪt/",
+  "pos": "n.",
+  "zh": "訂金；存款",
+  "example": "A 20 percent deposit is required to reserve the hall.",
+  "example_zh": "預訂會場需支付兩成訂金。"
+ },
+ {
+  "word": "pharmacy",
+  "ipa": "/ˈfɑːrməsi/",
+  "pos": "n.",
+  "zh": "藥局",
+  "example": "You can pick up your prescription at the pharmacy.",
+  "example_zh": "你可以到藥局領處方藥。"
+ },
+ {
+  "word": "pertinent",
+  "ipa": "/ˈpɜːrtɪnənt/",
+  "pos": "adj.",
+  "zh": "相關的；中肯的",
+  "example": "Please include all pertinent information in your report.",
+  "example_zh": "請在報告中納入所有相關資訊。"
+ },
+ {
+  "word": "authorization",
+  "ipa": "/ˌɔːθərəˈzeɪʃən/",
+  "pos": "n.",
+  "zh": "授權；許可",
+  "example": "You need written authorization to enter the lab.",
+  "example_zh": "進入實驗室需要書面許可。"
+ },
+ {
+  "word": "slogan",
+  "ipa": "/ˈsloʊɡən/",
+  "pos": "n.",
+  "zh": "標語；口號",
+  "example": "The slogan was easy to remember.",
+  "example_zh": "那句標語很好記。"
+ },
+ {
+  "word": "mandatory",
+  "ipa": "/ˈmændətɔːri/",
+  "pos": "adj.",
+  "zh": "強制的；必須的",
+  "example": "Attendance at the safety training is mandatory.",
+  "example_zh": "安全訓練必須出席。"
+ },
+ {
+  "word": "valid",
+  "ipa": "/ˈvælɪd/",
+  "pos": "adj.",
+  "zh": "有效的",
+  "example": "This coupon is valid until December 31.",
+  "example_zh": "這張優惠券有效期至十二月三十一日。"
+ },
+ {
+  "word": "redeem",
+  "ipa": "/rɪˈdiːm/",
+  "pos": "v.",
+  "zh": "兌換；贖回",
+  "example": "Points can be redeemed for gifts.",
+  "example_zh": "點數可兌換禮品。"
+ },
+ {
+  "word": "negotiation",
+  "ipa": "/nɪˌɡoʊʃiˈeɪʃən/",
+  "pos": "n.",
+  "zh": "談判；協商",
+  "example": "Negotiations are expected to last several weeks.",
+  "example_zh": "談判預計會持續數週。"
+ },
+ {
+  "word": "plant",
+  "ipa": "/plænt/",
+  "pos": "n.",
+  "zh": "工廠",
+  "example": "The plant produces 10,000 units per day.",
+  "example_zh": "這座工廠每天生產一萬件。"
+ },
+ {
+  "word": "booth",
+  "ipa": "/buːθ/",
+  "pos": "n.",
+  "zh": "攤位",
+  "example": "Visit our booth to see a demonstration.",
+  "example_zh": "歡迎到我們的攤位觀看示範。"
+ },
+ {
+  "word": "prominent",
+  "ipa": "/ˈprɑːmɪnənt/",
+  "pos": "adj.",
+  "zh": "著名的；顯眼的",
+  "example": "The store has a prominent location on Main Street.",
+  "example_zh": "這家店位於主街的顯眼位置。"
+ },
+ {
+  "word": "download",
+  "ipa": "/ˌdaʊnˈloʊd/",
+  "pos": "v.",
+  "zh": "下載",
+  "example": "Download the app to track your order.",
+  "example_zh": "下載應用程式來追蹤訂單。"
+ },
+ {
+  "word": "verify",
+  "ipa": "/ˈverɪfaɪ/",
+  "pos": "v.",
+  "zh": "核實；驗證",
+  "example": "Please verify your e-mail address.",
+  "example_zh": "請驗證您的電子郵件地址。"
+ },
+ {
+  "word": "adjustment",
+  "ipa": "/əˈdʒʌstmənt/",
+  "pos": "n.",
+  "zh": "調整",
+  "example": "We made a few adjustments to the schedule.",
+  "example_zh": "我們對時程做了一些調整。"
+ },
+ {
+  "word": "device",
+  "ipa": "/dɪˈvaɪs/",
+  "pos": "n.",
+  "zh": "裝置",
+  "example": "Please turn off all electronic devices.",
+  "example_zh": "請關閉所有電子裝置。"
+ },
+ {
+  "word": "recommend",
+  "ipa": "/ˌrekəˈmend/",
+  "pos": "v.",
+  "zh": "推薦；建議",
+  "example": "I highly recommend this restaurant.",
+  "example_zh": "我強力推薦這家餐廳。"
+ },
+ {
+  "word": "clarify",
+  "ipa": "/ˈklærəfaɪ/",
+  "pos": "v.",
+  "zh": "澄清；闡明",
+  "example": "Could you clarify what you mean?",
+  "example_zh": "你可以說明一下你的意思嗎？"
+ },
+ {
+  "word": "reinforce",
+  "ipa": "/ˌriːɪnˈfɔːrs/",
+  "pos": "v.",
+  "zh": "加強；強化",
+  "example": "The training reinforces good safety habits.",
+  "example_zh": "這項訓練強化了良好的安全習慣。"
+ },
+ {
+  "word": "collateral",
+  "ipa": "/kəˈlætərəl/",
+  "pos": "n.",
+  "zh": "擔保品；抵押品",
+  "example": "He used his house as collateral for the loan.",
+  "example_zh": "他用房子作為貸款的擔保品。"
+ },
+ {
+  "word": "attorney",
+  "ipa": "/əˈtɜːrni/",
+  "pos": "n.",
+  "zh": "律師",
+  "example": "Our attorney reviewed the documents.",
+  "example_zh": "我們的律師審閱了這些文件。"
+ },
+ {
+  "word": "restriction",
+  "ipa": "/rɪˈstrɪkʃən/",
+  "pos": "n.",
+  "zh": "限制",
+  "example": "There are restrictions on how much luggage you can bring.",
+  "example_zh": "你能帶的行李數量有限制。"
+ },
+ {
+  "word": "retire",
+  "ipa": "/rɪˈtaɪər/",
+  "pos": "v.",
+  "zh": "退休",
+  "example": "Our founder will retire at the end of the year.",
+  "example_zh": "我們的創辦人將於年底退休。"
+ },
+ {
+  "word": "extension",
+  "ipa": "/ɪkˈstenʃən/",
+  "pos": "n.",
+  "zh": "延期；分機",
+  "example": "Please call me at extension 204.",
+  "example_zh": "請撥分機 204 找我。"
+ },
+ {
+  "word": "availability",
+  "ipa": "/əˌveɪləˈbɪləti/",
+  "pos": "n.",
+  "zh": "可用性；有空",
+  "example": "Please check the availability of the meeting room.",
+  "example_zh": "請確認會議室是否可用。"
+ },
+ {
+  "word": "manual",
+  "ipa": "/ˈmænjuəl/",
+  "pos": "n.",
+  "zh": "使用手冊",
+  "example": "Read the instruction manual carefully.",
+  "example_zh": "請仔細閱讀使用說明書。"
+ },
+ {
+  "word": "entrepreneur",
+  "ipa": "/ˌɑːntrəprəˈnɜːr/",
+  "pos": "n.",
+  "zh": "企業家；創業者",
+  "example": "The young entrepreneur started her business online.",
+  "example_zh": "這位年輕創業者從網路起家。"
+ },
+ {
+  "word": "detour",
+  "ipa": "/ˈdiːtʊr/",
+  "pos": "n.",
+  "zh": "繞道",
+  "example": "Drivers must take a detour due to road work.",
+  "example_zh": "因道路施工，駕駛人必須繞道。"
+ },
+ {
+  "word": "forward",
+  "ipa": "/ˈfɔːrwərd/",
+  "pos": "v.",
+  "zh": "轉寄；轉交",
+  "example": "I'll forward the e-mail to you.",
+  "example_zh": "我會把那封電子郵件轉寄給你。"
+ },
+ {
+  "word": "alleviate",
+  "ipa": "/əˈliːvieɪt/",
+  "pos": "v.",
+  "zh": "減輕；緩和",
+  "example": "The new road should alleviate traffic congestion.",
+  "example_zh": "新道路應該能緩解交通壅塞。"
+ },
+ {
+  "word": "host",
+  "ipa": "/hoʊst/",
+  "pos": "v.",
+  "zh": "主辦；主持",
+  "example": "Our city will host the international expo.",
+  "example_zh": "我們的城市將主辦國際博覽會。"
+ },
+ {
+  "word": "parcel",
+  "ipa": "/ˈpɑːrsəl/",
+  "pos": "n.",
+  "zh": "包裹",
+  "example": "Parcels must be collected within seven days.",
+  "example_zh": "包裹須於七日內領取。"
+ },
+ {
+  "word": "technical",
+  "ipa": "/ˈteknɪkəl/",
+  "pos": "adj.",
+  "zh": "技術的",
+  "example": "We are experiencing technical difficulties.",
+  "example_zh": "我們正遇到技術問題。"
+ },
+ {
+  "word": "assess",
+  "ipa": "/əˈses/",
+  "pos": "v.",
+  "zh": "評估",
+  "example": "Experts are assessing the damage.",
+  "example_zh": "專家正在評估損害情況。"
+ },
+ {
+  "word": "assure",
+  "ipa": "/əˈʃʊr/",
+  "pos": "v.",
+  "zh": "向⋯保證",
+  "example": "I assure you the problem will be fixed.",
+  "example_zh": "我向您保證問題會被解決。"
+ },
+ {
+  "word": "dedicated",
+  "ipa": "/ˈdedɪkeɪtɪd/",
+  "pos": "adj.",
+  "zh": "盡心盡力的；專用的",
+  "example": "We thank our dedicated volunteers for their hard work.",
+  "example_zh": "感謝我們盡心盡力的志工們的辛勞。"
+ },
+ {
+  "word": "quarterly",
+  "ipa": "/ˈkwɔːrtərli/",
+  "pos": "adj.",
+  "zh": "每季的",
+  "example": "The quarterly report will be released next week.",
+  "example_zh": "季報將於下週發布。"
+ },
+ {
+  "word": "appropriate",
+  "ipa": "/əˈproʊpriət/",
+  "pos": "adj.",
+  "zh": "適當的",
+  "example": "Please wear appropriate clothing to the interview.",
+  "example_zh": "面試請穿著得體。"
+ },
+ {
+  "word": "wholesale",
+  "ipa": "/ˈhoʊlseɪl/",
+  "pos": "adj.",
+  "zh": "批發的",
+  "example": "We buy coffee beans at wholesale prices.",
+  "example_zh": "我們以批發價購買咖啡豆。"
+ },
+ {
+  "word": "landlord",
+  "ipa": "/ˈlændlɔːrd/",
+  "pos": "n.",
+  "zh": "房東",
+  "example": "The landlord agreed to repair the heating system.",
+  "example_zh": "房東同意修理暖氣系統。"
+ },
+ {
+  "word": "surge",
+  "ipa": "/sɜːrdʒ/",
+  "pos": "n.",
+  "zh": "激增；暴漲",
+  "example": "There has been a surge in online orders.",
+  "example_zh": "線上訂單激增。"
+ },
+ {
+  "word": "admission",
+  "ipa": "/ədˈmɪʃən/",
+  "pos": "n.",
+  "zh": "入場（費）；入學",
+  "example": "Admission is free for children under 12.",
+  "example_zh": "十二歲以下兒童免費入場。"
+ },
+ {
+  "word": "résumé",
+  "ipa": "/ˈrezəmeɪ/",
+  "pos": "n.",
+  "zh": "履歷表",
+  "example": "Attach your résumé and a cover letter to the e-mail.",
+  "example_zh": "請在電子郵件中附上履歷和求職信。"
+ },
+ {
+  "word": "orientation",
+  "ipa": "/ˌɔːriənˈteɪʃən/",
+  "pos": "n.",
+  "zh": "新人訓練；說明會",
+  "example": "New hires must attend a two-day orientation.",
+  "example_zh": "新進人員必須參加為期兩天的新人訓練。"
+ },
+ {
+  "word": "sightseeing",
+  "ipa": "/ˈsaɪtsiːɪŋ/",
+  "pos": "n.",
+  "zh": "觀光",
+  "example": "We spent the afternoon sightseeing in Kyoto.",
+  "example_zh": "我們下午在京都觀光。"
+ },
+ {
+  "word": "colleague",
+  "ipa": "/ˈkɑːliːɡ/",
+  "pos": "n.",
+  "zh": "同事",
+  "example": "I'll ask a colleague to cover my shift tomorrow.",
+  "example_zh": "我會請同事明天幫我代班。"
+ },
+ {
+  "word": "congestion",
+  "ipa": "/kənˈdʒestʃən/",
+  "pos": "n.",
+  "zh": "擁擠；塞車",
+  "example": "Traffic congestion is worse during rush hour.",
+  "example_zh": "尖峰時段塞車更嚴重。"
+ },
+ {
+  "word": "landmark",
+  "ipa": "/ˈlændmɑːrk/",
+  "pos": "n.",
+  "zh": "地標",
+  "example": "Taipei 101 is the city's most famous landmark.",
+  "example_zh": "台北 101 是這座城市最有名的地標。"
+ },
+ {
+  "word": "seminar",
+  "ipa": "/ˈsemɪnɑːr/",
+  "pos": "n.",
+  "zh": "研討會",
+  "example": "Registration for the marketing seminar is now open.",
+  "example_zh": "行銷研討會現在開放報名。"
+ },
+ {
+  "word": "arrange",
+  "ipa": "/əˈreɪndʒ/",
+  "pos": "v.",
+  "zh": "安排；整理",
+  "example": "I'll arrange a meeting with the client.",
+  "example_zh": "我會安排和客戶開會。"
+ },
+ {
+  "word": "tentative",
+  "ipa": "/ˈtentətɪv/",
+  "pos": "adj.",
+  "zh": "暫定的",
+  "example": "We have a tentative date of June 5 for the event.",
+  "example_zh": "活動暫定於六月五日舉行。"
+ },
+ {
+  "word": "probation",
+  "ipa": "/proʊˈbeɪʃən/",
+  "pos": "n.",
+  "zh": "試用期",
+  "example": "New employees have a three-month probation period.",
+  "example_zh": "新進員工有三個月試用期。"
+ },
+ {
+  "word": "occupy",
+  "ipa": "/ˈɑːkjəpaɪ/",
+  "pos": "v.",
+  "zh": "佔用；佔據",
+  "example": "The company occupies the top three floors.",
+  "example_zh": "公司佔用頂樓三層。"
+ },
+ {
+  "word": "apologize",
+  "ipa": "/əˈpɑːlədʒaɪz/",
+  "pos": "v.",
+  "zh": "道歉",
+  "example": "We apologize for any inconvenience.",
+  "example_zh": "造成任何不便，敬請見諒。"
+ },
+ {
+  "word": "fleet",
+  "ipa": "/fliːt/",
+  "pos": "n.",
+  "zh": "車隊；船隊",
+  "example": "The company has a fleet of 200 delivery trucks.",
+  "example_zh": "公司有兩百輛貨車組成的車隊。"
+ },
+ {
+  "word": "approximately",
+  "ipa": "/əˈprɑːksɪmətli/",
+  "pos": "adv.",
+  "zh": "大約",
+  "example": "The flight takes approximately three hours.",
+  "example_zh": "航程大約三小時。"
+ },
+ {
+  "word": "minutes",
+  "ipa": "/ˈmɪnɪts/",
+  "pos": "n.",
+  "zh": "會議紀錄",
+  "example": "Could you take the minutes at today's meeting?",
+  "example_zh": "你可以負責今天會議的紀錄嗎？"
+ },
+ {
+  "word": "electronic",
+  "ipa": "/ɪˌlekˈtrɑːnɪk/",
+  "pos": "adj.",
+  "zh": "電子的",
+  "example": "Electronic tickets will be sent by e-mail.",
+  "example_zh": "電子票券將以電子郵件寄送。"
+ },
+ {
+  "word": "exchange rate",
+  "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+  "pos": "n.",
+  "zh": "匯率",
+  "example": "The exchange rate is updated every morning.",
+  "example_zh": "匯率每天早上更新。"
+ },
+ {
+  "word": "inquiry",
+  "ipa": "/ɪnˈkwaɪəri/",
+  "pos": "n.",
+  "zh": "詢問",
+  "example": "Thank you for your inquiry about our services.",
+  "example_zh": "感謝您詢問我們的服務。"
+ },
+ {
+  "word": "signature",
+  "ipa": "/ˈsɪɡnətʃər/",
+  "pos": "n.",
+  "zh": "簽名",
+  "example": "Your signature is required on page three.",
+  "example_zh": "第三頁需要您的簽名。"
+ },
+ {
+  "word": "refund",
+  "ipa": "/ˈriːfʌnd/",
+  "pos": "n.",
+  "zh": "退款",
+  "example": "You may request a full refund within 14 days.",
+  "example_zh": "您可在十四天內申請全額退款。"
+ },
+ {
+  "word": "punctual",
+  "ipa": "/ˈpʌŋktʃuəl/",
+  "pos": "adj.",
+  "zh": "準時的",
+  "example": "Please be punctual for the training session.",
+  "example_zh": "訓練課程請準時出席。"
+ },
+ {
+  "word": "endorse",
+  "ipa": "/ɪnˈdɔːrs/",
+  "pos": "v.",
+  "zh": "代言；背書；支持",
+  "example": "A famous athlete endorses the sports drink.",
+  "example_zh": "一位知名運動員代言這款運動飲料。"
+ },
+ {
+  "word": "convenient",
+  "ipa": "/kənˈviːniənt/",
+  "pos": "adj.",
+  "zh": "方便的",
+  "example": "The hotel is in a convenient location near the station.",
+  "example_zh": "這家飯店位於車站附近，地點方便。"
+ },
+ {
+  "word": "operate",
+  "ipa": "/ˈɑːpəreɪt/",
+  "pos": "v.",
+  "zh": "操作；營運",
+  "example": "Only trained staff may operate this machine.",
+  "example_zh": "只有受過訓練的員工可以操作這台機器。"
+ },
+ {
+  "word": "reserve",
+  "ipa": "/rɪˈzɜːrv/",
+  "pos": "v.",
+  "zh": "預訂；保留",
+  "example": "These seats are reserved for VIP guests.",
+  "example_zh": "這些座位保留給貴賓。"
+ },
+ {
+  "word": "voucher",
+  "ipa": "/ˈvaʊtʃər/",
+  "pos": "n.",
+  "zh": "禮券；兌換券",
+  "example": "You can use this voucher at any of our stores.",
+  "example_zh": "此禮券可在我們任何門市使用。"
+ },
+ {
+  "word": "caterer",
+  "ipa": "/ˈkeɪtərər/",
+  "pos": "n.",
+  "zh": "外燴業者",
+  "example": "The caterer will arrive at 5 P.M. to set up.",
+  "example_zh": "外燴業者會在下午五點到場布置。"
+ },
+ {
+  "word": "optional",
+  "ipa": "/ˈɑːpʃənəl/",
+  "pos": "adj.",
+  "zh": "可選擇的；非必要的",
+  "example": "Attendance at the dinner is optional.",
+  "example_zh": "晚宴可自由參加。"
+ },
+ {
+  "word": "pledge",
+  "ipa": "/pledʒ/",
+  "pos": "v.",
+  "zh": "保證；承諾",
+  "example": "The firm pledged to cut emissions by 2030.",
+  "example_zh": "公司承諾在 2030 年前減少排放。"
+ },
+ {
+  "word": "distribute",
+  "ipa": "/dɪˈstrɪbjuːt/",
+  "pos": "v.",
+  "zh": "分發；配銷",
+  "example": "Flyers were distributed throughout the neighborhood.",
+  "example_zh": "傳單已在整個社區發送。"
+ },
+ {
+  "word": "departure",
+  "ipa": "/dɪˈpɑːrtʃər/",
+  "pos": "n.",
+  "zh": "出發；離境",
+  "example": "Please arrive two hours before departure.",
+  "example_zh": "請在起飛前兩小時抵達。"
+ },
+ {
+  "word": "book",
+  "ipa": "/bʊk/",
+  "pos": "v.",
+  "zh": "預訂",
+  "example": "The hotel is fully booked for the holiday weekend.",
+  "example_zh": "連假週末飯店已全部訂滿。"
+ },
+ {
+  "word": "dispose",
+  "ipa": "/dɪˈspoʊz/",
+  "pos": "v.",
+  "zh": "處理；丟棄（dispose of）",
+  "example": "Please dispose of used batteries properly.",
+  "example_zh": "請妥善處理廢電池。"
+ },
+ {
+  "word": "weather forecast",
+  "ipa": "/ˈweðər ˈfɔːrkæst/",
+  "pos": "n.",
+  "zh": "天氣預報",
+  "example": "The weather forecast calls for heavy rain.",
+  "example_zh": "天氣預報說會下大雨。"
+ },
+ {
+  "word": "assign",
+  "ipa": "/əˈsaɪn/",
+  "pos": "v.",
+  "zh": "指派；分配",
+  "example": "Each new employee is assigned a mentor.",
+  "example_zh": "每位新進員工都會被指派一位導師。"
+ },
+ {
+  "word": "acclaimed",
+  "ipa": "/əˈkleɪmd/",
+  "pos": "adj.",
+  "zh": "受讚揚的",
+  "example": "The acclaimed author will sign books at the store.",
+  "example_zh": "這位備受讚譽的作家將在店內簽書。"
+ },
+ {
+  "word": "affiliate",
+  "ipa": "/əˈfɪlieɪt/",
+  "pos": "v.",
+  "zh": "使隸屬；聯繫",
+  "example": "The hospital is affiliated with the university.",
+  "example_zh": "這家醫院隸屬於該大學。"
+ },
+ {
+  "word": "statement",
+  "ipa": "/ˈsteɪtmənt/",
+  "pos": "n.",
+  "zh": "對帳單；聲明",
+  "example": "Your monthly bank statement is available online.",
+  "example_zh": "您的每月銀行對帳單可在線上查閱。"
+ },
+ {
+  "word": "waive",
+  "ipa": "/weɪv/",
+  "pos": "v.",
+  "zh": "放棄；免除",
+  "example": "The bank agreed to waive the annual fee.",
+  "example_zh": "銀行同意免收年費。"
+ },
+ {
+  "word": "policy",
+  "ipa": "/ˈpɑːləsi/",
+  "pos": "n.",
+  "zh": "政策；規定",
+  "example": "Our return policy allows refunds within 30 days.",
+  "example_zh": "我們的退貨政策允許三十天內退款。"
+ },
+ {
+  "word": "registration",
+  "ipa": "/ˌredʒɪˈstreɪʃən/",
+  "pos": "n.",
+  "zh": "註冊；報名",
+  "example": "Registration closes on May 1.",
+  "example_zh": "報名於五月一日截止。"
+ },
+ {
+  "word": "emphasize",
+  "ipa": "/ˈemfəsaɪz/",
+  "pos": "v.",
+  "zh": "強調",
+  "example": "The speaker emphasized the importance of teamwork.",
+  "example_zh": "講者強調團隊合作的重要性。"
+ },
+ {
+  "word": "subsidiary",
+  "ipa": "/səbˈsɪdieri/",
+  "pos": "n.",
+  "zh": "子公司",
+  "example": "The company has subsidiaries in five countries.",
+  "example_zh": "該公司在五個國家設有子公司。"
+ },
+ {
+  "word": "lapse",
+  "ipa": "/læps/",
+  "pos": "v.",
+  "zh": "失效；中止",
+  "example": "Don't let your insurance policy lapse.",
+  "example_zh": "別讓你的保單失效。"
+ },
+ {
+  "word": "leisure",
+  "ipa": "/ˈliːʒər/",
+  "pos": "n.",
+  "zh": "閒暇；休閒",
+  "example": "Many people spend their leisure time outdoors.",
+  "example_zh": "許多人把閒暇時間花在戶外。"
+ },
+ {
+  "word": "recession",
+  "ipa": "/rɪˈseʃən/",
+  "pos": "n.",
+  "zh": "經濟衰退",
+  "example": "Many businesses struggled during the recession.",
+  "example_zh": "許多企業在經濟衰退期間苦撐。"
+ },
+ {
+  "word": "decline",
+  "ipa": "/dɪˈklaɪn/",
+  "pos": "v.",
+  "zh": "下降；婉拒",
+  "example": "Sales declined slightly in the second quarter.",
+  "example_zh": "第二季銷售略為下滑。"
+ },
+ {
+  "word": "comprehensive",
+  "ipa": "/ˌkɑːmprɪˈhensɪv/",
+  "pos": "adj.",
+  "zh": "全面的；綜合的",
+  "example": "We offer a comprehensive range of services.",
+  "example_zh": "我們提供全方位的服務。"
+ },
+ {
+  "word": "repair",
+  "ipa": "/rɪˈper/",
+  "pos": "n.",
+  "zh": "修理",
+  "example": "The repairs should be finished by Friday.",
+  "example_zh": "維修應該在週五前完成。"
+ },
+ {
+  "word": "compensation",
+  "ipa": "/ˌkɑːmpenˈseɪʃən/",
+  "pos": "n.",
+  "zh": "薪酬；賠償",
+  "example": "The position offers competitive compensation and benefits.",
+  "example_zh": "這個職位提供具競爭力的薪酬與福利。"
+ },
+ {
+  "word": "investment",
+  "ipa": "/ɪnˈvestmənt/",
+  "pos": "n.",
+  "zh": "投資",
+  "example": "The new factory represents a major investment.",
+  "example_zh": "新工廠是一項重大投資。"
+ },
+ {
+  "word": "divert",
+  "ipa": "/daɪˈvɜːrt/",
+  "pos": "v.",
+  "zh": "使轉向；轉移",
+  "example": "Traffic was diverted around the accident.",
+  "example_zh": "車流因事故被改道。"
+ },
+ {
+  "word": "chairperson",
+  "ipa": "/ˈtʃerpɜːrsən/",
+  "pos": "n.",
+  "zh": "主席；董事長",
+  "example": "The chairperson opened the meeting with a short speech.",
+  "example_zh": "主席以簡短致詞為會議揭開序幕。"
+ },
+ {
+  "word": "cater",
+  "ipa": "/ˈkeɪtər/",
+  "pos": "v.",
+  "zh": "迎合；提供餐飲（cater to）",
+  "example": "The shop caters to tourists.",
+  "example_zh": "這家店以觀光客為主要客群。"
+ },
+ {
+  "word": "patient",
+  "ipa": "/ˈpeɪʃənt/",
+  "pos": "n.",
+  "zh": "病人",
+  "example": "The doctor sees about 30 patients a day.",
+  "example_zh": "這位醫生一天大約看三十位病人。"
+ },
+ {
+  "word": "performance",
+  "ipa": "/pərˈfɔːrməns/",
+  "pos": "n.",
+  "zh": "表現；績效",
+  "example": "Bonuses are based on individual performance.",
+  "example_zh": "獎金依個人績效而定。"
+ },
+ {
+  "word": "malfunction",
+  "ipa": "/mælˈfʌŋkʃən/",
+  "pos": "n.",
+  "zh": "故障",
+  "example": "A malfunction caused the production line to stop.",
+  "example_zh": "故障導致生產線停擺。"
+ },
+ {
+  "word": "wireless",
+  "ipa": "/ˈwaɪərləs/",
+  "pos": "adj.",
+  "zh": "無線的",
+  "example": "Free wireless Internet is available in the lobby.",
+  "example_zh": "大廳提供免費無線網路。"
+ },
+ {
+  "word": "hazardous",
+  "ipa": "/ˈhæzərdəs/",
+  "pos": "adj.",
+  "zh": "危險的；有害的",
+  "example": "Hazardous waste must be disposed of properly.",
+  "example_zh": "有害廢棄物必須妥善處理。"
+ },
+ {
+  "word": "secure",
+  "ipa": "/sɪˈkjʊr/",
+  "pos": "v.",
+  "zh": "取得；固定；保護",
+  "example": "The firm secured a contract with a major airline.",
+  "example_zh": "公司拿下一家大型航空公司的合約。"
+ },
+ {
+  "word": "beverage",
+  "ipa": "/ˈbevərɪdʒ/",
+  "pos": "n.",
+  "zh": "飲料",
+  "example": "Food and beverages are not allowed in the library.",
+  "example_zh": "圖書館內禁止飲食。"
+ },
+ {
+  "word": "recruitment",
+  "ipa": "/rɪˈkruːtmənt/",
+  "pos": "n.",
+  "zh": "招募",
+  "example": "Recruitment for the summer internship begins in March.",
+  "example_zh": "暑期實習的招募於三月開始。"
+ },
+ {
+  "word": "concern",
+  "ipa": "/kənˈsɜːrn/",
+  "pos": "n.",
+  "zh": "關切；擔憂",
+  "example": "Safety is our main concern.",
+  "example_zh": "安全是我們最關注的事。"
+ },
+ {
+  "word": "database",
+  "ipa": "/ˈdeɪtəbeɪs/",
+  "pos": "n.",
+  "zh": "資料庫",
+  "example": "Customer details are stored in a secure database.",
+  "example_zh": "客戶資料儲存在安全的資料庫中。"
+ },
+ {
+  "word": "operation",
+  "ipa": "/ˌɑːpəˈreɪʃən/",
+  "pos": "n.",
+  "zh": "營運；操作",
+  "example": "The store began operation in 1998.",
+  "example_zh": "這家店於 1998 年開始營業。"
+ },
+ {
+  "word": "workshop",
+  "ipa": "/ˈwɜːrkʃɑːp/",
+  "pos": "n.",
+  "zh": "研習會；工作坊",
+  "example": "The leadership workshop will be held in Room 5.",
+  "example_zh": "領導力工作坊將在五號會議室舉行。"
+ },
+ {
+  "word": "estimate",
+  "ipa": "/ˈestɪmeɪt/",
+  "pos": "v.",
+  "zh": "估計",
+  "example": "We estimate that repairs will take three days.",
+  "example_zh": "我們估計維修需要三天。"
+ },
+ {
+  "word": "enthusiastic",
+  "ipa": "/ɪnˌθuːziˈæstɪk/",
+  "pos": "adj.",
+  "zh": "熱心的；熱情的",
+  "example": "The audience gave an enthusiastic response to the proposal.",
+  "example_zh": "聽眾對這項提案反應熱烈。"
+ },
+ {
+  "word": "stock",
+  "ipa": "/stɑːk/",
+  "pos": "n.",
+  "zh": "股票；存貨",
+  "example": "The item is currently out of stock.",
+  "example_zh": "這項商品目前缺貨。"
+ },
+ {
+  "word": "productivity",
+  "ipa": "/ˌproʊdʌkˈtɪvəti/",
+  "pos": "n.",
+  "zh": "生產力",
+  "example": "New software has improved productivity.",
+  "example_zh": "新軟體提升了生產力。"
+ },
+ {
+  "word": "promote",
+  "ipa": "/prəˈmoʊt/",
+  "pos": "v.",
+  "zh": "晉升；推廣",
+  "example": "He was promoted after only two years with the firm.",
+  "example_zh": "他進公司才兩年就獲得升遷。"
+ },
+ {
+  "word": "fund",
+  "ipa": "/fʌnd/",
+  "pos": "v.",
+  "zh": "資助；提供資金",
+  "example": "The research is funded by a government grant.",
+  "example_zh": "這項研究由政府補助款資助。"
+ },
+ {
+  "word": "hesitate",
+  "ipa": "/ˈhezɪteɪt/",
+  "pos": "v.",
+  "zh": "猶豫",
+  "example": "Please don't hesitate to contact us.",
+  "example_zh": "請不要猶豫，隨時與我們聯絡。"
+ },
+ {
+  "word": "patron",
+  "ipa": "/ˈpeɪtrən/",
+  "pos": "n.",
+  "zh": "顧客；贊助人",
+  "example": "Patrons are asked not to smoke inside.",
+  "example_zh": "請顧客勿在室內吸菸。"
+ },
+ {
+  "word": "reception",
+  "ipa": "/rɪˈsepʃən/",
+  "pos": "n.",
+  "zh": "接待處；歡迎會",
+  "example": "A reception will follow the opening ceremony.",
+  "example_zh": "開幕典禮後將舉行歡迎酒會。"
+ },
+ {
+  "word": "boarding pass",
+  "ipa": "/ˈbɔːrdɪŋ pæs/",
+  "pos": "n.",
+  "zh": "登機證",
+  "example": "Please show your boarding pass at the gate.",
+  "example_zh": "請在登機門出示登機證。"
+ },
+ {
+  "word": "credit",
+  "ipa": "/ˈkredɪt/",
+  "pos": "n.",
+  "zh": "信用；存入（款項）",
+  "example": "Your account has been credited with a refund.",
+  "example_zh": "退款已存入您的帳戶。"
+ },
+ {
+  "word": "eligible",
+  "ipa": "/ˈelɪdʒəbəl/",
+  "pos": "adj.",
+  "zh": "有資格的",
+  "example": "Employees are eligible for vacation after six months.",
+  "example_zh": "員工滿六個月即可享有休假。"
+ },
+ {
+  "word": "lucrative",
+  "ipa": "/ˈluːkrətɪv/",
+  "pos": "adj.",
+  "zh": "賺錢的；有利可圖的",
+  "example": "They signed a lucrative contract with the government.",
+  "example_zh": "他們和政府簽了一份利潤豐厚的合約。"
+ },
+ {
+  "word": "feature",
+  "ipa": "/ˈfiːtʃər/",
+  "pos": "n.",
+  "zh": "特色；功能",
+  "example": "The phone's best feature is its camera.",
+  "example_zh": "這支手機最棒的功能是相機。"
+ },
+ {
+  "word": "boost",
+  "ipa": "/buːst/",
+  "pos": "v.",
+  "zh": "提升；促進",
+  "example": "The holiday season boosted retail sales.",
+  "example_zh": "假期季節帶動了零售銷售。"
+ },
+ {
+  "word": "visa",
+  "ipa": "/ˈviːzə/",
+  "pos": "n.",
+  "zh": "簽證",
+  "example": "You will need a visa to enter the country.",
+  "example_zh": "進入該國需要簽證。"
+ },
+ {
+  "word": "subscribe",
+  "ipa": "/səbˈskraɪb/",
+  "pos": "v.",
+  "zh": "訂閱",
+  "example": "Subscribe to our newsletter for the latest news.",
+  "example_zh": "訂閱我們的電子報以獲得最新消息。"
+ },
+ {
+  "word": "quota",
+  "ipa": "/ˈkwoʊtə/",
+  "pos": "n.",
+  "zh": "配額；定額",
+  "example": "Each salesperson has a monthly quota.",
+  "example_zh": "每位業務員都有每月業績額度。"
+ },
+ {
+  "word": "demographic",
+  "ipa": "/ˌdeməˈɡræfɪk/",
+  "pos": "n.",
+  "zh": "（特定）族群；人口統計",
+  "example": "Teenagers are an important demographic for this product.",
+  "example_zh": "青少年是這項產品的重要族群。"
+ },
+ {
+  "word": "prestigious",
+  "ipa": "/preˈstɪdʒəs/",
+  "pos": "adj.",
+  "zh": "有聲望的",
+  "example": "He graduated from a prestigious university.",
+  "example_zh": "他畢業於一所知名大學。"
+ },
+ {
+  "word": "clientele",
+  "ipa": "/ˌklaɪənˈtel/",
+  "pos": "n.",
+  "zh": "（全體）顧客",
+  "example": "The restaurant has a loyal clientele.",
+  "example_zh": "這家餐廳有一群忠實顧客。"
+ },
+ {
+  "word": "encounter",
+  "ipa": "/ɪnˈkaʊntər/",
+  "pos": "v.",
+  "zh": "遇到",
+  "example": "We encountered some problems during testing.",
+  "example_zh": "我們在測試期間遇到一些問題。"
+ },
+ {
+  "word": "grant",
+  "ipa": "/ɡrænt/",
+  "pos": "n.",
+  "zh": "補助金；撥款",
+  "example": "The museum received a grant to restore the building.",
+  "example_zh": "博物館獲得一筆修復建築的補助款。"
+ },
+ {
+  "word": "rebate",
+  "ipa": "/ˈriːbeɪt/",
+  "pos": "n.",
+  "zh": "退款；折讓",
+  "example": "Customers can get a $50 rebate by mail.",
+  "example_zh": "顧客可透過郵寄獲得五十美元退款。"
+ },
+ {
+  "word": "evaluate",
+  "ipa": "/ɪˈvæljueɪt/",
+  "pos": "v.",
+  "zh": "評估",
+  "example": "Employees are evaluated twice a year.",
+  "example_zh": "員工每年接受兩次評估。"
+ },
+ {
+  "word": "loan",
+  "ipa": "/loʊn/",
+  "pos": "n.",
+  "zh": "貸款",
+  "example": "The bank approved our loan application.",
+  "example_zh": "銀行核准了我們的貸款申請。"
+ },
+ {
+  "word": "investor",
+  "ipa": "/ɪnˈvestər/",
+  "pos": "n.",
+  "zh": "投資人",
+  "example": "The startup is seeking investors for its expansion.",
+  "example_zh": "這家新創正在尋找投資人以擴大規模。"
+ },
+ {
+  "word": "reliable",
+  "ipa": "/rɪˈlaɪəbəl/",
+  "pos": "adj.",
+  "zh": "可靠的",
+  "example": "We are looking for a reliable supplier of paper products.",
+  "example_zh": "我們正在尋找可靠的紙製品供應商。"
+ },
+ {
+  "word": "reduce",
+  "ipa": "/rɪˈduːs/",
+  "pos": "v.",
+  "zh": "減少",
+  "example": "We reduced energy use by 20 percent.",
+  "example_zh": "我們減少了兩成的能源使用。"
+ },
+ {
+  "word": "balance",
+  "ipa": "/ˈbæləns/",
+  "pos": "n.",
+  "zh": "餘額；結餘",
+  "example": "The remaining balance must be paid upon delivery.",
+  "example_zh": "剩餘款項須於交貨時付清。"
+ },
+ {
+  "word": "agenda",
+  "ipa": "/əˈdʒendə/",
+  "pos": "n.",
+  "zh": "議程",
+  "example": "The budget is the first item on the agenda.",
+  "example_zh": "預算是議程的第一項。"
+ },
+ {
+  "word": "reminder",
+  "ipa": "/rɪˈmaɪndər/",
+  "pos": "n.",
+  "zh": "提醒（通知）",
+  "example": "You will receive a reminder one day before your appointment.",
+  "example_zh": "您會在預約前一天收到提醒。"
+ },
+ {
+  "word": "luggage",
+  "ipa": "/ˈlʌɡɪdʒ/",
+  "pos": "n.",
+  "zh": "行李",
+  "example": "Each passenger may check one piece of luggage.",
+  "example_zh": "每位旅客可託運一件行李。"
+ },
+ {
+  "word": "firm",
+  "ipa": "/fɜːrm/",
+  "pos": "n.",
+  "zh": "公司；事務所",
+  "example": "He joined a law firm after graduation.",
+  "example_zh": "他畢業後加入一家律師事務所。"
+ },
+ {
+  "word": "itemize",
+  "ipa": "/ˈaɪtəmaɪz/",
+  "pos": "v.",
+  "zh": "逐條列出",
+  "example": "Please itemize your expenses on the form.",
+  "example_zh": "請在表格上逐項列出您的費用。"
+ },
+ {
+  "word": "regarding",
+  "ipa": "/rɪˈɡɑːrdɪŋ/",
+  "pos": "prep.",
+  "zh": "關於",
+  "example": "I'm calling regarding your recent order.",
+  "example_zh": "我打來是關於您最近的訂單。"
+ },
+ {
+  "word": "cost-effective",
+  "ipa": "/ˌkɔːst ɪˈfektɪv/",
+  "pos": "adj.",
+  "zh": "划算的；有成本效益的",
+  "example": "Video calls are a cost-effective alternative to travel.",
+  "example_zh": "視訊通話是取代出差的划算方式。"
+ },
+ {
+  "word": "premium",
+  "ipa": "/ˈpriːmiəm/",
+  "pos": "n.",
+  "zh": "保費；額外費用",
+  "example": "Insurance premiums are rising every year.",
+  "example_zh": "保費每年都在上漲。"
+ },
+ {
+  "word": "attribute",
+  "ipa": "/əˈtrɪbjuːt/",
+  "pos": "v.",
+  "zh": "歸因於（attribute to）",
+  "example": "The increase is attributed to higher demand.",
+  "example_zh": "成長歸因於需求增加。"
+ },
+ {
+  "word": "keynote",
+  "ipa": "/ˈkiːnoʊt/",
+  "pos": "n.",
+  "zh": "主題演講",
+  "example": "The keynote speech will be given by Dr. Lin.",
+  "example_zh": "主題演講將由林博士主講。"
+ },
+ {
+  "word": "refreshments",
+  "ipa": "/rɪˈfreʃmənts/",
+  "pos": "n.",
+  "zh": "茶點",
+  "example": "Light refreshments will be served after the talk.",
+  "example_zh": "演講結束後將提供簡單茶點。"
+ },
+ {
+  "word": "innovative",
+  "ipa": "/ˈɪnəveɪtɪv/",
+  "pos": "adj.",
+  "zh": "創新的",
+  "example": "The company is known for its innovative designs.",
+  "example_zh": "這家公司以創新設計聞名。"
+ },
+ {
+  "word": "tracking number",
+  "ipa": "/ˈtrækɪŋ ˌnʌmbər/",
+  "pos": "n.",
+  "zh": "追蹤號碼",
+  "example": "Use your tracking number to check the delivery status.",
+  "example_zh": "請用追蹤號碼查詢配送狀態。"
+ },
+ {
+  "word": "speaker",
+  "ipa": "/ˈspiːkər/",
+  "pos": "n.",
+  "zh": "演講者；喇叭",
+  "example": "The guest speaker arrived late.",
+  "example_zh": "客座講者遲到了。"
+ },
+ {
+  "word": "stationery",
+  "ipa": "/ˈsteɪʃəneri/",
+  "pos": "n.",
+  "zh": "文具",
+  "example": "Stationery is kept in the supply room.",
+  "example_zh": "文具放在備品室。"
+ },
+ {
+  "word": "patronage",
+  "ipa": "/ˈpætrənɪdʒ/",
+  "pos": "n.",
+  "zh": "光顧；惠顧",
+  "example": "Thank you for your continued patronage.",
+  "example_zh": "感謝您的持續惠顧。"
+ },
+ {
+  "word": "substantial",
+  "ipa": "/səbˈstænʃəl/",
+  "pos": "adj.",
+  "zh": "大量的；可觀的",
+  "example": "The firm made a substantial donation to the charity.",
+  "example_zh": "公司對該慈善機構捐了一筆可觀的款項。"
+ },
+ {
+  "word": "subsidize",
+  "ipa": "/ˈsʌbsɪdaɪz/",
+  "pos": "v.",
+  "zh": "補助；資助",
+  "example": "The company subsidizes employee meals.",
+  "example_zh": "公司補助員工餐費。"
+ },
+ {
+  "word": "expenditure",
+  "ipa": "/ɪkˈspendɪtʃər/",
+  "pos": "n.",
+  "zh": "支出；經費",
+  "example": "We need to reduce our expenditure on office supplies.",
+  "example_zh": "我們需要減少辦公用品的支出。"
+ },
+ {
+  "word": "capacity crowd",
+  "ipa": "/kəˈpæsəti kraʊd/",
+  "pos": "n.",
+  "zh": "滿場觀眾",
+  "example": "The concert drew a capacity crowd.",
+  "example_zh": "這場音樂會座無虛席。"
+ },
+ {
+  "word": "exempt",
+  "ipa": "/ɪɡˈzempt/",
+  "pos": "adj.",
+  "zh": "免除的；豁免的",
+  "example": "Basic food items are exempt from sales tax.",
+  "example_zh": "基本食品免徵營業稅。"
+ },
+ {
+  "word": "target",
+  "ipa": "/ˈtɑːrɡɪt/",
+  "pos": "v.",
+  "zh": "以⋯為目標",
+  "example": "The ad targets young professionals.",
+  "example_zh": "這支廣告以年輕上班族為對象。"
+ },
+ {
+  "word": "promptly",
+  "ipa": "/ˈprɑːmptli/",
+  "pos": "adv.",
+  "zh": "迅速地；準時地",
+  "example": "The meeting will begin promptly at nine.",
+  "example_zh": "會議將於九點準時開始。"
+ },
+ {
+  "word": "discount",
+  "ipa": "/ˈdɪskaʊnt/",
+  "pos": "n.",
+  "zh": "折扣",
+  "example": "Members receive a 10 percent discount.",
+  "example_zh": "會員享九折優惠。"
+ },
+ {
+  "word": "consecutive",
+  "ipa": "/kənˈsekjətɪv/",
+  "pos": "adj.",
+  "zh": "連續的",
+  "example": "Sales have risen for five consecutive months.",
+  "example_zh": "銷售已連續五個月成長。"
+ },
+ {
+  "word": "quote",
+  "ipa": "/kwoʊt/",
+  "pos": "n.",
+  "zh": "報價",
+  "example": "Could you send us a quote for 500 units?",
+  "example_zh": "可以給我們 500 件的報價嗎？"
+ },
+ {
+  "word": "freight",
+  "ipa": "/freɪt/",
+  "pos": "n.",
+  "zh": "貨物；貨運",
+  "example": "Freight charges are included in the price.",
+  "example_zh": "價格已含運費。"
+ },
+ {
+  "word": "discrepancy",
+  "ipa": "/dɪˈskrepənsi/",
+  "pos": "n.",
+  "zh": "差異；不一致",
+  "example": "There is a discrepancy between the two reports.",
+  "example_zh": "兩份報告之間有出入。"
+ },
+ {
+  "word": "disrupt",
+  "ipa": "/dɪsˈrʌpt/",
+  "pos": "v.",
+  "zh": "擾亂；中斷",
+  "example": "The strike disrupted train services.",
+  "example_zh": "罷工中斷了火車服務。"
+ },
+ {
+  "word": "brand",
+  "ipa": "/brænd/",
+  "pos": "n.",
+  "zh": "品牌",
+  "example": "The company is trying to build a stronger brand.",
+  "example_zh": "公司正努力打造更強的品牌。"
+ },
+ {
+  "word": "transfer",
+  "ipa": "/trænsˈfɜːr/",
+  "pos": "v.",
+  "zh": "調職；轉移",
+  "example": "He asked to be transferred to the Tokyo office.",
+  "example_zh": "他申請調到東京辦公室。"
+ },
+ {
+  "word": "refer",
+  "ipa": "/rɪˈfɜːr/",
+  "pos": "v.",
+  "zh": "參考；轉介",
+  "example": "Please refer to the attached document.",
+  "example_zh": "請參閱附件文件。"
+ },
+ {
+  "word": "retail",
+  "ipa": "/ˈriːteɪl/",
+  "pos": "n.",
+  "zh": "零售",
+  "example": "She has ten years of experience in retail.",
+  "example_zh": "她有十年零售業經驗。"
+ },
+ {
+  "word": "interim",
+  "ipa": "/ˈɪntərɪm/",
+  "pos": "adj.",
+  "zh": "臨時的；過渡期的",
+  "example": "Mr. Wang will serve as interim director.",
+  "example_zh": "王先生將擔任代理主任。"
+ },
+ {
+  "word": "liability",
+  "ipa": "/ˌlaɪəˈbɪləti/",
+  "pos": "n.",
+  "zh": "負債；責任",
+  "example": "The company has few long-term liabilities.",
+  "example_zh": "這家公司的長期負債很少。"
+ },
+ {
+  "word": "prioritize",
+  "ipa": "/praɪˈɔːrətaɪz/",
+  "pos": "v.",
+  "zh": "按優先順序處理",
+  "example": "You need to prioritize your tasks more effectively.",
+  "example_zh": "你需要更有效地排定工作的優先順序。"
+ },
+ {
+  "word": "lease",
+  "ipa": "/liːs/",
+  "pos": "n.",
+  "zh": "租約",
+  "example": "We signed a five-year lease on the office.",
+  "example_zh": "我們簽了五年的辦公室租約。"
+ },
+ {
+  "word": "deliver",
+  "ipa": "/dɪˈlɪvər/",
+  "pos": "v.",
+  "zh": "運送；遞送",
+  "example": "The furniture will be delivered tomorrow morning.",
+  "example_zh": "家具明天早上送達。"
+ },
+ {
+  "word": "inventory",
+  "ipa": "/ˈɪnvəntɔːri/",
+  "pos": "n.",
+  "zh": "庫存；存貨清單",
+  "example": "We take inventory at the end of every month.",
+  "example_zh": "我們每月底盤點庫存。"
+ },
+ {
+  "word": "accomplish",
+  "ipa": "/əˈkɑːmplɪʃ/",
+  "pos": "v.",
+  "zh": "完成；達成",
+  "example": "We accomplished all our goals this year.",
+  "example_zh": "我們今年達成了所有目標。"
+ },
+ {
+  "word": "hazard",
+  "ipa": "/ˈhæzərd/",
+  "pos": "n.",
+  "zh": "危險",
+  "example": "Wet floors are a safety hazard.",
+  "example_zh": "濕滑的地板是安全隱患。"
+ },
+ {
+  "word": "complement",
+  "ipa": "/ˈkɑːmplɪment/",
+  "pos": "v.",
+  "zh": "補充；使完美",
+  "example": "The wine complements the meal perfectly.",
+  "example_zh": "這款酒和餐點完美搭配。"
+ },
+ {
+  "word": "cargo",
+  "ipa": "/ˈkɑːrɡoʊ/",
+  "pos": "n.",
+  "zh": "貨物（船、飛機）",
+  "example": "The ship was carrying cargo to Singapore.",
+  "example_zh": "這艘船載著貨物前往新加坡。"
+ },
+ {
+  "word": "review",
+  "ipa": "/rɪˈvjuː/",
+  "pos": "n.",
+  "zh": "評論；檢討",
+  "example": "The restaurant received excellent reviews.",
+  "example_zh": "這家餐廳獲得極佳評價。"
+ },
+ {
+  "word": "access",
+  "ipa": "/ˈækses/",
+  "pos": "n.",
+  "zh": "使用權；進入",
+  "example": "Only staff have access to this room.",
+  "example_zh": "只有員工可以進入這個房間。"
+ },
+ {
+  "word": "subsequent",
+  "ipa": "/ˈsʌbsɪkwənt/",
+  "pos": "adj.",
+  "zh": "隨後的",
+  "example": "Subsequent meetings will be held online.",
+  "example_zh": "之後的會議將在線上舉行。"
+ },
+ {
+  "word": "retrieve",
+  "ipa": "/rɪˈtriːv/",
+  "pos": "v.",
+  "zh": "取回；檢索",
+  "example": "You can retrieve your files from the backup.",
+  "example_zh": "你可以從備份中取回檔案。"
+ },
+ {
+  "word": "logistics",
+  "ipa": "/ləˈdʒɪstɪks/",
+  "pos": "n.",
+  "zh": "物流；後勤",
+  "example": "She manages logistics for an online retailer.",
+  "example_zh": "她為一家網路零售商管理物流。"
+ },
+ {
+  "word": "expertise",
+  "ipa": "/ˌekspɜːrˈtiːz/",
+  "pos": "n.",
+  "zh": "專業知識",
+  "example": "We need someone with expertise in data analysis.",
+  "example_zh": "我們需要具備資料分析專業的人。"
+ },
+ {
+  "word": "plummet",
+  "ipa": "/ˈplʌmɪt/",
+  "pos": "v.",
+  "zh": "暴跌",
+  "example": "Share prices plummeted after the announcement.",
+  "example_zh": "消息公布後股價暴跌。"
+ },
+ {
+  "word": "cancel",
+  "ipa": "/ˈkænsəl/",
+  "pos": "v.",
+  "zh": "取消",
+  "example": "The flight was canceled due to bad weather.",
+  "example_zh": "班機因天候不佳取消。"
+ },
+ {
+  "word": "campaign",
+  "ipa": "/kæmˈpeɪn/",
+  "pos": "n.",
+  "zh": "（宣傳）活動",
+  "example": "The advertising campaign boosted sales by 20 percent.",
+  "example_zh": "這次廣告活動讓銷售提升了兩成。"
+ },
+ {
+  "word": "bulletin board",
+  "ipa": "/ˈbʊlətɪn bɔːrd/",
+  "pos": "n.",
+  "zh": "布告欄",
+  "example": "The schedule is posted on the bulletin board.",
+  "example_zh": "時間表貼在布告欄上。"
+ },
+ {
+  "word": "regardless",
+  "ipa": "/rɪˈɡɑːrdləs/",
+  "pos": "adv.",
+  "zh": "不論；不管（regardless of）",
+  "example": "The event will take place regardless of the weather.",
+  "example_zh": "不論天氣如何，活動都會舉行。"
+ },
+ {
+  "word": "adverse",
+  "ipa": "/ˈædvɜːrs/",
+  "pos": "adj.",
+  "zh": "不利的；有害的",
+  "example": "The storm had an adverse effect on sales.",
+  "example_zh": "暴風雨對銷售造成不利影響。"
+ },
+ {
+  "word": "sponsorship",
+  "ipa": "/ˈspɑːnsərʃɪp/",
+  "pos": "n.",
+  "zh": "贊助",
+  "example": "We are seeking sponsorship for the festival.",
+  "example_zh": "我們正在為這個節慶尋求贊助。"
+ },
+ {
+  "word": "provision",
+  "ipa": "/prəˈvɪʒən/",
+  "pos": "n.",
+  "zh": "供應；條款",
+  "example": "The contract contains a provision for early termination.",
+  "example_zh": "合約中有提前終止的條款。"
+ },
+ {
+  "word": "board",
+  "ipa": "/bɔːrd/",
+  "pos": "v.",
+  "zh": "登機；上車",
+  "example": "Passengers may now board the aircraft.",
+  "example_zh": "旅客現在可以登機了。"
+ },
+ {
+  "word": "turnover",
+  "ipa": "/ˈtɜːrnoʊvər/",
+  "pos": "n.",
+  "zh": "人員流動率；營業額",
+  "example": "The company has a low staff turnover.",
+  "example_zh": "這家公司的員工流動率很低。"
+ },
+ {
+  "word": "expansion",
+  "ipa": "/ɪkˈspænʃən/",
+  "pos": "n.",
+  "zh": "擴張",
+  "example": "The expansion of the airport will take three years.",
+  "example_zh": "機場擴建將耗時三年。"
+ },
+ {
+  "word": "consistent",
+  "ipa": "/kənˈsɪstənt/",
+  "pos": "adj.",
+  "zh": "一致的；穩定的",
+  "example": "The restaurant provides consistent quality.",
+  "example_zh": "這家餐廳的品質一向穩定。"
+ },
+ {
+  "word": "prohibit",
+  "ipa": "/proʊˈhɪbɪt/",
+  "pos": "v.",
+  "zh": "禁止",
+  "example": "Photography is prohibited inside the museum.",
+  "example_zh": "博物館內禁止拍照。"
+ },
+ {
+  "word": "remote",
+  "ipa": "/rɪˈmoʊt/",
+  "pos": "adj.",
+  "zh": "遠端的；偏遠的",
+  "example": "Many employees now work remotely.",
+  "example_zh": "許多員工現在遠端工作。"
+ },
+ {
+  "word": "outlet",
+  "ipa": "/ˈaʊtlet/",
+  "pos": "n.",
+  "zh": "商店；暢貨中心；插座",
+  "example": "The brand has outlets in every major city.",
+  "example_zh": "這個品牌在各大城市都有門市。"
+ },
+ {
+  "word": "subscription",
+  "ipa": "/səbˈskrɪpʃən/",
+  "pos": "n.",
+  "zh": "訂閱",
+  "example": "A one-year subscription costs $50.",
+  "example_zh": "訂閱一年費用為五十美元。"
+ },
+ {
+  "word": "assistance",
+  "ipa": "/əˈsɪstəns/",
+  "pos": "n.",
+  "zh": "協助",
+  "example": "If you need assistance, please ask at the front desk.",
+  "example_zh": "如需協助，請洽櫃台。"
+ },
+ {
+  "word": "request",
+  "ipa": "/rɪˈkwest/",
+  "pos": "n.",
+  "zh": "請求",
+  "example": "Your request has been forwarded to the manager.",
+  "example_zh": "您的請求已轉給經理。"
+ },
+ {
+  "word": "alternative",
+  "ipa": "/ɔːlˈtɜːrnətɪv/",
+  "pos": "n.",
+  "zh": "替代方案",
+  "example": "We need to find an alternative to plastic packaging.",
+  "example_zh": "我們需要找到塑膠包裝的替代方案。"
+ },
+ {
+  "word": "agreement",
+  "ipa": "/əˈɡriːmənt/",
+  "pos": "n.",
+  "zh": "協議",
+  "example": "The two companies reached an agreement on pricing.",
+  "example_zh": "兩家公司就價格達成協議。"
+ },
+ {
+  "word": "reimburse",
+  "ipa": "/ˌriːɪmˈbɜːrs/",
+  "pos": "v.",
+  "zh": "償還；報銷",
+  "example": "The company will reimburse you for the taxi fare.",
+  "example_zh": "公司會報銷你的計程車費。"
+ },
+ {
+  "word": "prompt",
+  "ipa": "/prɑːmpt/",
+  "pos": "adj.",
+  "zh": "迅速的；即時的",
+  "example": "Thank you for your prompt reply.",
+  "example_zh": "感謝您的迅速回覆。"
+ },
+ {
+  "word": "efficient",
+  "ipa": "/ɪˈfɪʃənt/",
+  "pos": "adj.",
+  "zh": "有效率的",
+  "example": "The new system is faster and more efficient.",
+  "example_zh": "新系統更快也更有效率。"
+ },
+ {
+  "word": "preliminary",
+  "ipa": "/prɪˈlɪmɪneri/",
+  "pos": "adj.",
+  "zh": "初步的",
+  "example": "The preliminary results look promising.",
+  "example_zh": "初步結果看起來很有希望。"
+ },
+ {
+  "word": "discontinue",
+  "ipa": "/ˌdɪskənˈtɪnjuː/",
+  "pos": "v.",
+  "zh": "停產；中止",
+  "example": "This model has been discontinued.",
+  "example_zh": "這款型號已經停產。"
+ },
+ {
+  "word": "password",
+  "ipa": "/ˈpæswɜːrd/",
+  "pos": "n.",
+  "zh": "密碼",
+  "example": "Change your password every three months.",
+  "example_zh": "請每三個月更換一次密碼。"
+ },
+ {
+  "word": "penalty",
+  "ipa": "/ˈpenəlti/",
+  "pos": "n.",
+  "zh": "罰款；處罰",
+  "example": "There is a penalty for early withdrawal.",
+  "example_zh": "提前解約會有罰款。"
+ },
+ {
+  "word": "leave",
+  "ipa": "/liːv/",
+  "pos": "n.",
+  "zh": "休假",
+  "example": "She is on maternity leave until June.",
+  "example_zh": "她休產假到六月。"
+ },
+ {
+  "word": "yield",
+  "ipa": "/jiːld/",
+  "pos": "v.",
+  "zh": "產生；帶來",
+  "example": "The investment yielded a high return.",
+  "example_zh": "這筆投資帶來高報酬。"
+ },
+ {
+  "word": "photocopy",
+  "ipa": "/ˈfoʊtoʊkɑːpi/",
+  "pos": "v.",
+  "zh": "影印",
+  "example": "Please photocopy these pages for the meeting.",
+  "example_zh": "請影印這幾頁供會議使用。"
+ },
+ {
+  "word": "durable",
+  "ipa": "/ˈdʊrəbəl/",
+  "pos": "adj.",
+  "zh": "耐用的",
+  "example": "These boots are made of durable leather.",
+  "example_zh": "這雙靴子以耐用的皮革製成。"
+ },
+ {
+  "word": "exhibition",
+  "ipa": "/ˌeksɪˈbɪʃən/",
+  "pos": "n.",
+  "zh": "展覽",
+  "example": "The exhibition runs until the end of August.",
+  "example_zh": "展覽持續到八月底。"
+ },
+ {
+  "word": "representative",
+  "ipa": "/ˌreprɪˈzentətɪv/",
+  "pos": "n.",
+  "zh": "代表；業務員",
+  "example": "A customer service representative will call you back.",
+  "example_zh": "客服代表會回電給您。"
+ },
+ {
+  "word": "periodically",
+  "ipa": "/ˌpɪriˈɑːdɪkli/",
+  "pos": "adv.",
+  "zh": "定期地",
+  "example": "The equipment is checked periodically.",
+  "example_zh": "設備會定期檢查。"
+ },
+ {
+  "word": "workstation",
+  "ipa": "/ˈwɜːrksteɪʃən/",
+  "pos": "n.",
+  "zh": "工作站；座位",
+  "example": "Each employee has a workstation with two monitors.",
+  "example_zh": "每位員工都有配備雙螢幕的工作站。"
+ },
+ {
+  "word": "evaluation",
+  "ipa": "/ɪˌvæljuˈeɪʃən/",
+  "pos": "n.",
+  "zh": "評估；考核",
+  "example": "Your performance evaluation is scheduled for next Tuesday.",
+  "example_zh": "您的績效考核安排在下週二。"
+ },
+ {
+  "word": "mortgage",
+  "ipa": "/ˈmɔːrɡɪdʒ/",
+  "pos": "n.",
+  "zh": "房屋貸款；抵押",
+  "example": "They took out a mortgage to buy the house.",
+  "example_zh": "他們辦了房貸買下那棟房子。"
+ },
+ {
+  "word": "violate",
+  "ipa": "/ˈvaɪəleɪt/",
+  "pos": "v.",
+  "zh": "違反",
+  "example": "Employees who violate the policy may be dismissed.",
+  "example_zh": "違反規定的員工可能遭到解僱。"
+ },
+ {
+  "word": "auditor",
+  "ipa": "/ˈɔːdɪtər/",
+  "pos": "n.",
+  "zh": "審計員；稽核員",
+  "example": "The auditors found no errors in the accounts.",
+  "example_zh": "稽核人員在帳目中沒發現任何錯誤。"
+ },
+ {
+  "word": "currently",
+  "ipa": "/ˈkɜːrəntli/",
+  "pos": "adv.",
+  "zh": "目前",
+  "example": "The position is currently vacant.",
+  "example_zh": "這個職位目前從缺。"
+ },
+ {
+  "word": "foresee",
+  "ipa": "/fɔːrˈsiː/",
+  "pos": "v.",
+  "zh": "預見",
+  "example": "We don't foresee any problems with the plan.",
+  "example_zh": "我們預見這個計畫不會有任何問題。"
+ },
+ {
+  "word": "executive",
+  "ipa": "/ɪɡˈzekjətɪv/",
+  "pos": "n.",
+  "zh": "主管；高階經理人",
+  "example": "Several executives will attend the board meeting.",
+  "example_zh": "多位高階主管將出席董事會議。"
+ },
+ {
+  "word": "shuttle",
+  "ipa": "/ˈʃʌtəl/",
+  "pos": "n.",
+  "zh": "接駁車",
+  "example": "A free shuttle runs between the hotel and the airport.",
+  "example_zh": "飯店與機場之間有免費接駁車。"
+ },
+ {
+  "word": "require",
+  "ipa": "/rɪˈkwaɪər/",
+  "pos": "v.",
+  "zh": "需要；要求",
+  "example": "All visitors are required to sign in.",
+  "example_zh": "所有訪客都必須登記。"
+ },
+ {
+  "word": "purchase",
+  "ipa": "/ˈpɜːrtʃəs/",
+  "pos": "v.",
+  "zh": "購買",
+  "example": "Tickets can be purchased online.",
+  "example_zh": "門票可在線上購買。"
+ },
+ {
+  "word": "excursion",
+  "ipa": "/ɪkˈskɜːrʒən/",
+  "pos": "n.",
+  "zh": "短途旅行",
+  "example": "The package includes an excursion to the islands.",
+  "example_zh": "套裝行程包含一趟離島短程旅遊。"
+ },
+ {
+  "word": "retain",
+  "ipa": "/rɪˈteɪn/",
+  "pos": "v.",
+  "zh": "保留；留住",
+  "example": "The company is trying to retain its best employees.",
+  "example_zh": "公司正努力留住最優秀的員工。"
+ },
+ {
+  "word": "contribution",
+  "ipa": "/ˌkɑːntrɪˈbjuːʃən/",
+  "pos": "n.",
+  "zh": "貢獻；捐款",
+  "example": "We thank Mr. Ho for his contribution to the team.",
+  "example_zh": "感謝何先生對團隊的貢獻。"
+ },
+ {
+  "word": "fragile",
+  "ipa": "/ˈfrædʒəl/",
+  "pos": "adj.",
+  "zh": "易碎的",
+  "example": "Handle with care: the contents are fragile.",
+  "example_zh": "小心輕放：內容物易碎。"
+ },
+ {
+  "word": "entitle",
+  "ipa": "/ɪnˈtaɪtəl/",
+  "pos": "v.",
+  "zh": "給予權利",
+  "example": "This ticket entitles you to a free drink.",
+  "example_zh": "憑此票可獲贈一杯飲料。"
+ },
+ {
+  "word": "gratuity",
+  "ipa": "/ɡrəˈtuːəti/",
+  "pos": "n.",
+  "zh": "小費",
+  "example": "A 15 percent gratuity is added to large groups.",
+  "example_zh": "大型團體會加收百分之十五服務費。"
+ },
+ {
+  "word": "attachment",
+  "ipa": "/əˈtætʃmənt/",
+  "pos": "n.",
+  "zh": "附件",
+  "example": "I couldn't open the attachment you sent.",
+  "example_zh": "我打不開你寄來的附件。"
+ },
+ {
+  "word": "imperative",
+  "ipa": "/ɪmˈperətɪv/",
+  "pos": "adj.",
+  "zh": "必要的；緊急的",
+  "example": "It is imperative that we finish on time.",
+  "example_zh": "我們務必準時完成。"
+ },
+ {
+  "word": "badge",
+  "ipa": "/bædʒ/",
+  "pos": "n.",
+  "zh": "識別證；徽章",
+  "example": "Wear your badge at all times in the building.",
+  "example_zh": "在大樓內請隨時配戴識別證。"
+ },
+ {
+  "word": "standard",
+  "ipa": "/ˈstændərd/",
+  "pos": "n.",
+  "zh": "標準",
+  "example": "Our products meet international safety standards.",
+  "example_zh": "我們的產品符合國際安全標準。"
+ },
+ {
+  "word": "undergo",
+  "ipa": "/ˌʌndərˈɡoʊ/",
+  "pos": "v.",
+  "zh": "經歷；接受",
+  "example": "The software will undergo further testing.",
+  "example_zh": "這套軟體將接受進一步測試。"
+ },
+ {
+  "word": "productive",
+  "ipa": "/prəˈdʌktɪv/",
+  "pos": "adj.",
+  "zh": "有成效的；多產的",
+  "example": "We had a very productive meeting this morning.",
+  "example_zh": "我們今早的會議很有成效。"
+ },
+ {
+  "word": "attain",
+  "ipa": "/əˈteɪn/",
+  "pos": "v.",
+  "zh": "達到；獲得",
+  "example": "The firm attained its sales target early.",
+  "example_zh": "公司提早達成銷售目標。"
+ },
+ {
+  "word": "memo",
+  "ipa": "/ˈmemoʊ/",
+  "pos": "n.",
+  "zh": "備忘錄；公司內部通知",
+  "example": "A memo about the new policy was sent to all staff.",
+  "example_zh": "有關新政策的備忘錄已發給全體員工。"
+ },
+ {
+  "word": "insurance card",
+  "ipa": "/ɪnˈʃʊrəns kɑːrd/",
+  "pos": "n.",
+  "zh": "保險卡；健保卡",
+  "example": "Please bring your insurance card to the appointment.",
+  "example_zh": "看診時請攜帶健保卡。"
+ },
+ {
+  "word": "invaluable",
+  "ipa": "/ɪnˈvæljuəbəl/",
+  "pos": "adj.",
+  "zh": "非常寶貴的",
+  "example": "Your advice has been invaluable.",
+  "example_zh": "您的建議非常寶貴。"
+ },
+ {
+  "word": "qualification",
+  "ipa": "/ˌkwɑːlɪfɪˈkeɪʃən/",
+  "pos": "n.",
+  "zh": "資格；學歷證照",
+  "example": "Please list your qualifications on the application form.",
+  "example_zh": "請在申請表上列出您的資格。"
+ },
+ {
+  "word": "automate",
+  "ipa": "/ˈɔːtəmeɪt/",
+  "pos": "v.",
+  "zh": "使自動化",
+  "example": "Much of the packaging process has been automated.",
+  "example_zh": "大部分包裝流程已經自動化。"
+ },
+ {
+  "word": "facilitate",
+  "ipa": "/fəˈsɪlɪteɪt/",
+  "pos": "v.",
+  "zh": "促進；使便利",
+  "example": "The new system facilitates communication between offices.",
+  "example_zh": "新系統讓各辦公室之間溝通更順暢。"
+ },
+ {
+  "word": "broaden",
+  "ipa": "/ˈbrɔːdən/",
+  "pos": "v.",
+  "zh": "擴大；拓寬",
+  "example": "Traveling broadens your perspective.",
+  "example_zh": "旅行能拓展你的視野。"
+ },
+ {
+  "word": "conduct",
+  "ipa": "/kənˈdʌkt/",
+  "pos": "v.",
+  "zh": "進行；實施",
+  "example": "We will conduct interviews next week.",
+  "example_zh": "我們下週將進行面試。"
+ },
+ {
+  "word": "resign",
+  "ipa": "/rɪˈzaɪn/",
+  "pos": "v.",
+  "zh": "辭職",
+  "example": "Mr. Chen resigned to start his own business.",
+  "example_zh": "陳先生辭職去創業。"
+ },
+ {
+  "word": "courteous",
+  "ipa": "/ˈkɜːrtiəs/",
+  "pos": "adj.",
+  "zh": "有禮貌的",
+  "example": "The staff were friendly and courteous.",
+  "example_zh": "工作人員親切又有禮貌。"
+ },
+ {
+  "word": "upcoming",
+  "ipa": "/ˈʌpkʌmɪŋ/",
+  "pos": "adj.",
+  "zh": "即將到來的",
+  "example": "Details of the upcoming sale will be posted online.",
+  "example_zh": "即將到來的特賣詳情會公布在網路上。"
+ },
+ {
+  "word": "deliberate",
+  "ipa": "/dɪˈlɪbərət/",
+  "pos": "adj.",
+  "zh": "故意的；慎重的",
+  "example": "It was a deliberate decision to lower prices.",
+  "example_zh": "降價是一個深思熟慮的決定。"
+ },
+ {
+  "word": "renew",
+  "ipa": "/rɪˈnuː/",
+  "pos": "v.",
+  "zh": "續約；更新",
+  "example": "You can renew your subscription online.",
+  "example_zh": "您可以在線上續訂。"
+ },
+ {
+  "word": "floor plan",
+  "ipa": "/ˈflɔːr plæn/",
+  "pos": "n.",
+  "zh": "平面圖",
+  "example": "Let me show you the floor plan of the new office.",
+  "example_zh": "我給你看新辦公室的平面圖。"
+ },
+ {
+  "word": "audience",
+  "ipa": "/ˈɔːdiəns/",
+  "pos": "n.",
+  "zh": "觀眾；聽眾",
+  "example": "The audience applauded for several minutes.",
+  "example_zh": "觀眾鼓掌了好幾分鐘。"
+ },
+ {
+  "word": "administer",
+  "ipa": "/ədˈmɪnɪstər/",
+  "pos": "v.",
+  "zh": "管理；施行",
+  "example": "The test will be administered by Ms. Park.",
+  "example_zh": "測驗將由朴小姐負責施測。"
+ },
+ {
+  "word": "consumer",
+  "ipa": "/kənˈsuːmər/",
+  "pos": "n.",
+  "zh": "消費者",
+  "example": "Consumers are spending more on travel.",
+  "example_zh": "消費者在旅遊上花得更多了。"
+ },
+ {
+  "word": "accommodate",
+  "ipa": "/əˈkɑːmədeɪt/",
+  "pos": "v.",
+  "zh": "容納；配合需求",
+  "example": "The hall can accommodate up to 500 people.",
+  "example_zh": "這個大廳最多可容納五百人。"
+ },
+ {
+  "word": "aisle",
+  "ipa": "/aɪl/",
+  "pos": "n.",
+  "zh": "走道",
+  "example": "Would you prefer a window or an aisle seat?",
+  "example_zh": "您想要靠窗還是靠走道的座位？"
+ },
+ {
+  "word": "assembly",
+  "ipa": "/əˈsembli/",
+  "pos": "n.",
+  "zh": "組裝；集會",
+  "example": "The assembly line runs 24 hours a day.",
+  "example_zh": "組裝線二十四小時運轉。"
+ },
+ {
+  "word": "delivery",
+  "ipa": "/dɪˈlɪvəri/",
+  "pos": "n.",
+  "zh": "運送；交貨",
+  "example": "Free delivery is available on orders over $50.",
+  "example_zh": "訂單滿五十美元免運。"
+ },
+ {
+  "word": "demonstrate",
+  "ipa": "/ˈdemənstreɪt/",
+  "pos": "v.",
+  "zh": "示範；展示",
+  "example": "The sales rep demonstrated how the machine works.",
+  "example_zh": "業務代表示範了機器如何運作。"
+ },
+ {
+  "word": "allocation",
+  "ipa": "/ˌæləˈkeɪʃən/",
+  "pos": "n.",
+  "zh": "分配；配額",
+  "example": "The allocation of resources was discussed at length.",
+  "example_zh": "會議詳細討論了資源分配。"
+ },
+ {
+  "word": "routine",
+  "ipa": "/ruːˈtiːn/",
+  "pos": "adj.",
+  "zh": "例行的",
+  "example": "The delay was caused by a routine safety check.",
+  "example_zh": "延誤是由例行安全檢查造成的。"
+ },
+ {
+  "word": "absence",
+  "ipa": "/ˈæbsəns/",
+  "pos": "n.",
+  "zh": "缺席；不在",
+  "example": "Please notify HR of any planned absence.",
+  "example_zh": "任何預定的缺勤請通知人資部。"
+ },
+ {
+  "word": "brief",
+  "ipa": "/briːf/",
+  "pos": "adj.",
+  "zh": "簡短的",
+  "example": "The manager gave a brief overview of the plan.",
+  "example_zh": "經理簡要說明了計畫概況。"
+ },
+ {
+  "word": "connecting flight",
+  "ipa": "/kəˈnektɪŋ flaɪt/",
+  "pos": "n.",
+  "zh": "轉機航班",
+  "example": "I missed my connecting flight to Paris.",
+  "example_zh": "我錯過了飛往巴黎的轉機航班。"
+ },
+ {
+  "word": "rival",
+  "ipa": "/ˈraɪvəl/",
+  "pos": "n.",
+  "zh": "對手",
+  "example": "The two firms have been rivals for decades.",
+  "example_zh": "這兩家公司已競爭數十年。"
+ },
+ {
+  "word": "flyer",
+  "ipa": "/ˈflaɪər/",
+  "pos": "n.",
+  "zh": "傳單",
+  "example": "We posted flyers around campus.",
+  "example_zh": "我們在校園各處張貼傳單。"
+ },
+ {
+  "word": "upscale",
+  "ipa": "/ˈʌpskeɪl/",
+  "pos": "adj.",
+  "zh": "高檔的",
+  "example": "The restaurant is located in an upscale neighborhood.",
+  "example_zh": "這家餐廳位於高級住宅區。"
+ },
+ {
+  "word": "reference",
+  "ipa": "/ˈrefərəns/",
+  "pos": "n.",
+  "zh": "推薦人；參考",
+  "example": "Please provide two professional references.",
+  "example_zh": "請提供兩位工作上的推薦人。"
+ },
+ {
+  "word": "facility",
+  "ipa": "/fəˈsɪləti/",
+  "pos": "n.",
+  "zh": "設施；廠房",
+  "example": "The new facility will employ 300 workers.",
+  "example_zh": "新廠房將僱用三百名員工。"
+ },
+ {
+  "word": "conserve",
+  "ipa": "/kənˈsɜːrv/",
+  "pos": "v.",
+  "zh": "節約；保護",
+  "example": "Please turn off lights to conserve energy.",
+  "example_zh": "請關燈以節約能源。"
+ },
+ {
+  "word": "transaction",
+  "ipa": "/trænˈzækʃən/",
+  "pos": "n.",
+  "zh": "交易",
+  "example": "All transactions are recorded in the system.",
+  "example_zh": "所有交易都記錄在系統中。"
+ },
+ {
+  "word": "inconvenience",
+  "ipa": "/ˌɪnkənˈviːniəns/",
+  "pos": "n.",
+  "zh": "不便",
+  "example": "We regret the inconvenience caused by the delay.",
+  "example_zh": "延誤造成不便，我們深感抱歉。"
+ },
+ {
+  "word": "suitable",
+  "ipa": "/ˈsuːtəbəl/",
+  "pos": "adj.",
+  "zh": "合適的",
+  "example": "The room is suitable for small meetings.",
+  "example_zh": "這個房間適合小型會議。"
+ },
+ {
+  "word": "festival",
+  "ipa": "/ˈfestɪvəl/",
+  "pos": "n.",
+  "zh": "節慶；藝術節",
+  "example": "The film festival runs for ten days.",
+  "example_zh": "影展為期十天。"
+ },
+ {
+  "word": "restore",
+  "ipa": "/rɪˈstɔːr/",
+  "pos": "v.",
+  "zh": "恢復；修復",
+  "example": "Power was restored after two hours.",
+  "example_zh": "兩小時後恢復供電。"
+ },
+ {
+  "word": "applicable",
+  "ipa": "/əˈplɪkəbəl/",
+  "pos": "adj.",
+  "zh": "適用的",
+  "example": "Add tax where applicable.",
+  "example_zh": "如適用，請加計稅金。"
+ },
+ {
+  "word": "surplus",
+  "ipa": "/ˈsɜːrplʌs/",
+  "pos": "n.",
+  "zh": "盈餘；過剩",
+  "example": "The surplus inventory will be sold at a discount.",
+  "example_zh": "過剩的庫存將打折出售。"
+ },
+ {
+  "word": "register",
+  "ipa": "/ˈredʒɪstər/",
+  "pos": "v.",
+  "zh": "註冊；報名",
+  "example": "Register online to receive a discount.",
+  "example_zh": "線上報名可享折扣。"
+ },
+ {
+  "word": "declare",
+  "ipa": "/dɪˈkler/",
+  "pos": "v.",
+  "zh": "申報；宣布",
+  "example": "Do you have anything to declare?",
+  "example_zh": "您有任何需要申報的物品嗎？"
+ },
+ {
+  "word": "inevitable",
+  "ipa": "/ɪnˈevɪtəbəl/",
+  "pos": "adj.",
+  "zh": "不可避免的",
+  "example": "Some delays are inevitable during construction.",
+  "example_zh": "施工期間有些延誤是無法避免的。"
+ },
+ {
+  "word": "coordinate",
+  "ipa": "/koʊˈɔːrdɪneɪt/",
+  "pos": "v.",
+  "zh": "協調",
+  "example": "He coordinates the work of three departments.",
+  "example_zh": "他負責協調三個部門的工作。"
+ },
+ {
+  "word": "coupon",
+  "ipa": "/ˈkuːpɑːn/",
+  "pos": "n.",
+  "zh": "優惠券",
+  "example": "Bring this coupon to get a free drink.",
+  "example_zh": "持此優惠券可獲贈飲料一杯。"
+ },
+ {
+  "word": "refurbish",
+  "ipa": "/ˌriːˈfɜːrbɪʃ/",
+  "pos": "v.",
+  "zh": "翻新；整修",
+  "example": "The hotel rooms were recently refurbished.",
+  "example_zh": "飯店客房最近剛翻新過。"
+ },
+ {
+  "word": "appointment",
+  "ipa": "/əˈpɔɪntmənt/",
+  "pos": "n.",
+  "zh": "預約；約會；任命",
+  "example": "I have a dental appointment at three.",
+  "example_zh": "我三點有牙醫預約。"
+ },
+ {
+  "word": "emergency",
+  "ipa": "/ɪˈmɜːrdʒənsi/",
+  "pos": "n.",
+  "zh": "緊急情況",
+  "example": "In case of emergency, use the stairs.",
+  "example_zh": "發生緊急情況時請走樓梯。"
+ },
+ {
+  "word": "temporary",
+  "ipa": "/ˈtempəreri/",
+  "pos": "adj.",
+  "zh": "暫時的；臨時的",
+  "example": "We hired temporary staff for the holiday season.",
+  "example_zh": "我們為假期旺季聘了臨時員工。"
+ },
+ {
+  "word": "division",
+  "ipa": "/dɪˈvɪʒən/",
+  "pos": "n.",
+  "zh": "部門；事業處",
+  "example": "She works in the company's research division.",
+  "example_zh": "她在公司的研發部門工作。"
+ },
+ {
+  "word": "supply",
+  "ipa": "/səˈplaɪ/",
+  "pos": "n.",
+  "zh": "供應；用品",
+  "example": "Office supplies are kept in the cabinet.",
+  "example_zh": "辦公用品放在櫃子裡。"
+ },
+ {
+  "word": "settle",
+  "ipa": "/ˈsetəl/",
+  "pos": "v.",
+  "zh": "解決；結清",
+  "example": "We settled the bill before leaving the hotel.",
+  "example_zh": "我們離開飯店前結清了帳單。"
+ },
+ {
+  "word": "suite",
+  "ipa": "/swiːt/",
+  "pos": "n.",
+  "zh": "套房",
+  "example": "The CEO stayed in the presidential suite.",
+  "example_zh": "執行長住在總統套房。"
+ },
+ {
+  "word": "promotion",
+  "ipa": "/prəˈmoʊʃən/",
+  "pos": "n.",
+  "zh": "升遷；促銷",
+  "example": "She received a promotion to regional manager last month.",
+  "example_zh": "她上個月升任區域經理。"
+ },
+ {
+  "word": "resignation",
+  "ipa": "/ˌrezɪɡˈneɪʃən/",
+  "pos": "n.",
+  "zh": "辭職；辭呈",
+  "example": "She submitted her resignation on Friday.",
+  "example_zh": "她週五遞出了辭呈。"
+ },
+ {
+  "word": "unanimous",
+  "ipa": "/juˈnænɪməs/",
+  "pos": "adj.",
+  "zh": "一致同意的",
+  "example": "The proposal was approved by a unanimous vote.",
+  "example_zh": "該提案以全票通過。"
+ },
+ {
+  "word": "meticulous",
+  "ipa": "/məˈtɪkjələs/",
+  "pos": "adj.",
+  "zh": "一絲不苟的",
+  "example": "She is meticulous about her work.",
+  "example_zh": "她對工作一絲不苟。"
+ },
+ {
+  "word": "reputation",
+  "ipa": "/ˌrepjuˈteɪʃən/",
+  "pos": "n.",
+  "zh": "名聲；聲譽",
+  "example": "The hotel has an excellent reputation for service.",
+  "example_zh": "這家飯店以優質服務聞名。"
+ },
+ {
+  "word": "bilingual",
+  "ipa": "/baɪˈlɪŋɡwəl/",
+  "pos": "adj.",
+  "zh": "雙語的",
+  "example": "We need a bilingual receptionist.",
+  "example_zh": "我們需要一位雙語接待員。"
+ },
+ {
+  "word": "figure",
+  "ipa": "/ˈfɪɡjər/",
+  "pos": "n.",
+  "zh": "數字；人物",
+  "example": "The sales figures for May were disappointing.",
+  "example_zh": "五月的銷售數字令人失望。"
+ },
+ {
+  "word": "clinic",
+  "ipa": "/ˈklɪnɪk/",
+  "pos": "n.",
+  "zh": "診所",
+  "example": "The clinic is open on Saturday mornings.",
+  "example_zh": "診所週六上午有看診。"
+ },
+ {
+  "word": "shipment",
+  "ipa": "/ˈʃɪpmənt/",
+  "pos": "n.",
+  "zh": "貨物；運送",
+  "example": "The next shipment will arrive on Monday.",
+  "example_zh": "下一批貨將於週一抵達。"
+ },
+ {
+  "word": "distributor",
+  "ipa": "/dɪˈstrɪbjətər/",
+  "pos": "n.",
+  "zh": "經銷商",
+  "example": "We are the sole distributor of the brand in Taiwan.",
+  "example_zh": "我們是該品牌在台灣的獨家經銷商。"
+ },
+ {
+  "word": "feasible",
+  "ipa": "/ˈfiːzəbəl/",
+  "pos": "adj.",
+  "zh": "可行的",
+  "example": "We need to decide if the plan is feasible.",
+  "example_zh": "我們需要判斷這個計畫是否可行。"
+ },
+ {
+  "word": "passport",
+  "ipa": "/ˈpæspɔːrt/",
+  "pos": "n.",
+  "zh": "護照",
+  "example": "Make sure your passport is valid for six months.",
+  "example_zh": "請確認您的護照效期還有六個月以上。"
+ },
+ {
+  "word": "inspection",
+  "ipa": "/ɪnˈspekʃən/",
+  "pos": "n.",
+  "zh": "檢查",
+  "example": "The building passed its safety inspection.",
+  "example_zh": "這棟建築通過了安全檢查。"
+ },
+ {
+  "word": "contingency",
+  "ipa": "/kənˈtɪndʒənsi/",
+  "pos": "n.",
+  "zh": "意外情況；應變",
+  "example": "We have a contingency plan in case of bad weather.",
+  "example_zh": "我們有應變天候不佳的備案。"
+ },
+ {
+  "word": "in bulk",
+  "ipa": "/ɪn bʌlk/",
+  "pos": "phr.",
+  "zh": "大量地",
+  "example": "Buying in bulk saves money.",
+  "example_zh": "大量購買比較省錢。"
+ },
+ {
+  "word": "destination",
+  "ipa": "/ˌdestɪˈneɪʃən/",
+  "pos": "n.",
+  "zh": "目的地",
+  "example": "Bali is a popular tourist destination.",
+  "example_zh": "峇里島是熱門的旅遊目的地。"
+ },
+ {
+  "word": "prevalent",
+  "ipa": "/ˈprevələnt/",
+  "pos": "adj.",
+  "zh": "普遍的；流行的",
+  "example": "Online shopping is now prevalent among young people.",
+  "example_zh": "網路購物在年輕人之間已很普遍。"
+ },
+ {
+  "word": "scenic",
+  "ipa": "/ˈsiːnɪk/",
+  "pos": "adj.",
+  "zh": "風景優美的",
+  "example": "We took the scenic route along the coast.",
+  "example_zh": "我們走了沿海的景觀路線。"
+ },
+ {
+  "word": "equipment",
+  "ipa": "/ɪˈkwɪpmənt/",
+  "pos": "n.",
+  "zh": "設備",
+  "example": "All equipment must be inspected monthly.",
+  "example_zh": "所有設備都必須每月檢查。"
+ },
+ {
+  "word": "correspondence",
+  "ipa": "/ˌkɔːrəˈspɑːndəns/",
+  "pos": "n.",
+  "zh": "通信；往來信件",
+  "example": "Keep copies of all correspondence with clients.",
+  "example_zh": "請保留與客戶所有往來信件的副本。"
+ },
+ {
+  "word": "supervisor",
+  "ipa": "/ˈsuːpərvaɪzər/",
+  "pos": "n.",
+  "zh": "主管；監督者",
+  "example": "Report any equipment problems to your supervisor.",
+  "example_zh": "任何設備問題都請向您的主管回報。"
+ },
+ {
+  "word": "participant",
+  "ipa": "/pɑːrˈtɪsɪpənt/",
+  "pos": "n.",
+  "zh": "參加者",
+  "example": "Participants are asked to arrive fifteen minutes early.",
+  "example_zh": "請參加者提早十五分鐘到場。"
+ },
+ {
+  "word": "premises",
+  "ipa": "/ˈpremɪsɪz/",
+  "pos": "n.",
+  "zh": "（公司）場所；建築及土地",
+  "example": "Smoking is not allowed on the premises.",
+  "example_zh": "本場所內禁止吸菸。"
+ },
+ {
+  "word": "numerous",
+  "ipa": "/ˈnuːmərəs/",
+  "pos": "adj.",
+  "zh": "許多的",
+  "example": "The hotel has received numerous awards.",
+  "example_zh": "這家飯店獲得許多獎項。"
+ },
+ {
+  "word": "soar",
+  "ipa": "/sɔːr/",
+  "pos": "v.",
+  "zh": "飆升",
+  "example": "Demand for electric cars has soared.",
+  "example_zh": "電動車的需求飆升。"
+ },
+ {
+  "word": "consolidate",
+  "ipa": "/kənˈsɑːlɪdeɪt/",
+  "pos": "v.",
+  "zh": "合併；鞏固",
+  "example": "The two offices will be consolidated into one.",
+  "example_zh": "兩間辦公室將合併為一間。"
+ },
+ {
+  "word": "backup",
+  "ipa": "/ˈbækʌp/",
+  "pos": "n.",
+  "zh": "備份",
+  "example": "Always make a backup of important files.",
+  "example_zh": "重要檔案一定要做備份。"
+ },
+ {
+  "word": "recreation",
+  "ipa": "/ˌrekriˈeɪʃən/",
+  "pos": "n.",
+  "zh": "娛樂；休閒",
+  "example": "The park offers many recreation facilities.",
+  "example_zh": "公園提供許多休閒設施。"
+ },
+ {
+  "word": "lodging",
+  "ipa": "/ˈlɑːdʒɪŋ/",
+  "pos": "n.",
+  "zh": "住宿",
+  "example": "Lodging near the conference center is limited.",
+  "example_zh": "會議中心附近的住宿有限。"
+ },
+ {
+  "word": "solicit",
+  "ipa": "/səˈlɪsɪt/",
+  "pos": "v.",
+  "zh": "徵求；請求",
+  "example": "We are soliciting ideas from all employees.",
+  "example_zh": "我們正向全體員工徵求點子。"
+ },
+ {
+  "word": "dispatch",
+  "ipa": "/dɪˈspætʃ/",
+  "pos": "v.",
+  "zh": "發送；派遣",
+  "example": "Your order was dispatched this morning.",
+  "example_zh": "您的訂單今早已發貨。"
+ },
+ {
+  "word": "scrutinize",
+  "ipa": "/ˈskruːtənaɪz/",
+  "pos": "v.",
+  "zh": "詳細檢查",
+  "example": "The auditors scrutinized every receipt.",
+  "example_zh": "稽核人員仔細檢查了每一張收據。"
+ },
+ {
+  "word": "financial",
+  "ipa": "/faɪˈnænʃəl/",
+  "pos": "adj.",
+  "zh": "財務的；金融的",
+  "example": "The company is in a strong financial position.",
+  "example_zh": "這家公司的財務狀況很穩健。"
+ },
+ {
+  "word": "outdoor",
+  "ipa": "/ˈaʊtdɔːr/",
+  "pos": "adj.",
+  "zh": "戶外的",
+  "example": "The outdoor concert will be moved indoors if it rains.",
+  "example_zh": "如果下雨，戶外音樂會將移至室內舉行。"
+ },
+ {
+  "word": "diverse",
+  "ipa": "/daɪˈvɜːrs/",
+  "pos": "adj.",
+  "zh": "多元的",
+  "example": "Our staff come from diverse backgrounds.",
+  "example_zh": "我們的員工來自多元背景。"
+ },
+ {
+  "word": "reservation",
+  "ipa": "/ˌrezərˈveɪʃən/",
+  "pos": "n.",
+  "zh": "預訂",
+  "example": "I'd like to make a reservation for four at seven.",
+  "example_zh": "我想訂七點四位的位子。"
+ },
+ {
+  "word": "withdraw",
+  "ipa": "/wɪðˈdrɔː/",
+  "pos": "v.",
+  "zh": "提款；撤回",
+  "example": "You can withdraw cash at any of our ATMs.",
+  "example_zh": "您可以在我們任何一台提款機提領現金。"
+ },
+ {
+  "word": "approval",
+  "ipa": "/əˈpruːvəl/",
+  "pos": "n.",
+  "zh": "批准；認可",
+  "example": "The plan requires approval from the finance director.",
+  "example_zh": "這項計畫需要財務總監批准。"
+ },
+ {
+  "word": "finalize",
+  "ipa": "/ˈfaɪnəlaɪz/",
+  "pos": "v.",
+  "zh": "定案；完成",
+  "example": "We hope to finalize the deal this week.",
+  "example_zh": "我們希望本週敲定這筆交易。"
+ },
+ {
+  "word": "issue",
+  "ipa": "/ˈɪʃuː/",
+  "pos": "v.",
+  "zh": "發布；發放",
+  "example": "The company issued a statement about the recall.",
+  "example_zh": "公司針對召回發表了聲明。"
+ },
+ {
+  "word": "candidate",
+  "ipa": "/ˈkændɪdət/",
+  "pos": "n.",
+  "zh": "候選人；應試者",
+  "example": "The most qualified candidate will be invited for a second interview.",
+  "example_zh": "最符合資格的候選人將受邀參加第二次面試。"
+ },
+ {
+  "word": "acknowledge",
+  "ipa": "/əkˈnɑːlɪdʒ/",
+  "pos": "v.",
+  "zh": "承認；確認收到",
+  "example": "Please acknowledge receipt of this letter.",
+  "example_zh": "請確認已收到此信。"
+ },
+ {
+  "word": "questionnaire",
+  "ipa": "/ˌkwestʃəˈner/",
+  "pos": "n.",
+  "zh": "問卷",
+  "example": "Return the questionnaire in the enclosed envelope.",
+  "example_zh": "請將問卷放入隨附信封寄回。"
+ },
+ {
+  "word": "package",
+  "ipa": "/ˈpækɪdʒ/",
+  "pos": "n.",
+  "zh": "包裹",
+  "example": "A package was left at the front desk for you.",
+  "example_zh": "櫃台有你的一個包裹。"
+ },
+ {
+  "word": "publicity",
+  "ipa": "/pʌbˈlɪsəti/",
+  "pos": "n.",
+  "zh": "宣傳；知名度",
+  "example": "The event generated a lot of publicity for the brand.",
+  "example_zh": "這場活動為品牌帶來大量曝光。"
+ },
+ {
+  "word": "prescription",
+  "ipa": "/prɪˈskrɪpʃən/",
+  "pos": "n.",
+  "zh": "處方",
+  "example": "This medicine is available only by prescription.",
+  "example_zh": "這種藥需憑處方才能購買。"
+ },
+ {
+  "word": "document",
+  "ipa": "/ˈdɑːkjəment/",
+  "pos": "v.",
+  "zh": "記錄；用文件證明",
+  "example": "All changes must be documented.",
+  "example_zh": "所有變更都必須記錄下來。"
+ },
+ {
+  "word": "modify",
+  "ipa": "/ˈmɑːdɪfaɪ/",
+  "pos": "v.",
+  "zh": "修改",
+  "example": "We modified the design to reduce costs.",
+  "example_zh": "我們修改了設計以降低成本。"
+ },
+ {
+  "word": "launch",
+  "ipa": "/lɔːntʃ/",
+  "pos": "v.",
+  "zh": "推出；發表",
+  "example": "The company will launch its new tablet in May.",
+  "example_zh": "公司將於五月推出新平板。"
+ },
+ {
+  "word": "troubleshoot",
+  "ipa": "/ˈtrʌbəlʃuːt/",
+  "pos": "v.",
+  "zh": "排除故障",
+  "example": "The IT team is troubleshooting the network problem.",
+  "example_zh": "資訊部門正在排除網路故障。"
+ },
+ {
+  "word": "license",
+  "ipa": "/ˈlaɪsəns/",
+  "pos": "n.",
+  "zh": "執照；許可證",
+  "example": "You need a license to sell food on the street.",
+  "example_zh": "在街上賣食物需要執照。"
+ },
+ {
+  "word": "draft",
+  "ipa": "/dræft/",
+  "pos": "n.",
+  "zh": "草稿",
+  "example": "I've attached the first draft of the report.",
+  "example_zh": "我附上了報告的初稿。"
+ },
+ {
+  "word": "dietary",
+  "ipa": "/ˈdaɪəteri/",
+  "pos": "adj.",
+  "zh": "飲食的",
+  "example": "Please let us know of any dietary restrictions.",
+  "example_zh": "如有任何飲食限制請告知我們。"
+ },
+ {
+  "word": "contract",
+  "ipa": "/ˈkɑːntrækt/",
+  "pos": "n.",
+  "zh": "合約",
+  "example": "Both parties signed the contract yesterday.",
+  "example_zh": "雙方昨天簽了合約。"
+ },
+ {
+  "word": "advertise",
+  "ipa": "/ˈædvərtaɪz/",
+  "pos": "v.",
+  "zh": "登廣告；宣傳",
+  "example": "We advertise our products on social media.",
+  "example_zh": "我們在社群媒體上宣傳產品。"
+ },
+ {
+  "word": "specialize",
+  "ipa": "/ˈspeʃəlaɪz/",
+  "pos": "v.",
+  "zh": "專攻；專門從事",
+  "example": "The firm specializes in corporate law.",
+  "example_zh": "這家事務所專攻公司法。"
+ },
+ {
+  "word": "physician",
+  "ipa": "/fɪˈzɪʃən/",
+  "pos": "n.",
+  "zh": "醫師",
+  "example": "Consult your physician before starting any diet.",
+  "example_zh": "開始任何飲食計畫前請先諮詢醫師。"
+ },
+ {
+  "word": "state-of-the-art",
+  "ipa": "/ˌsteɪt əv ði ˈɑːrt/",
+  "pos": "adj.",
+  "zh": "最先進的",
+  "example": "The gym is equipped with state-of-the-art machines.",
+  "example_zh": "健身房配備最新型的器材。"
+ },
+ {
+  "word": "payroll",
+  "ipa": "/ˈpeɪroʊl/",
+  "pos": "n.",
+  "zh": "薪資名冊；薪資發放",
+  "example": "Payroll is processed on the last Friday of each month.",
+  "example_zh": "薪資於每月最後一個週五處理發放。"
+ },
+ {
+  "word": "overtime",
+  "ipa": "/ˈoʊvərtaɪm/",
+  "pos": "n.",
+  "zh": "加班",
+  "example": "Staff who work overtime will be paid time and a half.",
+  "example_zh": "加班的員工可領取一點五倍薪資。"
+ },
+ {
+  "word": "establish",
+  "ipa": "/ɪˈstæblɪʃ/",
+  "pos": "v.",
+  "zh": "建立；創立",
+  "example": "The company was established in 1985.",
+  "example_zh": "這家公司創立於 1985 年。"
+ },
+ {
+  "word": "analysis",
+  "ipa": "/əˈnæləsɪs/",
+  "pos": "n.",
+  "zh": "分析",
+  "example": "The report includes a detailed cost analysis.",
+  "example_zh": "報告包含詳細的成本分析。"
+ },
+ {
+  "word": "ratify",
+  "ipa": "/ˈrætɪfaɪ/",
+  "pos": "v.",
+  "zh": "正式批准",
+  "example": "The agreement was ratified by both governments.",
+  "example_zh": "這項協議獲得兩國政府正式批准。"
+ },
+ {
+  "word": "logo",
+  "ipa": "/ˈloʊɡoʊ/",
+  "pos": "n.",
+  "zh": "商標；標誌",
+  "example": "The new logo will appear on all our packaging.",
+  "example_zh": "新標誌將出現在我們所有的包裝上。"
+ },
+ {
+  "word": "trade show",
+  "ipa": "/ˈtreɪd ʃoʊ/",
+  "pos": "n.",
+  "zh": "商展",
+  "example": "We met several new clients at the trade show.",
+  "example_zh": "我們在商展上認識了幾位新客戶。"
+ },
+ {
+  "word": "remainder",
+  "ipa": "/rɪˈmeɪndər/",
+  "pos": "n.",
+  "zh": "剩餘部分",
+  "example": "The remainder of the meeting was spent on the budget.",
+  "example_zh": "會議剩下的時間都在討論預算。"
+ },
+ {
+  "word": "franchise",
+  "ipa": "/ˈfræntʃaɪz/",
+  "pos": "n.",
+  "zh": "加盟店；經銷權",
+  "example": "He owns three coffee shop franchises.",
+  "example_zh": "他擁有三家咖啡加盟店。"
+ },
+ {
+  "word": "advertisement",
+  "ipa": "/ˌædvərˈtaɪzmənt/",
+  "pos": "n.",
+  "zh": "廣告",
+  "example": "I saw your advertisement in the newspaper.",
+  "example_zh": "我在報紙上看到你們的廣告。"
+ },
+ {
+  "word": "indispensable",
+  "ipa": "/ˌɪndɪˈspensəbəl/",
+  "pos": "adj.",
+  "zh": "不可或缺的",
+  "example": "She has become an indispensable member of the team.",
+  "example_zh": "她已成為團隊中不可或缺的成員。"
+ },
+ {
+  "word": "ship",
+  "ipa": "/ʃɪp/",
+  "pos": "v.",
+  "zh": "運送；出貨",
+  "example": "Orders placed before noon ship the same day.",
+  "example_zh": "中午前下單當天出貨。"
+ },
+ {
+  "word": "assume",
+  "ipa": "/əˈsuːm/",
+  "pos": "v.",
+  "zh": "假定；承擔",
+  "example": "She will assume the role of director in May.",
+  "example_zh": "她將於五月接任主任一職。"
+ },
+ {
+  "word": "eliminate",
+  "ipa": "/ɪˈlɪmɪneɪt/",
+  "pos": "v.",
+  "zh": "消除；淘汰",
+  "example": "The new process eliminates paperwork.",
+  "example_zh": "新流程免除了紙本作業。"
+ },
+ {
+  "word": "crucial",
+  "ipa": "/ˈkruːʃəl/",
+  "pos": "adj.",
+  "zh": "極重要的",
+  "example": "Customer service is crucial to our success.",
+  "example_zh": "客戶服務對我們的成功至關重要。"
+ },
+ {
+  "word": "proficiency",
+  "ipa": "/prəˈfɪʃənsi/",
+  "pos": "n.",
+  "zh": "精通；熟練",
+  "example": "A high level of English proficiency is required.",
+  "example_zh": "需具備高度英語能力。"
+ },
+ {
+  "word": "terminate",
+  "ipa": "/ˈtɜːrmɪneɪt/",
+  "pos": "v.",
+  "zh": "終止",
+  "example": "Either party may terminate the contract with 30 days' notice.",
+  "example_zh": "任一方提前三十天通知即可終止合約。"
+ },
+ {
+  "word": "deduct",
+  "ipa": "/dɪˈdʌkt/",
+  "pos": "v.",
+  "zh": "扣除",
+  "example": "The fee will be deducted from your salary.",
+  "example_zh": "這筆費用將從您的薪水中扣除。"
+ },
+ {
+  "word": "certify",
+  "ipa": "/ˈsɜːrtɪfaɪ/",
+  "pos": "v.",
+  "zh": "證明；認證",
+  "example": "All our trainers are certified by the association.",
+  "example_zh": "我們所有的教練都經過協會認證。"
+ },
+ {
+  "word": "compatible",
+  "ipa": "/kəmˈpætəbəl/",
+  "pos": "adj.",
+  "zh": "相容的",
+  "example": "This software is compatible with most computers.",
+  "example_zh": "這款軟體與大多數電腦相容。"
+ },
+ {
+  "word": "exclusive",
+  "ipa": "/ɪkˈskluːsɪv/",
+  "pos": "adj.",
+  "zh": "獨家的；專屬的",
+  "example": "Members get exclusive access to new products.",
+  "example_zh": "會員可搶先獨享新品。"
+ },
+ {
+  "word": "comply",
+  "ipa": "/kəmˈplaɪ/",
+  "pos": "v.",
+  "zh": "遵守；依從",
+  "example": "All products must comply with safety regulations.",
+  "example_zh": "所有產品都必須符合安全法規。"
+ },
+ {
+  "word": "raw material",
+  "ipa": "/ˌrɔː məˈtɪriəl/",
+  "pos": "n.",
+  "zh": "原料",
+  "example": "The cost of raw materials has risen sharply.",
+  "example_zh": "原料成本大幅上漲。"
+ },
+ {
+  "word": "mitigate",
+  "ipa": "/ˈmɪtɪɡeɪt/",
+  "pos": "v.",
+  "zh": "減輕；緩和",
+  "example": "Steps were taken to mitigate the risk.",
+  "example_zh": "已採取措施降低風險。"
+ },
+ {
+  "word": "wage",
+  "ipa": "/weɪdʒ/",
+  "pos": "n.",
+  "zh": "工資（時薪、週薪）",
+  "example": "The minimum wage will increase next January.",
+  "example_zh": "基本工資將於明年一月調漲。"
+ },
+ {
+  "word": "enclose",
+  "ipa": "/ɪnˈkloʊz/",
+  "pos": "v.",
+  "zh": "隨函附上；圍住",
+  "example": "Please find enclosed a copy of the invoice.",
+  "example_zh": "隨函附上發票副本一份。"
+ },
+ {
+  "word": "corporation",
+  "ipa": "/ˌkɔːrpəˈreɪʃən/",
+  "pos": "n.",
+  "zh": "公司；企業",
+  "example": "She works for a multinational corporation.",
+  "example_zh": "她在一家跨國企業工作。"
+ },
+ {
+  "word": "enforce",
+  "ipa": "/ɪnˈfɔːrs/",
+  "pos": "v.",
+  "zh": "執行；實施",
+  "example": "The new parking rules will be strictly enforced.",
+  "example_zh": "新的停車規定將嚴格執行。"
+ },
+ {
+  "word": "consultant",
+  "ipa": "/kənˈsʌltənt/",
+  "pos": "n.",
+  "zh": "顧問",
+  "example": "We hired a consultant to review our marketing strategy.",
+  "example_zh": "我們聘請顧問檢視行銷策略。"
+ },
+ {
+  "word": "gauge",
+  "ipa": "/ɡeɪdʒ/",
+  "pos": "v.",
+  "zh": "評估；測量",
+  "example": "The survey helps us gauge customer interest.",
+  "example_zh": "這份調查幫助我們評估顧客興趣。"
+ },
+ {
+  "word": "cabinet",
+  "ipa": "/ˈkæbɪnət/",
+  "pos": "n.",
+  "zh": "櫃子",
+  "example": "The files are in the cabinet by the window.",
+  "example_zh": "檔案在窗邊的櫃子裡。"
+ },
+ {
+  "word": "commence",
+  "ipa": "/kəˈmens/",
+  "pos": "v.",
+  "zh": "開始",
+  "example": "Construction will commence next month.",
+  "example_zh": "工程將於下個月開工。"
+ },
+ {
+  "word": "considerable",
+  "ipa": "/kənˈsɪdərəbəl/",
+  "pos": "adj.",
+  "zh": "相當大的",
+  "example": "The renovation took a considerable amount of time.",
+  "example_zh": "整修花了相當長的時間。"
+ },
+ {
+  "word": "accelerate",
+  "ipa": "/əkˈseləreɪt/",
+  "pos": "v.",
+  "zh": "加速",
+  "example": "The company wants to accelerate its growth in Asia.",
+  "example_zh": "公司想加速在亞洲的成長。"
+ },
+ {
+  "word": "expire",
+  "ipa": "/ɪkˈspaɪər/",
+  "pos": "v.",
+  "zh": "到期；失效",
+  "example": "Your membership expires next month.",
+  "example_zh": "您的會籍下個月到期。"
+ },
+ {
+  "word": "comprise",
+  "ipa": "/kəmˈpraɪz/",
+  "pos": "v.",
+  "zh": "包含；由⋯組成",
+  "example": "The committee comprises five members.",
+  "example_zh": "委員會由五位成員組成。"
+ },
+ {
+  "word": "recommendation",
+  "ipa": "/ˌrekəmenˈdeɪʃən/",
+  "pos": "n.",
+  "zh": "推薦（信）；建議",
+  "example": "Could you write a letter of recommendation for me?",
+  "example_zh": "你可以幫我寫一封推薦信嗎？"
+ },
+ {
+  "word": "onsite",
+  "ipa": "/ˌɑːnˈsaɪt/",
+  "pos": "adj.",
+  "zh": "現場的；在場地內的",
+  "example": "Free onsite parking is available.",
+  "example_zh": "現場提供免費停車。"
+ },
+ {
+  "word": "approve",
+  "ipa": "/əˈpruːv/",
+  "pos": "v.",
+  "zh": "批准",
+  "example": "The city council approved the new building project.",
+  "example_zh": "市議會批准了新的建案。"
+ },
+ {
+  "word": "maintenance",
+  "ipa": "/ˈmeɪntənəns/",
+  "pos": "n.",
+  "zh": "維修；保養",
+  "example": "The elevator is closed for maintenance.",
+  "example_zh": "電梯因維修暫停使用。"
+ },
+ {
+  "word": "adjacent",
+  "ipa": "/əˈdʒeɪsənt/",
+  "pos": "adj.",
+  "zh": "鄰近的",
+  "example": "The parking lot is adjacent to the main building.",
+  "example_zh": "停車場就在主建築旁邊。"
+ },
+ {
+  "word": "accessible",
+  "ipa": "/əkˈsesəbəl/",
+  "pos": "adj.",
+  "zh": "可進入的；易取得的",
+  "example": "The building is accessible to wheelchair users.",
+  "example_zh": "這棟建築有無障礙設施，輪椅使用者可進入。"
+ },
+ {
+  "word": "fitness",
+  "ipa": "/ˈfɪtnəs/",
+  "pos": "n.",
+  "zh": "健康；體能",
+  "example": "The hotel has a 24-hour fitness center.",
+  "example_zh": "飯店設有二十四小時健身中心。"
+ },
+ {
+  "word": "advance",
+  "ipa": "/ədˈvæns/",
+  "pos": "n.",
+  "zh": "進展；預付",
+  "example": "Please book your tickets in advance.",
+  "example_zh": "請提前訂票。"
+ },
+ {
+  "word": "outstanding",
+  "ipa": "/aʊtˈstændɪŋ/",
+  "pos": "adj.",
+  "zh": "未付的；傑出的",
+  "example": "There are still several outstanding invoices.",
+  "example_zh": "還有幾張發票尚未付款。"
+ },
+ {
+  "word": "accountant",
+  "ipa": "/əˈkaʊntənt/",
+  "pos": "n.",
+  "zh": "會計師",
+  "example": "Our accountant will prepare the tax return.",
+  "example_zh": "我們的會計師會準備報稅資料。"
+ },
+ {
+  "word": "architect",
+  "ipa": "/ˈɑːrkɪtekt/",
+  "pos": "n.",
+  "zh": "建築師",
+  "example": "The museum was designed by a famous architect.",
+  "example_zh": "這座博物館由知名建築師設計。"
+ },
+ {
+  "word": "provided that",
+  "ipa": "/prəˈvaɪdɪd ðæt/",
+  "pos": "conj.",
+  "zh": "只要；假如",
+  "example": "You may leave early provided that your work is finished.",
+  "example_zh": "只要工作做完，你可以提早離開。"
+ },
+ {
+  "word": "cubicle",
+  "ipa": "/ˈkjuːbɪkəl/",
+  "pos": "n.",
+  "zh": "辦公隔間",
+  "example": "Her cubicle is next to the printer.",
+  "example_zh": "她的辦公隔間在印表機旁邊。"
+ },
+ {
+  "word": "satisfaction",
+  "ipa": "/ˌsætɪsˈfækʃən/",
+  "pos": "n.",
+  "zh": "滿意",
+  "example": "Customer satisfaction is our highest priority.",
+  "example_zh": "顧客滿意是我們的最高優先。"
+ },
+ {
+  "word": "venture",
+  "ipa": "/ˈventʃər/",
+  "pos": "n.",
+  "zh": "（有風險的）事業；投機",
+  "example": "The joint venture between the two companies was a success.",
+  "example_zh": "兩家公司的合資事業很成功。"
+ },
+ {
+  "word": "drill",
+  "ipa": "/drɪl/",
+  "pos": "n.",
+  "zh": "演習；鑽孔機",
+  "example": "A fire drill will take place on Thursday.",
+  "example_zh": "週四將進行消防演習。"
+ },
+ {
+  "word": "competitor",
+  "ipa": "/kəmˈpetɪtər/",
+  "pos": "n.",
+  "zh": "競爭對手",
+  "example": "Our prices are lower than those of our competitors.",
+  "example_zh": "我們的價格比競爭對手低。"
+ },
+ {
+  "word": "priority",
+  "ipa": "/praɪˈɔːrəti/",
+  "pos": "n.",
+  "zh": "優先事項",
+  "example": "Safety is our top priority.",
+  "example_zh": "安全是我們的首要之務。"
+ },
+ {
+  "word": "benefit",
+  "ipa": "/ˈbenɪfɪt/",
+  "pos": "n.",
+  "zh": "福利；好處",
+  "example": "Full-time employees receive health benefits.",
+  "example_zh": "全職員工享有健康保險福利。"
+ },
+ {
+  "word": "patent",
+  "ipa": "/ˈpætənt/",
+  "pos": "n.",
+  "zh": "專利",
+  "example": "The company holds patents on several technologies.",
+  "example_zh": "這家公司擁有多項技術專利。"
+ },
+ {
+  "word": "reimbursement",
+  "ipa": "/ˌriːɪmˈbɜːrsmənt/",
+  "pos": "n.",
+  "zh": "報銷；償付",
+  "example": "Submit receipts with your reimbursement request.",
+  "example_zh": "請連同收據一起提出報銷申請。"
+ },
+ {
+  "word": "determine",
+  "ipa": "/dɪˈtɜːrmɪn/",
+  "pos": "v.",
+  "zh": "決定；查明",
+  "example": "The cause of the delay has not been determined.",
+  "example_zh": "延誤的原因尚未查明。"
+ },
+ {
+  "word": "utilize",
+  "ipa": "/ˈjuːtəlaɪz/",
+  "pos": "v.",
+  "zh": "利用",
+  "example": "We should utilize the space more effectively.",
+  "example_zh": "我們應該更有效地利用空間。"
+ },
+ {
+  "word": "mention",
+  "ipa": "/ˈmenʃən/",
+  "pos": "v.",
+  "zh": "提到",
+  "example": "As mentioned earlier, the office will close at noon.",
+  "example_zh": "如先前所提，辦公室將於中午關閉。"
+ },
+ {
+  "word": "applicant",
+  "ipa": "/ˈæplɪkənt/",
+  "pos": "n.",
+  "zh": "申請人；應徵者",
+  "example": "We received over two hundred applicants for the position.",
+  "example_zh": "這個職位我們收到超過兩百位應徵者。"
+ },
+ {
+  "word": "revenue",
+  "ipa": "/ˈrevənuː/",
+  "pos": "n.",
+  "zh": "營收；收入",
+  "example": "Annual revenue rose by 12 percent.",
+  "example_zh": "年營收成長了百分之十二。"
+ },
+ {
+  "word": "department",
+  "ipa": "/dɪˈpɑːrtmənt/",
+  "pos": "n.",
+  "zh": "部門",
+  "example": "Contact the accounting department for reimbursement.",
+  "example_zh": "請洽會計部門辦理報銷。"
+ },
+ {
+  "word": "forthcoming",
+  "ipa": "/ˌfɔːrθˈkʌmɪŋ/",
+  "pos": "adj.",
+  "zh": "即將到來的",
+  "example": "Details will be announced in a forthcoming e-mail.",
+  "example_zh": "詳情將在後續的電子郵件中公布。"
+ },
+ {
+  "word": "projection",
+  "ipa": "/prəˈdʒekʃən/",
+  "pos": "n.",
+  "zh": "預估；推算",
+  "example": "Our projections show steady growth through 2028.",
+  "example_zh": "我們的預估顯示到 2028 年會穩定成長。"
+ },
+ {
+  "word": "marginal",
+  "ipa": "/ˈmɑːrdʒɪnəl/",
+  "pos": "adj.",
+  "zh": "些微的；邊緣的",
+  "example": "The change had only a marginal effect on sales.",
+  "example_zh": "這項改變對銷售只有些微影響。"
+ },
+ {
+  "word": "catering",
+  "ipa": "/ˈkeɪtərɪŋ/",
+  "pos": "n.",
+  "zh": "外燴；餐飲服務",
+  "example": "Who is providing the catering for the party?",
+  "example_zh": "派對的外燴由誰負責？"
+ },
+ {
+  "word": "competitive",
+  "ipa": "/kəmˈpetətɪv/",
+  "pos": "adj.",
+  "zh": "有競爭力的；競爭激烈的",
+  "example": "The smartphone market is highly competitive.",
+  "example_zh": "智慧型手機市場競爭非常激烈。"
+ },
+ {
+  "word": "brainstorm",
+  "ipa": "/ˈbreɪnstɔːrm/",
+  "pos": "v.",
+  "zh": "腦力激盪",
+  "example": "Let's brainstorm ideas for the new campaign.",
+  "example_zh": "我們來為新的宣傳活動腦力激盪一下。"
+ },
+ {
+  "word": "coverage",
+  "ipa": "/ˈkʌvərɪdʒ/",
+  "pos": "n.",
+  "zh": "保險範圍；報導",
+  "example": "The plan provides coverage for dental care.",
+  "example_zh": "這個方案包含牙齒保健的保障。"
+ },
+ {
+  "word": "predecessor",
+  "ipa": "/ˈpredəsesər/",
+  "pos": "n.",
+  "zh": "前任",
+  "example": "The new manager is more flexible than his predecessor.",
+  "example_zh": "新經理比他的前任更有彈性。"
+ },
+ {
+  "word": "concierge",
+  "ipa": "/ˌkɑːnsiˈerʒ/",
+  "pos": "n.",
+  "zh": "（飯店）禮賓服務員",
+  "example": "The concierge recommended a nearby restaurant.",
+  "example_zh": "禮賓員推薦了附近的一家餐廳。"
+ },
+ {
+  "word": "accurate",
+  "ipa": "/ˈækjərət/",
+  "pos": "adj.",
+  "zh": "準確的",
+  "example": "Please make sure the figures are accurate.",
+  "example_zh": "請確認數字正確無誤。"
+ },
+ {
+  "word": "profitable",
+  "ipa": "/ˈprɑːfɪtəbəl/",
+  "pos": "adj.",
+  "zh": "有利潤的",
+  "example": "The new product line has proven highly profitable.",
+  "example_zh": "新產品線已證明非常賺錢。"
+ },
+ {
+  "word": "cancellation",
+  "ipa": "/ˌkænsəˈleɪʃən/",
+  "pos": "n.",
+  "zh": "取消",
+  "example": "Cancellations must be made 48 hours in advance.",
+  "example_zh": "取消須提前四十八小時辦理。"
+ },
+ {
+  "word": "amenity",
+  "ipa": "/əˈmenəti/",
+  "pos": "n.",
+  "zh": "便利設施",
+  "example": "The hotel's amenities include a pool and a gym.",
+  "example_zh": "飯店設施包括游泳池和健身房。"
+ },
+ {
+  "word": "user-friendly",
+  "ipa": "/ˌjuːzər ˈfrendli/",
+  "pos": "adj.",
+  "zh": "容易使用的",
+  "example": "The website is very user-friendly.",
+  "example_zh": "這個網站非常好用。"
+ },
+ {
+  "word": "confirmation",
+  "ipa": "/ˌkɑːnfərˈmeɪʃən/",
+  "pos": "n.",
+  "zh": "確認（函）",
+  "example": "You will receive a confirmation e-mail shortly.",
+  "example_zh": "您很快會收到一封確認信。"
+ },
+ {
+  "word": "impressive",
+  "ipa": "/ɪmˈpresɪv/",
+  "pos": "adj.",
+  "zh": "令人印象深刻的",
+  "example": "The candidate has an impressive résumé.",
+  "example_zh": "這位應徵者的履歷令人印象深刻。"
+ },
+ {
+  "word": "advocate",
+  "ipa": "/ˈædvəkeɪt/",
+  "pos": "v.",
+  "zh": "提倡；主張",
+  "example": "The group advocates for better public transportation.",
+  "example_zh": "這個團體倡導改善大眾運輸。"
+ },
+ {
+  "word": "board of directors",
+  "ipa": "/bɔːrd əv dəˈrektərz/",
+  "pos": "n.",
+  "zh": "董事會",
+  "example": "The board of directors approved the merger.",
+  "example_zh": "董事會批准了這項合併案。"
+ },
+ {
+  "word": "collaboration",
+  "ipa": "/kəˌlæbəˈreɪʃən/",
+  "pos": "n.",
+  "zh": "合作",
+  "example": "The book was written in collaboration with experts.",
+  "example_zh": "這本書是與專家合作撰寫的。"
+ },
+ {
+  "word": "asset",
+  "ipa": "/ˈæset/",
+  "pos": "n.",
+  "zh": "資產",
+  "example": "Our employees are our most valuable asset.",
+  "example_zh": "員工是我們最寶貴的資產。"
+ },
+ {
+  "word": "upgrade",
+  "ipa": "/ˈʌpɡreɪd/",
+  "pos": "n.",
+  "zh": "升級",
+  "example": "The system upgrade will take two hours.",
+  "example_zh": "系統升級需要兩小時。"
+ },
+ {
+  "word": "prolong",
+  "ipa": "/prəˈlɔːŋ/",
+  "pos": "v.",
+  "zh": "延長",
+  "example": "Regular maintenance prolongs the life of the machine.",
+  "example_zh": "定期保養能延長機器壽命。"
+ },
+ {
+  "word": "reside",
+  "ipa": "/rɪˈzaɪd/",
+  "pos": "v.",
+  "zh": "居住",
+  "example": "Applicants must reside in the city.",
+  "example_zh": "申請人必須居住在本市。"
+ },
+ {
+  "word": "liable",
+  "ipa": "/ˈlaɪəbəl/",
+  "pos": "adj.",
+  "zh": "負有法律責任的",
+  "example": "The company is not liable for lost items.",
+  "example_zh": "公司不負責遺失物品。"
+ },
+ {
+  "word": "designate",
+  "ipa": "/ˈdezɪɡneɪt/",
+  "pos": "v.",
+  "zh": "指定；指派",
+  "example": "Smoking is allowed only in designated areas.",
+  "example_zh": "只有在指定區域可以吸菸。"
+ },
+ {
+  "word": "ongoing",
+  "ipa": "/ˈɑːnɡoʊɪŋ/",
+  "pos": "adj.",
+  "zh": "持續進行的",
+  "example": "Negotiations are ongoing.",
+  "example_zh": "談判仍在進行中。"
+ },
+ {
+  "word": "enterprise",
+  "ipa": "/ˈentərpraɪz/",
+  "pos": "n.",
+  "zh": "企業",
+  "example": "Small and medium enterprises are vital to the economy.",
+  "example_zh": "中小企業對經濟至關重要。"
+ },
+ {
+  "word": "recruit",
+  "ipa": "/rɪˈkruːt/",
+  "pos": "v.",
+  "zh": "招募",
+  "example": "The company plans to recruit fifty new engineers this year.",
+  "example_zh": "公司計畫今年招募五十名新工程師。"
+ },
+ {
+  "word": "versatile",
+  "ipa": "/ˈvɜːrsətəl/",
+  "pos": "adj.",
+  "zh": "多功能的；多才多藝的",
+  "example": "This versatile tool can be used indoors or outdoors.",
+  "example_zh": "這款多功能工具室內外皆可使用。"
+ },
+ {
+  "word": "limited",
+  "ipa": "/ˈlɪmɪtɪd/",
+  "pos": "adj.",
+  "zh": "有限的",
+  "example": "This offer is available for a limited time only.",
+  "example_zh": "此優惠僅限期間內提供。"
+ },
+ {
+  "word": "overhead",
+  "ipa": "/ˈoʊvərhed/",
+  "pos": "n.",
+  "zh": "經常性開支",
+  "example": "Moving online helped us cut overhead costs.",
+  "example_zh": "轉型到線上幫我們降低了經常開支。"
+ },
+ {
+  "word": "qualified",
+  "ipa": "/ˈkwɑːlɪfaɪd/",
+  "pos": "adj.",
+  "zh": "合格的；具資格的",
+  "example": "We are looking for qualified engineers.",
+  "example_zh": "我們正在徵求合格的工程師。"
+ },
+ {
+  "word": "adjust",
+  "ipa": "/əˈdʒʌst/",
+  "pos": "v.",
+  "zh": "調整",
+  "example": "You can adjust the height of the chair.",
+  "example_zh": "你可以調整椅子的高度。"
+ },
+ {
+  "word": "retirement",
+  "ipa": "/rɪˈtaɪərmənt/",
+  "pos": "n.",
+  "zh": "退休",
+  "example": "A party will be held to celebrate Ms. Lee's retirement.",
+  "example_zh": "將舉辦派對慶祝李女士退休。"
+ },
+ {
+  "word": "merchandise",
+  "ipa": "/ˈmɜːrtʃəndaɪs/",
+  "pos": "n.",
+  "zh": "商品",
+  "example": "All merchandise is 30 percent off this weekend.",
+  "example_zh": "所有商品本週末七折。"
+ },
+ {
+  "word": "prototype",
+  "ipa": "/ˈproʊtətaɪp/",
+  "pos": "n.",
+  "zh": "原型；樣機",
+  "example": "Engineers are testing the prototype this week.",
+  "example_zh": "工程師本週正在測試原型機。"
+ },
+ {
+  "word": "vital",
+  "ipa": "/ˈvaɪtəl/",
+  "pos": "adj.",
+  "zh": "極重要的",
+  "example": "Communication is vital to a successful team.",
+  "example_zh": "溝通對成功的團隊至關重要。"
+ },
+ {
+  "word": "allocate",
+  "ipa": "/ˈæləkeɪt/",
+  "pos": "v.",
+  "zh": "分配；撥出",
+  "example": "The government allocated funds for road repairs.",
+  "example_zh": "政府撥款修繕道路。"
+ },
+ {
+  "word": "authorize",
+  "ipa": "/ˈɔːθəraɪz/",
+  "pos": "v.",
+  "zh": "授權；批准",
+  "example": "Only managers can authorize refunds.",
+  "example_zh": "只有經理能核准退款。"
+ },
+ {
+  "word": "viable",
+  "ipa": "/ˈvaɪəbəl/",
+  "pos": "adj.",
+  "zh": "可行的",
+  "example": "Solar power is now a viable alternative.",
+  "example_zh": "太陽能現在是可行的替代方案。"
+ },
+ {
+  "word": "sample",
+  "ipa": "/ˈsæmpəl/",
+  "pos": "n.",
+  "zh": "樣品；試用品",
+  "example": "Free samples are available at the entrance.",
+  "example_zh": "入口處有免費試用品。"
+ },
+ {
+  "word": "environmental",
+  "ipa": "/ɪnˌvaɪrənˈmentəl/",
+  "pos": "adj.",
+  "zh": "環境的",
+  "example": "We must reduce our environmental impact.",
+  "example_zh": "我們必須減少對環境的衝擊。"
+ },
+ {
+  "word": "legal",
+  "ipa": "/ˈliːɡəl/",
+  "pos": "adj.",
+  "zh": "法律的；合法的",
+  "example": "Please consult the legal department before signing.",
+  "example_zh": "簽約前請先諮詢法務部。"
+ },
+ {
+  "word": "delay",
+  "ipa": "/dɪˈleɪ/",
+  "pos": "n.",
+  "zh": "延誤",
+  "example": "The train was delayed by 20 minutes.",
+  "example_zh": "火車延誤了二十分鐘。"
+ },
+ {
+  "word": "cutting-edge",
+  "ipa": "/ˌkʌtɪŋ ˈedʒ/",
+  "pos": "adj.",
+  "zh": "尖端的；最先進的",
+  "example": "The lab uses cutting-edge technology.",
+  "example_zh": "這間實驗室使用最先進的技術。"
+ },
+ {
+  "word": "exceptional",
+  "ipa": "/ɪkˈsepʃənəl/",
+  "pos": "adj.",
+  "zh": "傑出的；例外的",
+  "example": "She has shown exceptional leadership skills.",
+  "example_zh": "她展現出卓越的領導能力。"
+ },
+ {
+  "word": "ceremony",
+  "ipa": "/ˈserəmoʊni/",
+  "pos": "n.",
+  "zh": "典禮",
+  "example": "The ribbon-cutting ceremony starts at ten.",
+  "example_zh": "剪綵典禮十點開始。"
+ },
+ {
+  "word": "interest rate",
+  "ipa": "/ˈɪntrəst reɪt/",
+  "pos": "n.",
+  "zh": "利率",
+  "example": "The central bank raised interest rates again.",
+  "example_zh": "央行再次調升利率。"
+ },
+ {
+  "word": "innovation",
+  "ipa": "/ˌɪnəˈveɪʃən/",
+  "pos": "n.",
+  "zh": "創新",
+  "example": "Innovation is the key to staying competitive.",
+  "example_zh": "創新是保持競爭力的關鍵。"
+ },
+ {
+  "word": "exceed",
+  "ipa": "/ɪkˈsiːd/",
+  "pos": "v.",
+  "zh": "超過",
+  "example": "Sales exceeded our expectations.",
+  "example_zh": "銷售超出我們的預期。"
+ },
+ {
+  "word": "hospitality",
+  "ipa": "/ˌhɑːspɪˈtæləti/",
+  "pos": "n.",
+  "zh": "款待；餐旅業",
+  "example": "Thank you for your warm hospitality.",
+  "example_zh": "感謝您的熱情款待。"
+ },
+ {
+  "word": "curb",
+  "ipa": "/kɜːrb/",
+  "pos": "v.",
+  "zh": "抑制；控制",
+  "example": "The government is trying to curb inflation.",
+  "example_zh": "政府正試圖抑制通膨。"
+ },
+ {
+  "word": "tax",
+  "ipa": "/tæks/",
+  "pos": "n.",
+  "zh": "稅",
+  "example": "Prices include a 5 percent sales tax.",
+  "example_zh": "價格已含百分之五的營業稅。"
+ },
+ {
+  "word": "notification",
+  "ipa": "/ˌnoʊtɪfɪˈkeɪʃən/",
+  "pos": "n.",
+  "zh": "通知",
+  "example": "You will receive a notification when your order ships.",
+  "example_zh": "您的訂單出貨時會收到通知。"
+ },
+ {
+  "word": "ambitious",
+  "ipa": "/æmˈbɪʃəs/",
+  "pos": "adj.",
+  "zh": "有野心的；宏大的",
+  "example": "The company has ambitious plans for expansion.",
+  "example_zh": "公司有宏大的擴張計畫。"
+ },
+ {
+  "word": "confirm",
+  "ipa": "/kənˈfɜːrm/",
+  "pos": "v.",
+  "zh": "確認",
+  "example": "Please confirm your attendance by Friday.",
+  "example_zh": "請於週五前確認是否出席。"
+ },
+ {
+  "word": "check in",
+  "ipa": "/ˌtʃek ˈɪn/",
+  "pos": "v.",
+  "zh": "辦理入住；報到",
+  "example": "Guests may check in after 3 P.M.",
+  "example_zh": "房客下午三點後可辦理入住。"
+ },
+ {
+  "word": "damaged",
+  "ipa": "/ˈdæmɪdʒd/",
+  "pos": "adj.",
+  "zh": "損壞的",
+  "example": "The package arrived damaged.",
+  "example_zh": "包裹送達時已經損壞。"
+ },
+ {
+  "word": "shareholder",
+  "ipa": "/ˈʃerhoʊldər/",
+  "pos": "n.",
+  "zh": "股東",
+  "example": "The shareholders' meeting is held every April.",
+  "example_zh": "股東大會每年四月舉行。"
+ },
+ {
+  "word": "credential",
+  "ipa": "/krəˈdenʃəl/",
+  "pos": "n.",
+  "zh": "資歷；證書",
+  "example": "Please bring your credentials to the interview.",
+  "example_zh": "面試時請攜帶您的資歷證明。"
+ },
+ {
+  "word": "complimentary",
+  "ipa": "/ˌkɑːmplɪˈmentəri/",
+  "pos": "adj.",
+  "zh": "免費贈送的",
+  "example": "Guests enjoy a complimentary breakfast.",
+  "example_zh": "房客可享用免費早餐。"
+ },
+ {
+  "word": "pursue",
+  "ipa": "/pərˈsuː/",
+  "pos": "v.",
+  "zh": "追求；從事",
+  "example": "She left the company to pursue a degree.",
+  "example_zh": "她離開公司去攻讀學位。"
+ },
+ {
+  "word": "anticipate",
+  "ipa": "/ænˈtɪsɪpeɪt/",
+  "pos": "v.",
+  "zh": "預期；預料",
+  "example": "We anticipate strong demand for the new model.",
+  "example_zh": "我們預期新款會有強勁需求。"
+ },
+ {
+  "word": "overdue",
+  "ipa": "/ˌoʊvərˈduː/",
+  "pos": "adj.",
+  "zh": "逾期的",
+  "example": "Your payment is now two weeks overdue.",
+  "example_zh": "您的款項已經逾期兩週。"
+ },
+ {
+  "word": "resident",
+  "ipa": "/ˈrezɪdənt/",
+  "pos": "n.",
+  "zh": "居民",
+  "example": "Residents complained about the noise.",
+  "example_zh": "居民抱怨噪音問題。"
+ },
+ {
+  "word": "deduction",
+  "ipa": "/dɪˈdʌkʃən/",
+  "pos": "n.",
+  "zh": "扣除額",
+  "example": "Charitable donations qualify for a tax deduction.",
+  "example_zh": "慈善捐款可以申報扣除額。"
+ },
+ {
+  "word": "obligation",
+  "ipa": "/ˌɑːblɪˈɡeɪʃən/",
+  "pos": "n.",
+  "zh": "義務",
+  "example": "There is no obligation to buy.",
+  "example_zh": "沒有購買義務。"
+ },
+ {
+  "word": "premiere",
+  "ipa": "/prɪˈmɪr/",
+  "pos": "n.",
+  "zh": "首映；首演",
+  "example": "The movie premiere drew a large crowd.",
+  "example_zh": "電影首映會吸引了大批人潮。"
+ },
+ {
+  "word": "appraisal",
+  "ipa": "/əˈpreɪzəl/",
+  "pos": "n.",
+  "zh": "評價；鑑定",
+  "example": "The annual appraisal helps staff set goals for the coming year.",
+  "example_zh": "年度考核幫助員工設定來年的目標。"
+ },
+ {
+  "word": "terms",
+  "ipa": "/tɜːrmz/",
+  "pos": "n.",
+  "zh": "條款；條件",
+  "example": "Please read the terms and conditions carefully.",
+  "example_zh": "請仔細閱讀條款與條件。"
+ },
+ {
+  "word": "construction",
+  "ipa": "/kənˈstrʌkʃən/",
+  "pos": "n.",
+  "zh": "建造；施工",
+  "example": "The bridge is still under construction.",
+  "example_zh": "那座橋仍在施工中。"
+ },
+ {
+  "word": "affluent",
+  "ipa": "/ˈæfluənt/",
+  "pos": "adj.",
+  "zh": "富裕的",
+  "example": "The store targets affluent shoppers.",
+  "example_zh": "這家店鎖定富裕的消費者。"
+ },
+ {
+  "word": "appetizer",
+  "ipa": "/ˈæpɪtaɪzər/",
+  "pos": "n.",
+  "zh": "開胃菜",
+  "example": "We ordered two appetizers to share.",
+  "example_zh": "我們點了兩份開胃菜分享。"
+ },
+ {
+  "word": "perform",
+  "ipa": "/pərˈfɔːrm/",
+  "pos": "v.",
+  "zh": "執行；表演",
+  "example": "Routine maintenance is performed every weekend.",
+  "example_zh": "例行保養每週末進行。"
+ },
+ {
+  "word": "outage",
+  "ipa": "/ˈaʊtɪdʒ/",
+  "pos": "n.",
+  "zh": "停電；服務中斷",
+  "example": "A power outage affected the entire building.",
+  "example_zh": "停電影響了整棟大樓。"
+ },
+ {
+  "word": "specification",
+  "ipa": "/ˌspesɪfɪˈkeɪʃən/",
+  "pos": "n.",
+  "zh": "規格；明細",
+  "example": "The parts were made to the client's specifications.",
+  "example_zh": "這些零件依客戶規格製造。"
+ },
+ {
+  "word": "reschedule",
+  "ipa": "/riːˈskedʒuːl/",
+  "pos": "v.",
+  "zh": "重新安排時間",
+  "example": "Can we reschedule our call for Thursday?",
+  "example_zh": "我們可以把電話會議改到週四嗎？"
+ },
+ {
+  "word": "consensus",
+  "ipa": "/kənˈsensəs/",
+  "pos": "n.",
+  "zh": "共識",
+  "example": "The team finally reached a consensus on the design.",
+  "example_zh": "團隊終於在設計上達成共識。"
+ },
+ {
+  "word": "receptionist",
+  "ipa": "/rɪˈsepʃənɪst/",
+  "pos": "n.",
+  "zh": "接待員；櫃台人員",
+  "example": "The receptionist will give you a visitor's badge.",
+  "example_zh": "接待員會給你一張訪客證。"
+ },
+ {
+  "word": "symptom",
+  "ipa": "/ˈsɪmptəm/",
+  "pos": "n.",
+  "zh": "症狀",
+  "example": "Call a doctor if the symptoms continue.",
+  "example_zh": "如果症狀持續，請打電話給醫生。"
+ },
+ {
+  "word": "brochure",
+  "ipa": "/broʊˈʃʊr/",
+  "pos": "n.",
+  "zh": "小冊子；宣傳手冊",
+  "example": "Please take a brochure for more information.",
+  "example_zh": "請取一份手冊了解更多資訊。"
+ },
+ {
+  "word": "regulation",
+  "ipa": "/ˌreɡjuˈleɪʃən/",
+  "pos": "n.",
+  "zh": "規定；法規",
+  "example": "New regulations on waste disposal take effect in July.",
+  "example_zh": "新的廢棄物處理法規將於七月生效。"
+ },
+ {
+  "word": "propose",
+  "ipa": "/prəˈpoʊz/",
+  "pos": "v.",
+  "zh": "提議",
+  "example": "She proposed moving the deadline to May.",
+  "example_zh": "她提議把截止日期延到五月。"
+ },
+ {
+  "word": "intermission",
+  "ipa": "/ˌɪntərˈmɪʃən/",
+  "pos": "n.",
+  "zh": "中場休息",
+  "example": "Drinks are available during the intermission.",
+  "example_zh": "中場休息時提供飲料。"
+ },
+ {
+  "word": "potential",
+  "ipa": "/pəˈtenʃəl/",
+  "pos": "adj.",
+  "zh": "潛在的",
+  "example": "We met with several potential investors.",
+  "example_zh": "我們和幾位潛在投資人會面。"
+ },
+ {
+  "word": "fulfill",
+  "ipa": "/fʊlˈfɪl/",
+  "pos": "v.",
+  "zh": "履行；滿足",
+  "example": "We were unable to fulfill the order on time.",
+  "example_zh": "我們無法準時完成這筆訂單。"
+ },
+ {
+  "word": "reduction",
+  "ipa": "/rɪˈdʌkʃən/",
+  "pos": "n.",
+  "zh": "減少；降價",
+  "example": "There will be a price reduction next month.",
+  "example_zh": "下個月會降價。"
+ },
+ {
+  "word": "revise",
+  "ipa": "/rɪˈvaɪz/",
+  "pos": "v.",
+  "zh": "修改；修訂",
+  "example": "Please revise the proposal based on our comments.",
+  "example_zh": "請依我們的意見修改提案。"
+ },
+ {
+  "word": "transit",
+  "ipa": "/ˈtrænzɪt/",
+  "pos": "n.",
+  "zh": "運輸；運送途中",
+  "example": "The goods were damaged in transit.",
+  "example_zh": "貨物在運送途中受損。"
+ },
+ {
+  "word": "exhaustive",
+  "ipa": "/ɪɡˈzɔːstɪv/",
+  "pos": "adj.",
+  "zh": "詳盡的",
+  "example": "The list is not exhaustive.",
+  "example_zh": "此清單並未列出全部項目。"
+ },
+ {
+  "word": "optimistic",
+  "ipa": "/ˌɑːptɪˈmɪstɪk/",
+  "pos": "adj.",
+  "zh": "樂觀的",
+  "example": "Analysts are optimistic about next year's growth.",
+  "example_zh": "分析師對明年的成長抱持樂觀。"
+ },
+ {
+  "word": "immediately",
+  "ipa": "/ɪˈmiːdiətli/",
+  "pos": "adv.",
+  "zh": "立即",
+  "example": "Please report to the front desk immediately.",
+  "example_zh": "請立即到櫃台報到。"
+ },
+ {
+  "word": "inquire",
+  "ipa": "/ɪnˈkwaɪər/",
+  "pos": "v.",
+  "zh": "詢問",
+  "example": "I'm writing to inquire about the open position.",
+  "example_zh": "我來信詢問有關職缺的事宜。"
+ },
+ {
+  "word": "furnished",
+  "ipa": "/ˈfɜːrnɪʃt/",
+  "pos": "adj.",
+  "zh": "附家具的",
+  "example": "The apartment is fully furnished.",
+  "example_zh": "這間公寓附全套家具。"
+ },
+ {
+  "word": "diligent",
+  "ipa": "/ˈdɪlɪdʒənt/",
+  "pos": "adj.",
+  "zh": "勤奮的",
+  "example": "Diligent workers are often considered for promotion.",
+  "example_zh": "勤奮的員工常被列入升遷考慮。"
+ },
+ {
+  "word": "commuter",
+  "ipa": "/kəˈmjuːtər/",
+  "pos": "n.",
+  "zh": "通勤者",
+  "example": "The station is crowded with commuters in the morning.",
+  "example_zh": "早上車站擠滿通勤族。"
+ },
+ {
+  "word": "advisable",
+  "ipa": "/ədˈvaɪzəbəl/",
+  "pos": "adj.",
+  "zh": "明智的；可取的",
+  "example": "It is advisable to arrive early.",
+  "example_zh": "建議提早抵達。"
+ },
+ {
+  "word": "economical",
+  "ipa": "/ˌiːkəˈnɑːmɪkəl/",
+  "pos": "adj.",
+  "zh": "節省的；經濟實惠的",
+  "example": "This car is very economical on fuel.",
+  "example_zh": "這輛車非常省油。"
+ },
+ {
+  "word": "backorder",
+  "ipa": "/ˈbækɔːrdər/",
+  "pos": "v.",
+  "zh": "延期交貨（因缺貨）",
+  "example": "The item is backordered until next month.",
+  "example_zh": "此商品缺貨，延至下個月交貨。"
+ },
+ {
+  "word": "affordable",
+  "ipa": "/əˈfɔːrdəbəl/",
+  "pos": "adj.",
+  "zh": "負擔得起的",
+  "example": "We offer affordable housing for young families.",
+  "example_zh": "我們為年輕家庭提供負擔得起的住宅。"
+ },
+ {
+  "word": "rigorous",
+  "ipa": "/ˈrɪɡərəs/",
+  "pos": "adj.",
+  "zh": "嚴格的；嚴謹的",
+  "example": "All products undergo rigorous testing.",
+  "example_zh": "所有產品都經過嚴格測試。"
+ },
+ {
+  "word": "circulate",
+  "ipa": "/ˈsɜːrkjəleɪt/",
+  "pos": "v.",
+  "zh": "傳閱；流通",
+  "example": "Please circulate this memo to all team members.",
+  "example_zh": "請將這份備忘錄傳閱給所有組員。"
+ },
+ {
+  "word": "obsolete",
+  "ipa": "/ˌɑːbsəˈliːt/",
+  "pos": "adj.",
+  "zh": "過時的；淘汰的",
+  "example": "The old software is now obsolete.",
+  "example_zh": "舊軟體現在已經過時了。"
+ },
+ {
+  "word": "undertake",
+  "ipa": "/ˌʌndərˈteɪk/",
+  "pos": "v.",
+  "zh": "承擔；著手進行",
+  "example": "The firm will undertake a major review of its policies.",
+  "example_zh": "公司將全面檢討其政策。"
+ },
+ {
+  "word": "requirement",
+  "ipa": "/rɪˈkwaɪərmənt/",
+  "pos": "n.",
+  "zh": "必要條件；要求",
+  "example": "A college degree is a requirement for this job.",
+  "example_zh": "大學學歷是這份工作的必要條件。"
+ },
+ {
+  "word": "appeal",
+  "ipa": "/əˈpiːl/",
+  "pos": "v.",
+  "zh": "吸引；呼籲",
+  "example": "The new menu appeals to health-conscious diners.",
+  "example_zh": "新菜單吸引注重健康的顧客。"
+ },
+ {
+  "word": "tour",
+  "ipa": "/tʊr/",
+  "pos": "n.",
+  "zh": "參觀；旅遊",
+  "example": "A guided tour of the factory is available.",
+  "example_zh": "工廠提供導覽參觀。"
+ },
+ {
+  "word": "expedite",
+  "ipa": "/ˈekspədaɪt/",
+  "pos": "v.",
+  "zh": "加快；加速處理",
+  "example": "Can you expedite the shipping process?",
+  "example_zh": "你能加快出貨流程嗎？"
+ },
+ {
+  "word": "apparent",
+  "ipa": "/əˈpærənt/",
+  "pos": "adj.",
+  "zh": "明顯的",
+  "example": "It became apparent that we needed more staff.",
+  "example_zh": "很明顯我們需要更多人手。"
+ },
+ {
+  "word": "consequently",
+  "ipa": "/ˈkɑːnsəkwentli/",
+  "pos": "adv.",
+  "zh": "因此",
+  "example": "The road was closed; consequently, we arrived late.",
+  "example_zh": "道路封閉，因此我們遲到了。"
+ },
+ {
+  "word": "capacity",
+  "ipa": "/kəˈpæsəti/",
+  "pos": "n.",
+  "zh": "容量；產能",
+  "example": "The factory is operating at full capacity.",
+  "example_zh": "工廠正以滿載產能運作。"
+ },
+ {
+  "word": "outline",
+  "ipa": "/ˈaʊtlaɪn/",
+  "pos": "v.",
+  "zh": "概述",
+  "example": "The CEO outlined the company's plans for next year.",
+  "example_zh": "執行長概述了公司明年的計畫。"
+ },
+ {
+  "word": "confidential",
+  "ipa": "/ˌkɑːnfɪˈdenʃəl/",
+  "pos": "adj.",
+  "zh": "機密的",
+  "example": "This report contains confidential information.",
+  "example_zh": "這份報告含有機密資訊。"
+ },
+ {
+  "word": "exchange",
+  "ipa": "/ɪksˈtʃeɪndʒ/",
+  "pos": "v.",
+  "zh": "更換；交換",
+  "example": "Can I exchange this shirt for a larger size?",
+  "example_zh": "我可以把這件襯衫換成大一號嗎？"
+ },
+ {
+  "word": "defer",
+  "ipa": "/dɪˈfɜːr/",
+  "pos": "v.",
+  "zh": "延期；推遲",
+  "example": "The decision was deferred until next week.",
+  "example_zh": "決定延到下週再做。"
+ },
+ {
+  "word": "treasurer",
+  "ipa": "/ˈtreʒərər/",
+  "pos": "n.",
+  "zh": "財務長；會計（社團）",
+  "example": "The treasurer presented the annual budget.",
+  "example_zh": "財務長提出了年度預算。"
+ },
+ {
+  "word": "complaint",
+  "ipa": "/kəmˈpleɪnt/",
+  "pos": "n.",
+  "zh": "抱怨；客訴",
+  "example": "We take every customer complaint seriously.",
+  "example_zh": "我們認真看待每一則客訴。"
+ },
+ {
+  "word": "output",
+  "ipa": "/ˈaʊtpʊt/",
+  "pos": "n.",
+  "zh": "產量；產出",
+  "example": "Output increased by 15 percent last year.",
+  "example_zh": "去年產量增加了百分之十五。"
+ },
+ {
+  "word": "dispute",
+  "ipa": "/dɪˈspjuːt/",
+  "pos": "n.",
+  "zh": "爭議；糾紛",
+  "example": "The dispute was settled out of court.",
+  "example_zh": "這起糾紛以庭外和解收場。"
+ },
+ {
+  "word": "souvenir",
+  "ipa": "/ˌsuːvəˈnɪr/",
+  "pos": "n.",
+  "zh": "紀念品",
+  "example": "I bought some souvenirs for my coworkers.",
+  "example_zh": "我買了一些紀念品給同事。"
+ },
+ {
+  "word": "pioneer",
+  "ipa": "/ˌpaɪəˈnɪr/",
+  "pos": "n.",
+  "zh": "先驅；開拓者",
+  "example": "The company is a pioneer in solar energy.",
+  "example_zh": "這家公司是太陽能領域的先驅。"
+ },
+ {
+  "word": "membership",
+  "ipa": "/ˈmembərʃɪp/",
+  "pos": "n.",
+  "zh": "會員資格",
+  "example": "Gym membership costs $40 a month.",
+  "example_zh": "健身房會員每月四十美元。"
+ },
+ {
+  "word": "technician",
+  "ipa": "/tekˈnɪʃən/",
+  "pos": "n.",
+  "zh": "技術人員",
+  "example": "A technician will come to fix the copier.",
+  "example_zh": "技術人員會來修理影印機。"
+ },
+ {
+  "word": "venue",
+  "ipa": "/ˈvenjuː/",
+  "pos": "n.",
+  "zh": "舉辦地點；會場",
+  "example": "The venue for the conference has not been decided.",
+  "example_zh": "研討會的場地尚未決定。"
+ },
+ {
+  "word": "critical",
+  "ipa": "/ˈkrɪtɪkəl/",
+  "pos": "adj.",
+  "zh": "關鍵的；批判的",
+  "example": "Timing is critical for this project.",
+  "example_zh": "時機對這個專案至關重要。"
+ },
+ {
+  "word": "aptitude",
+  "ipa": "/ˈæptɪtuːd/",
+  "pos": "n.",
+  "zh": "天資；才能",
+  "example": "She has an aptitude for languages.",
+  "example_zh": "她很有語言天分。"
+ },
+ {
+  "word": "appreciate",
+  "ipa": "/əˈpriːʃieɪt/",
+  "pos": "v.",
+  "zh": "感激；欣賞",
+  "example": "We appreciate your patience.",
+  "example_zh": "感謝您的耐心。"
+ },
+ {
+  "word": "feedback",
+  "ipa": "/ˈfiːdbæk/",
+  "pos": "n.",
+  "zh": "意見回饋",
+  "example": "Customer feedback helps us improve our service.",
+  "example_zh": "顧客回饋幫助我們改進服務。"
+ },
+ {
+  "word": "sufficient",
+  "ipa": "/səˈfɪʃənt/",
+  "pos": "adj.",
+  "zh": "足夠的",
+  "example": "We have sufficient funds to cover the costs.",
+  "example_zh": "我們有足夠的資金支付成本。"
+ },
+ {
+  "word": "postpone",
+  "ipa": "/poʊstˈpoʊn/",
+  "pos": "v.",
+  "zh": "延期",
+  "example": "The launch has been postponed until further notice.",
+  "example_zh": "上市活動已延期，另行通知。"
+ },
+ {
+  "word": "interrupt",
+  "ipa": "/ˌɪntəˈrʌpt/",
+  "pos": "v.",
+  "zh": "打斷；中斷",
+  "example": "Sorry to interrupt, but you have a phone call.",
+  "example_zh": "抱歉打擾，您有一通電話。"
+ },
+ {
+  "word": "attendee",
+  "ipa": "/əˌtenˈdiː/",
+  "pos": "n.",
+  "zh": "出席者",
+  "example": "Each attendee will receive a welcome packet.",
+  "example_zh": "每位出席者都會收到一份歡迎資料袋。"
+ },
+ {
+  "word": "exclusively",
+  "ipa": "/ɪkˈskluːsɪvli/",
+  "pos": "adv.",
+  "zh": "專門地；僅僅",
+  "example": "This product is sold exclusively online.",
+  "example_zh": "這項產品僅在網路販售。"
+ },
+ {
+  "word": "essential",
+  "ipa": "/ɪˈsenʃəl/",
+  "pos": "adj.",
+  "zh": "必要的；不可或缺的",
+  "example": "Experience in sales is essential for this job.",
+  "example_zh": "這份工作必須具備業務經驗。"
+ },
+ {
+  "word": "budget",
+  "ipa": "/ˈbʌdʒɪt/",
+  "pos": "n.",
+  "zh": "預算",
+  "example": "The project was completed under budget.",
+  "example_zh": "這個專案以低於預算的花費完成。"
+ },
+ {
+  "word": "precaution",
+  "ipa": "/prɪˈkɔːʃən/",
+  "pos": "n.",
+  "zh": "預防措施",
+  "example": "Take precautions when handling chemicals.",
+  "example_zh": "處理化學品時請採取預防措施。"
+ },
+ {
+  "word": "real estate",
+  "ipa": "/ˈriːəl ɪsteɪt/",
+  "pos": "n.",
+  "zh": "不動產",
+  "example": "She works as a real estate agent.",
+  "example_zh": "她是一名房地產經紀人。"
+ },
+ {
+  "word": "browse",
+  "ipa": "/braʊz/",
+  "pos": "v.",
+  "zh": "瀏覽",
+  "example": "Customers can browse our products online.",
+  "example_zh": "顧客可以在線上瀏覽我們的產品。"
+ },
+ {
+  "word": "nonrefundable",
+  "ipa": "/ˌnɑːnrɪˈfʌndəbəl/",
+  "pos": "adj.",
+  "zh": "不可退款的",
+  "example": "The deposit is nonrefundable.",
+  "example_zh": "訂金恕不退還。"
+ },
+ {
+  "word": "previous",
+  "ipa": "/ˈpriːviəs/",
+  "pos": "adj.",
+  "zh": "先前的",
+  "example": "The previous owner renovated the kitchen.",
+  "example_zh": "前任屋主整修過廚房。"
+ },
+ {
+  "word": "profit",
+  "ipa": "/ˈprɑːfɪt/",
+  "pos": "n.",
+  "zh": "利潤",
+  "example": "The firm reported record profits this quarter.",
+  "example_zh": "公司本季公布了創紀錄的獲利。"
+ },
+ {
+  "word": "cash flow",
+  "ipa": "/ˈkæʃ floʊ/",
+  "pos": "n.",
+  "zh": "現金流量",
+  "example": "Poor cash flow is a common problem for small businesses.",
+  "example_zh": "現金流不佳是小企業常見的問題。"
+ },
+ {
+  "word": "authentic",
+  "ipa": "/ɔːˈθentɪk/",
+  "pos": "adj.",
+  "zh": "真正的；道地的",
+  "example": "This shop sells authentic Italian leather goods.",
+  "example_zh": "這家店販售真正的義大利皮件。"
+ },
+ {
+  "word": "indicate",
+  "ipa": "/ˈɪndɪkeɪt/",
+  "pos": "v.",
+  "zh": "指出；表明",
+  "example": "The survey indicates that customers want lower prices.",
+  "example_zh": "調查顯示顧客希望價格更低。"
+ },
+ {
+  "word": "quality control",
+  "ipa": "/ˈkwɑːləti kənˈtroʊl/",
+  "pos": "n.",
+  "zh": "品質管制",
+  "example": "Every product goes through strict quality control.",
+  "example_zh": "每項產品都經過嚴格的品管。"
+ },
+ {
+  "word": "obtain",
+  "ipa": "/əbˈteɪn/",
+  "pos": "v.",
+  "zh": "獲得；取得",
+  "example": "You must obtain permission before using the photos.",
+  "example_zh": "使用照片前必須取得許可。"
+ },
+ {
+  "word": "installment",
+  "ipa": "/ɪnˈstɔːlmənt/",
+  "pos": "n.",
+  "zh": "分期付款（的一期）",
+  "example": "You can pay for the laptop in six monthly installments.",
+  "example_zh": "這台筆電可以分六個月分期付款。"
+ },
+ {
+  "word": "effective",
+  "ipa": "/ɪˈfektɪv/",
+  "pos": "adj.",
+  "zh": "有效的；生效的",
+  "example": "The new policy is effective immediately.",
+  "example_zh": "新政策立即生效。"
+ },
+ {
+  "word": "acquire",
+  "ipa": "/əˈkwaɪər/",
+  "pos": "v.",
+  "zh": "收購；獲得",
+  "example": "The tech giant acquired three startups this year.",
+  "example_zh": "這家科技巨頭今年收購了三家新創。"
+ },
+ {
+  "word": "round-trip",
+  "ipa": "/ˌraʊnd ˈtrɪp/",
+  "pos": "adj.",
+  "zh": "來回的",
+  "example": "A round-trip ticket is cheaper than two one-way tickets.",
+  "example_zh": "來回票比兩張單程票便宜。"
+ },
+ {
+  "word": "manufacture",
+  "ipa": "/ˌmænjuˈfæktʃər/",
+  "pos": "v.",
+  "zh": "製造",
+  "example": "The company manufactures auto parts.",
+  "example_zh": "這家公司製造汽車零件。"
+ },
+ {
+  "word": "capital",
+  "ipa": "/ˈkæpɪtəl/",
+  "pos": "n.",
+  "zh": "資本；資金",
+  "example": "We need more capital to launch the product.",
+  "example_zh": "我們需要更多資金來推出產品。"
+ },
+ {
+  "word": "identify",
+  "ipa": "/aɪˈdentɪfaɪ/",
+  "pos": "v.",
+  "zh": "識別；找出",
+  "example": "We need to identify the cause of the problem.",
+  "example_zh": "我們需要找出問題的原因。"
+ },
+ {
+  "word": "voluntary",
+  "ipa": "/ˈvɑːlənteri/",
+  "pos": "adj.",
+  "zh": "自願的",
+  "example": "Participation in the survey is voluntary.",
+  "example_zh": "參與問卷調查是自願的。"
+ },
+ {
+  "word": "release",
+  "ipa": "/rɪˈliːs/",
+  "pos": "v.",
+  "zh": "發行；發布",
+  "example": "The film will be released nationwide next week.",
+  "example_zh": "這部電影將於下週全國上映。"
+ },
+ {
+  "word": "headquarters",
+  "ipa": "/ˈhedkwɔːrtərz/",
+  "pos": "n.",
+  "zh": "總部",
+  "example": "All invoices should be sent to our headquarters.",
+  "example_zh": "所有發票都應寄到我們的總部。"
+ },
+ {
+  "word": "vacancy",
+  "ipa": "/ˈveɪkənsi/",
+  "pos": "n.",
+  "zh": "空房；職缺",
+  "example": "The motel has no vacancies tonight.",
+  "example_zh": "這家汽車旅館今晚沒有空房。"
+ },
+ {
+  "word": "prospective",
+  "ipa": "/prəˈspektɪv/",
+  "pos": "adj.",
+  "zh": "未來的；潛在的",
+  "example": "Prospective students are invited to tour the campus.",
+  "example_zh": "歡迎有意就讀的學生參觀校園。"
+ },
+ {
+  "word": "oversee",
+  "ipa": "/ˌoʊvərˈsiː/",
+  "pos": "v.",
+  "zh": "監督；管理",
+  "example": "She oversees all international sales.",
+  "example_zh": "她負責督導所有國際業務。"
+ },
+ {
+  "word": "attendance",
+  "ipa": "/əˈtendəns/",
+  "pos": "n.",
+  "zh": "出席；出席人數",
+  "example": "Attendance at the conference exceeded expectations.",
+  "example_zh": "研討會的出席人數超出預期。"
+ },
+ {
+  "word": "surpass",
+  "ipa": "/sərˈpæs/",
+  "pos": "v.",
+  "zh": "超越",
+  "example": "This year's profits surpassed last year's.",
+  "example_zh": "今年的獲利超越了去年。"
+ },
+ {
+  "word": "update",
+  "ipa": "/ʌpˈdeɪt/",
+  "pos": "v.",
+  "zh": "更新",
+  "example": "Please update your contact information.",
+  "example_zh": "請更新您的聯絡資料。"
+ },
+ {
+  "word": "vary",
+  "ipa": "/ˈveri/",
+  "pos": "v.",
+  "zh": "變化；不同",
+  "example": "Prices vary depending on the season.",
+  "example_zh": "價格隨季節而有所不同。"
+ },
+ {
+  "word": "sponsor",
+  "ipa": "/ˈspɑːnsər/",
+  "pos": "v.",
+  "zh": "贊助",
+  "example": "The bank sponsors the annual marathon.",
+  "example_zh": "這家銀行贊助年度馬拉松。"
+ },
+ {
+  "word": "audit",
+  "ipa": "/ˈɔːdɪt/",
+  "pos": "n.",
+  "zh": "審計；稽核",
+  "example": "An external audit is conducted every year.",
+  "example_zh": "每年都會進行外部稽核。"
+ },
+ {
+  "word": "maintain",
+  "ipa": "/meɪnˈteɪn/",
+  "pos": "v.",
+  "zh": "維持；保養",
+  "example": "It is important to maintain good relationships with clients.",
+  "example_zh": "與客戶維持良好關係很重要。"
+ },
+ {
+  "word": "adjourn",
+  "ipa": "/əˈdʒɜːrn/",
+  "pos": "v.",
+  "zh": "休會；延期",
+  "example": "The meeting was adjourned at 4 P.M.",
+  "example_zh": "會議於下午四點休會。"
+ },
+ {
+  "word": "vehicle",
+  "ipa": "/ˈviːəkəl/",
+  "pos": "n.",
+  "zh": "車輛",
+  "example": "Vehicles may not park in front of the gate.",
+  "example_zh": "車輛不得停在大門前。"
+ },
+ {
+  "word": "expand",
+  "ipa": "/ɪkˈspænd/",
+  "pos": "v.",
+  "zh": "擴張；擴大",
+  "example": "We plan to expand into European markets.",
+  "example_zh": "我們計畫拓展到歐洲市場。"
+ },
+ {
+  "word": "guideline",
+  "ipa": "/ˈɡaɪdlaɪn/",
+  "pos": "n.",
+  "zh": "指導方針；準則",
+  "example": "Please read the guidelines before submitting your article.",
+  "example_zh": "投稿前請先閱讀準則。"
+ },
+ {
+  "word": "vendor",
+  "ipa": "/ˈvendər/",
+  "pos": "n.",
+  "zh": "小販；供應商",
+  "example": "Food vendors lined the street during the festival.",
+  "example_zh": "節慶期間街道兩旁滿是食物攤販。"
+ },
+ {
+  "word": "objective",
+  "ipa": "/əbˈdʒektɪv/",
+  "pos": "n.",
+  "zh": "目標",
+  "example": "Our main objective is to increase customer satisfaction.",
+  "example_zh": "我們的主要目標是提高顧客滿意度。"
+ },
+ {
+  "word": "fare",
+  "ipa": "/fer/",
+  "pos": "n.",
+  "zh": "車資；票價",
+  "example": "Bus fares will rise next month.",
+  "example_zh": "公車票價下個月將調漲。"
+ },
+ {
+  "word": "organize",
+  "ipa": "/ˈɔːrɡənaɪz/",
+  "pos": "v.",
+  "zh": "組織；籌辦",
+  "example": "She organized the company's annual picnic.",
+  "example_zh": "她籌辦了公司的年度野餐。"
+ },
+ {
+  "word": "reject",
+  "ipa": "/rɪˈdʒekt/",
+  "pos": "v.",
+  "zh": "拒絕；駁回",
+  "example": "The client rejected our initial design.",
+  "example_zh": "客戶否決了我們最初的設計。"
+ },
+ {
+  "word": "proficient",
+  "ipa": "/prəˈfɪʃənt/",
+  "pos": "adj.",
+  "zh": "精通的；熟練的",
+  "example": "Applicants must be proficient in Spanish.",
+  "example_zh": "應徵者必須精通西班牙文。"
+ },
+ {
+  "word": "loyalty program",
+  "ipa": "/ˈlɔɪəlti ˈproʊɡræm/",
+  "pos": "n.",
+  "zh": "會員集點方案",
+  "example": "Join our loyalty program to earn points.",
+  "example_zh": "加入我們的會員方案即可累積點數。"
+ },
+ {
+  "word": "beneficial",
+  "ipa": "/ˌbenɪˈfɪʃəl/",
+  "pos": "adj.",
+  "zh": "有益的",
+  "example": "Regular exercise is beneficial to health.",
+  "example_zh": "規律運動對健康有益。"
+ },
+ {
+  "word": "convene",
+  "ipa": "/kənˈviːn/",
+  "pos": "v.",
+  "zh": "召開（會議）",
+  "example": "The committee will convene again next month.",
+  "example_zh": "委員會將於下個月再次召開。"
+ },
+ {
+  "word": "proceed",
+  "ipa": "/proʊˈsiːd/",
+  "pos": "v.",
+  "zh": "繼續進行；前往",
+  "example": "Passengers should proceed to Gate 12.",
+  "example_zh": "旅客請前往十二號登機門。"
+ },
+ {
+  "word": "permit",
+  "ipa": "/ˈpɜːrmɪt/",
+  "pos": "n.",
+  "zh": "許可證",
+  "example": "A parking permit is required in this area.",
+  "example_zh": "此區停車需要停車證。"
+ },
+ {
+  "word": "adhere",
+  "ipa": "/ədˈhɪr/",
+  "pos": "v.",
+  "zh": "遵守；堅持",
+  "example": "Staff must adhere to the dress code.",
+  "example_zh": "員工必須遵守服裝規定。"
+ },
+ {
+  "word": "detailed",
+  "ipa": "/ˈdiːteɪld/",
+  "pos": "adj.",
+  "zh": "詳細的",
+  "example": "Please provide a detailed description of the problem.",
+  "example_zh": "請詳細描述問題。"
+ },
+ {
+  "word": "deadline",
+  "ipa": "/ˈdedlaɪn/",
+  "pos": "n.",
+  "zh": "截止期限",
+  "example": "The deadline for submissions is March 15.",
+  "example_zh": "繳交截止日期是三月十五日。"
+ },
+ {
+  "word": "relocate",
+  "ipa": "/riːˈloʊkeɪt/",
+  "pos": "v.",
+  "zh": "搬遷；遷移",
+  "example": "The headquarters will relocate to Taichung next spring.",
+  "example_zh": "總部明年春天將遷至台中。"
+ },
+ {
+  "word": "function",
+  "ipa": "/ˈfʌŋkʃən/",
+  "pos": "n.",
+  "zh": "功能；（正式）宴會",
+  "example": "This button has several functions.",
+  "example_zh": "這個按鈕有好幾種功能。"
+ },
+ {
+  "word": "accommodation",
+  "ipa": "/əˌkɑːməˈdeɪʃən/",
+  "pos": "n.",
+  "zh": "住宿",
+  "example": "The price includes flights and accommodation.",
+  "example_zh": "價格包含機票和住宿。"
+ },
+ {
+  "word": "economy",
+  "ipa": "/ɪˈkɑːnəmi/",
+  "pos": "n.",
+  "zh": "經濟",
+  "example": "The economy is expected to grow by 3 percent.",
+  "example_zh": "預計經濟將成長百分之三。"
+ },
+ {
+  "word": "storage",
+  "ipa": "/ˈstɔːrɪdʒ/",
+  "pos": "n.",
+  "zh": "儲藏；儲存空間",
+  "example": "The basement is used for storage.",
+  "example_zh": "地下室用來儲藏物品。"
+ }
+]
